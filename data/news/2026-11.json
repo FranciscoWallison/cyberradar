@@ -2,6 +2,23 @@
  {
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
+  "category": "nuvem",
+  "cluster": "2f79971f3e529c22",
+  "cves": [],
+  "excerpt": "The incident is under investigation with the White House’s National Security Council and Homeland Security Council. The post Hackers Got Into the Air Force Cloud Computing System but Critical Parts Not Impacted appeared first on SecurityWeek .",
+  "id": "2f79971f3e529c22",
+  "kind": "news",
+  "lang": "en",
+  "published": "2026-11-29T08:30:58Z",
+  "source": "SecurityWeek",
+  "summary_pt": "Um ataque ao sistema de nuvem da Força Aérea está sendo investigado pelos conselhos de Segurança Nacional e Segurança Interna da Casa Branca, embora as áreas críticas não tenham sido comprometidas.",
+  "title": "Hackers Got Into the Air Force Cloud Computing System but Critical Parts Not Impacted",
+  "title_pt": "Hackers invadiram o sistema de computação em nuvem da Força Aérea, mas partes críticas não foram afetadas",
+  "url": "https://www.securityweek.com/hackers-got-into-the-air-force-cloud-computing-system-but-critical-parts-not-impacted"
+ },
+ {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
   "category": "vazamento",
   "cluster": "db9e1de7767d7da0",
   "cves": [],
