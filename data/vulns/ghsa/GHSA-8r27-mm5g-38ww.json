@@ -1,0 +1,59 @@
+{
+ "affected": [],
+ "aliases": [],
+ "cvss": [
+  {
+   "assigner": "GitHub (GHSA)",
+   "baseScore": 7.5,
+   "severity": null,
+   "type": "Secondary",
+   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+   "version": "3.1"
+  }
+ ],
+ "cwe": [
+  "CWE-129"
+ ],
+ "description_official": "Reader.Next parses the 10-byte decimal size field of an archive member header with strconv.ParseInt without rejecting negative values. A header with a negative size leaves the reader with a negative remaining byte count, causing the subsequent call to Reader.Read to panic with a slice bounds out of range error when slicing the caller's buffer.",
+ "exploitation": {
+  "publicExploit": false
+ },
+ "ghsa_severity": "HIGH",
+ "id": "GHSA-8r27-mm5g-38ww",
+ "lastModified": "2026-12-01T01:27:07Z",
+ "packages": [
+  {
+   "ecosystem": "go",
+   "name": "github.com/blakesmith/ar",
+   "patched": null,
+   "vulnerable": "<= 0.0.0-20190502131153-809d4375e1fb3-809d4375e1fb"
+  }
+ ],
+ "published": "2026-12-01T01:27:06Z",
+ "references": [
+  {
+   "kind": "analysis",
+   "tags": [],
+   "url": "https://github.com/blakesmith/ar/issues/16"
+  },
+  {
+   "kind": "analysis",
+   "tags": [],
+   "url": "https://github.com/golang/vulndb/issues/6905"
+  },
+  {
+   "kind": "analysis",
+   "tags": [],
+   "url": "https://github.com/advisories/GHSA-8r27-mm5g-38ww"
+  }
+ ],
+ "sources": [
+  {
+   "kind": "official",
+   "license": "CC-BY-4.0",
+   "name": "GitHub Advisory Database",
+   "url": "https://github.com/advisories/GHSA-8r27-mm5g-38ww"
+  }
+ ],
+ "title": "blakesmith/ar: Denial of service through negative archive-member size"
+}

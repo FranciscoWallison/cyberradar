@@ -1,0 +1,84 @@
+{
+ "affected": [],
+ "aliases": [],
+ "cvss": [
+  {
+   "assigner": "GitHub (GHSA)",
+   "baseScore": 8.2,
+   "severity": null,
+   "type": "Secondary",
+   "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N",
+   "version": "4.0"
+  }
+ ],
+ "cwe": [
+  "CWE-248"
+ ],
+ "description_official": "In github.com/google/go-eventlog/tcg, Event exposes UntrustedType, which returns the raw event type header from the TCG event log without verifying that the event data matches its digest. Callers that dispatch on Event.UntrustedType after ParseAndReplay can be tricked by a modified event type field for events whose digests are not verified against EventData.\n\n-Note: The listed fix addresses an attacker-controlled unknown event type causing recursion or panic and denial of service.",
+ "exploitation": {
+  "publicExploit": false
+ },
+ "ghsa_severity": "HIGH",
+ "id": "GHSA-q8r2-h7c5-29vp",
+ "lastModified": "2026-12-01T01:24:14Z",
+ "packages": [
+  {
+   "ecosystem": "go",
+   "name": "github.com/google/go-eventlog",
+   "patched": "0.0.3-0.20261001001437-1991f15bc4b0",
+   "vulnerable": "< 0.0.3-0.20261001001437-1991f15bc4b0"
+  }
+ ],
+ "published": "2026-12-01T01:24:13Z",
+ "references": [
+  {
+   "kind": "analysis",
+   "tags": [],
+   "url": "https://github.com/golang/vulndb/issues/6893"
+  },
+  {
+   "kind": "analysis",
+   "tags": [],
+   "url": "https://github.com/google/go-eventlog/pull/31"
+  },
+  {
+   "kind": "analysis",
+   "tags": [],
+   "url": "https://github.com/google/go-eventlog/pull/39"
+  },
+  {
+   "kind": "analysis",
+   "tags": [],
+   "url": "https://github.com/google/go-eventlog/commit/1991f15bc4b01cffc4e329e9e532c1ae930ae5aa"
+  },
+  {
+   "kind": "analysis",
+   "tags": [],
+   "url": "https://github.com/google/go-eventlog/commit/b0628052fd1b55164cbaec071b0fb83d379a40f2"
+  },
+  {
+   "kind": "analysis",
+   "tags": [],
+   "url": "https://bschaatsbergen.com/posts/attacking-rats-verifiers-through-the-tcg-event-log"
+  },
+  {
+   "kind": "analysis",
+   "tags": [],
+   "url": "https://github.com/google/go-eventlog/releases/tag/v0.0.3"
+  },
+  {
+   "kind": "analysis",
+   "tags": [],
+   "url": "https://github.com/advisories/GHSA-q8r2-h7c5-29vp"
+  }
+ ],
+ "sources": [
+  {
+   "kind": "official",
+   "license": "CC-BY-4.0",
+   "name": "GitHub Advisory Database",
+   "url": "https://github.com/advisories/GHSA-q8r2-h7c5-29vp"
+  }
+ ],
+ "title": "Go Event Log: Denial of service through unknown event types"
+}
