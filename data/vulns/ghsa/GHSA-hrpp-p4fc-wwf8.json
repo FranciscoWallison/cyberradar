@@ -1,0 +1,95 @@
+{
+ "affected": [],
+ "aliases": [],
+ "cvss": [
+  {
+   "assigner": "GitHub (GHSA)",
+   "baseScore": 7.0,
+   "severity": null,
+   "type": "Secondary",
+   "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:N/VI:N/VA:N/SC:H/SI:H/SA:N",
+   "version": "4.0"
+  }
+ ],
+ "cwe": [
+  "CWE-488"
+ ],
+ "description_official": "## Summary\n\nThere is a high severity authentication vulnerability in Traefik's ForwardAuth middleware when the authentication server uses a connection-bound scheme such as NTLM or SPNEGO/Kerberos \"Negotiate\" (for example IIS Windows Authentication). ForwardAuth sends its authentication subrequests through a connection pool shared by every client of the middleware, so an auth-server connection already authenticated by one user can be reused for the subrequest of an unrelated client. An unauthenticated client on a separate frontend connection can then receive a successful authentication response carrying the victim's identity, which Traefik forwards to the backend through `authResponseHeaders`, and access the backend as that user. In Traefik v3.7 the same applies to the external authentication requests issued for the Kubernetes Ingress NGINX provider's `auth-url` annotation.\n\nThis is a distinct issue from GHSA-53qr-784g-cj35, GHSA-qqjf-53cj-pwvv, GHSA-cw35-4q88-3rmp and GHSA-qm9f-w54v-q2qh, which isolated connection-bound authentication on the backend proxy paths only; the fix applies the same per-frontend-connection isolation to the authentication server. Traefik v3.0 through v3.6 are end-of-life and are also affected; they will not receive a fix on their own line, and users on those versions must upgrade to v2.11.60 or v3.7.16.\n\n## Patches\n\n- https://github.com/traefik/traefik/releases/tag/v2.11.60\n- https://github.com/traefik/traefik/releases/tag/v3.7.16\n\n## For more information\n\nIf there are any questions or comments about this advisory, please [open an issue](https://github.com/traefik/traefik/issues).",
+ "exploitation": {
+  "publicExploit": false
+ },
+ "ghsa_severity": "HIGH",
+ "id": "GHSA-hrpp-p4fc-wwf8",
+ "lastModified": "2026-11-30T23:26:39Z",
+ "packages": [
+  {
+   "ecosystem": "go",
+   "name": "github.com/traefik/traefik/v2",
+   "patched": "2.11.60",
+   "vulnerable": "< 2.11.60"
+  },
+  {
+   "ecosystem": "go",
+   "name": "github.com/traefik/traefik/v3",
+   "patched": "3.7.16",
+   "vulnerable": "< 3.7.16"
+  }
+ ],
+ "published": "2026-11-30T23:26:38Z",
+ "references": [
+  {
+   "kind": "analysis",
+   "tags": [],
+   "url": "https://github.com/traefik/traefik/security/advisories/GHSA-hrpp-p4fc-wwf8"
+  },
+  {
+   "kind": "analysis",
+   "tags": [],
+   "url": "https://github.com/traefik/traefik/pull/14084"
+  },
+  {
+   "kind": "analysis",
+   "tags": [],
+   "url": "https://github.com/traefik/traefik/pull/14091"
+  },
+  {
+   "kind": "analysis",
+   "tags": [],
+   "url": "https://github.com/traefik/traefik/commit/02b9251f806c47d5df5e3b9c52e008faf8d25d2f"
+  },
+  {
+   "kind": "analysis",
+   "tags": [],
+   "url": "https://github.com/traefik/traefik/commit/a0fe11b04a91d183d7c0e1da2ad3340927d9f0de"
+  },
+  {
+   "kind": "analysis",
+   "tags": [],
+   "url": "https://github.com/traefik/traefik/releases/tag/v2.11.60"
+  },
+  {
+   "kind": "analysis",
+   "tags": [],
+   "url": "https://github.com/traefik/traefik/releases/tag/v3.7.16"
+  },
+  {
+   "kind": "analysis",
+   "tags": [],
+   "url": "https://www.vulncheck.com/advisories/traefik-before-2.11.60-and-3.7.16-forwardauth-ntlm-negotiate-identity-leak"
+  },
+  {
+   "kind": "analysis",
+   "tags": [],
+   "url": "https://github.com/advisories/GHSA-hrpp-p4fc-wwf8"
+  }
+ ],
+ "sources": [
+  {
+   "kind": "official",
+   "license": "CC-BY-4.0",
+   "name": "GitHub Advisory Database",
+   "url": "https://github.com/advisories/GHSA-hrpp-p4fc-wwf8"
+  }
+ ],
+ "title": "Traefik: ForwardAuth authentication-server connection reuse allows cross-client NTLM/Negotiate impersonation"
+}
