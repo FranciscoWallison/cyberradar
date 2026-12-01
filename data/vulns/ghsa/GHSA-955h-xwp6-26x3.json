@@ -1,0 +1,59 @@
+{
+ "affected": [],
+ "aliases": [],
+ "cvss": [
+  {
+   "assigner": "GitHub (GHSA)",
+   "baseScore": 4.3,
+   "severity": null,
+   "type": "Secondary",
+   "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:L/I:N/A:N",
+   "version": "3.1"
+  }
+ ],
+ "cwe": [
+  "CWE-200"
+ ],
+ "description_official": "### Impact\n\nThe SiYuan Publish service could include editor-authored block memos in rendered block responses sent to Readers. Visitors could also receive those memos when Publish authentication was disabled. This exposed private memo text associated with blocks the visitor could already read.\n\n### Affected versions and fix\n\nStable releases through 3.8.11 are affected. The 3.8.12 previews through alpha.3 and builds from the v3.9.0-alpha.1 source tag also predate the fix.\n\nThe fix targets SiYuan 3.8.12. Publish rendering omits block memos and inline memo text from Reader responses while preserving the visible document content. Administrator editing continues to show the original memos.\n\n[Security fix commit](https://github.com/siyuan-note/siyuan/commit/b54e69e74e6395e5382e65ff6545beec091fe541)",
+ "exploitation": {
+  "publicExploit": false
+ },
+ "ghsa_severity": "MEDIUM",
+ "id": "GHSA-955h-xwp6-26x3",
+ "lastModified": "2026-12-01T18:39:30Z",
+ "packages": [
+  {
+   "ecosystem": "go",
+   "name": "github.com/siyuan-note/siyuan/kernel",
+   "patched": "0.0.0-20261122171300-b54e69e74e63",
+   "vulnerable": "< 0.0.0-20261122171300-b54e69e74e63"
+  }
+ ],
+ "published": "2026-12-01T18:39:28Z",
+ "references": [
+  {
+   "kind": "analysis",
+   "tags": [],
+   "url": "https://github.com/siyuan-note/siyuan/security/advisories/GHSA-955h-xwp6-26x3"
+  },
+  {
+   "kind": "analysis",
+   "tags": [],
+   "url": "https://github.com/siyuan-note/siyuan/commit/b54e69e74e6395e5382e65ff6545beec091fe541"
+  },
+  {
+   "kind": "analysis",
+   "tags": [],
+   "url": "https://github.com/advisories/GHSA-955h-xwp6-26x3"
+  }
+ ],
+ "sources": [
+  {
+   "kind": "official",
+   "license": "CC-BY-4.0",
+   "name": "GitHub Advisory Database",
+   "url": "https://github.com/advisories/GHSA-955h-xwp6-26x3"
+  }
+ ],
+ "title": "SiYuan Publish service exposes block memos to Readers"
+}

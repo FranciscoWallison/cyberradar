@@ -119,6 +119,18 @@
   "url": "https://thehackernews.com/2026/11/new-weight2shell-attack-hides-ai.html"
  },
  {
+  "cluster": "86e212725e614ccf",
+  "cves": [],
+  "excerpt": "How Copilot code review combines independent AI reviewers to find more bugs with less noise. The post More agents, fewer blind spots: Inside GitHub Copilot code review appeared first on The GitHub Blog .",
+  "id": "86e212725e614ccf",
+  "kind": "analysis",
+  "lang": "en",
+  "published": "2026-11-30T17:30:00Z",
+  "source": "GitHub Security Lab",
+  "title": "More agents, fewer blind spots: Inside GitHub Copilot code review",
+  "url": "https://blog.github.com/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review"
+ },
+ {
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "malware",
@@ -187,6 +199,18 @@
   "title": "Private vulnerability reporting is reshaping open source security on GitHub",
   "title_pt": "Relato de vulnerabilidades privadas está remodelando a segurança de código aberto no GitHub",
   "url": "https://github.blog/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github"
+ },
+ {
+  "cluster": "dfe6a727ca343e6a",
+  "cves": [],
+  "excerpt": "More repositories are opening a private channel for vulnerability reports—and researchers are using it at record scale. Here’s what the data tells us about adoption, response times, advisory metadata, and the work ahead. The post Private vulnerability reporting is reshaping open…",
+  "id": "39fe5e8c675cbae7",
+  "kind": "analysis",
+  "lang": "en",
+  "published": "2026-11-30T16:00:00Z",
+  "source": "GitHub Security Lab",
+  "title": "Private vulnerability reporting is reshaping open source security on GitHub",
+  "url": "https://blog.github.com/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github"
  },
  {
   "ai_model": "groq/openai/gpt-oss-120b",
@@ -294,7 +318,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "37902359fb183e15",
+  "cluster": "2bf6e3b53184cd10",
   "cves": [
    "CVE-2026-61500",
    "CVE-2026-125160"
@@ -707,7 +731,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "37902359fb183e15",
+  "cluster": "2bf6e3b53184cd10",
   "cves": [
    "CVE-2026-120705",
    "CVE-2026-129243",
@@ -1106,7 +1130,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "37902359fb183e15",
+  "cluster": "2bf6e3b53184cd10",
   "cves": [
    "CVE-2026-103406"
   ],
@@ -1210,7 +1234,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "37902359fb183e15",
+  "cluster": "2bf6e3b53184cd10",
   "cves": [
    "CVE-2026-136716",
    "CVE-2026-132165"
@@ -1230,7 +1254,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "37902359fb183e15",
+  "cluster": "2bf6e3b53184cd10",
   "cves": [
    "CVE-2026-133275"
   ],
@@ -1348,6 +1372,18 @@
   "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-critical-unpatched-flaw-in-danfoss-refrigeration-controllers"
  },
  {
+  "cluster": "4a39cf57bb34d2ba",
+  "cves": [],
+  "excerpt": "Now that code ships faster than ever, you have more time to spend on projects just for the fun of it. Here’s what we can learn through that process as developers. The post Art of play in the age of AI appeared first on The GitHub Blog .",
+  "id": "4a39cf57bb34d2ba",
+  "kind": "analysis",
+  "lang": "en",
+  "published": "2026-11-25T16:00:00Z",
+  "source": "GitHub Security Lab",
+  "title": "Art of play in the age of AI",
+  "url": "https://blog.github.com/news-insights/company-news/art-of-play-in-the-age-of-ai"
+ },
+ {
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
@@ -1397,6 +1433,18 @@
   "title": "InfraTrust warns of exploited supply chain flaws in network appliances",
   "title_pt": "InfraTrust alerta sobre falhas de cadeia de suprimentos exploradas em appliances de rede",
   "url": "https://www.bleepingcomputer.com/news/security/infratrust-warns-of-exploited-supply-chain-flaws-in-network-appliances"
+ },
+ {
+  "cluster": "aceccf6d26d1bb4a",
+  "cves": [],
+  "excerpt": "Learn how to assess a legacy application, choose a bounded modernization step, and reuse the method with a GitHub Copilot agent skill. The post How to choose the next safe step in application modernization appeared first on The GitHub Blog .",
+  "id": "aceccf6d26d1bb4a",
+  "kind": "analysis",
+  "lang": "en",
+  "published": "2026-11-25T15:00:00Z",
+  "source": "GitHub Security Lab",
+  "title": "How to choose the next safe step in application modernization",
+  "url": "https://blog.github.com/ai-and-ml/github-copilot/how-to-choose-the-next-safe-step-in-application-modernization"
  },
  {
   "ai_model": "groq/openai/gpt-oss-120b",
@@ -1453,7 +1501,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "37902359fb183e15",
+  "cluster": "2bf6e3b53184cd10",
   "cves": [
    "CVE-2026-120705",
    "CVE-2026-129243"
@@ -1490,7 +1538,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "37902359fb183e15",
+  "cluster": "2bf6e3b53184cd10",
   "cves": [
    "CVE-2023-25914",
    "CVE-2023-25915",
@@ -1535,7 +1583,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "37902359fb183e15",
+  "cluster": "2bf6e3b53184cd10",
   "cves": [
    "CVE-2026-132165"
   ],
@@ -1639,7 +1687,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "37902359fb183e15",
+  "cluster": "2bf6e3b53184cd10",
   "cves": [
    "CVE-2026-131914"
   ],
@@ -1963,6 +2011,18 @@
   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-112732"
  },
  {
+  "cluster": "be4b0f16e6b917fc",
+  "cves": [],
+  "excerpt": "The developer you’re shopping for hasn’t shared their holiday wish list with you yet? Check out these gifts, plus our Black Friday discount all week long. The post These are the gifts developers will actually want appeared first on The GitHub Blog .",
+  "id": "be4b0f16e6b917fc",
+  "kind": "analysis",
+  "lang": "en",
+  "published": "2026-11-24T16:00:00Z",
+  "source": "GitHub Security Lab",
+  "title": "These are the gifts developers will actually want",
+  "url": "https://blog.github.com/news-insights/company-news/these-are-the-gifts-developers-will-actually-want"
+ },
+ {
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "politica-regulacao",
@@ -2248,7 +2308,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "37902359fb183e15",
+  "cluster": "2bf6e3b53184cd10",
   "cves": [
    "CVE-2026-131914",
    "CVE-2026-132165",
@@ -2371,7 +2431,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "37902359fb183e15",
+  "cluster": "2bf6e3b53184cd10",
   "cves": [
    "CVE-2026-134624"
   ],
@@ -2822,7 +2882,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "37902359fb183e15",
+  "cluster": "2bf6e3b53184cd10",
   "cves": [
    "CVE-2026-134624"
   ],
@@ -2858,7 +2918,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "37902359fb183e15",
+  "cluster": "2bf6e3b53184cd10",
   "cves": [
    "CVE-2026-133968",
    "CVE-2026-134624"
@@ -2878,7 +2938,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "37902359fb183e15",
+  "cluster": "2bf6e3b53184cd10",
   "cves": [
    "CVE-2026-131914"
   ],
@@ -3086,7 +3146,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "apt-espionagem",
-  "cluster": "37902359fb183e15",
+  "cluster": "2bf6e3b53184cd10",
   "cves": [
    "CVE-2026-129448"
   ],
@@ -3177,7 +3237,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "37902359fb183e15",
+  "cluster": "2bf6e3b53184cd10",
   "cves": [
    "CVE-2025-42884",
    "CVE-2026-76466",
@@ -3233,7 +3293,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "37902359fb183e15",
+  "cluster": "2bf6e3b53184cd10",
   "cves": [
    "CVE-2026-76466"
   ],
@@ -3629,6 +3689,18 @@
   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-85846"
  },
  {
+  "cluster": "998e79986e86429e",
+  "cves": [],
+  "excerpt": "Introducing Replica and the Open Source Accessibility Framework, new open source projects for collaboration and inclusion. The post The best things in open source are built together appeared first on The GitHub Blog .",
+  "id": "998e79986e86429e",
+  "kind": "analysis",
+  "lang": "en",
+  "published": "2026-11-19T16:00:00Z",
+  "source": "GitHub Security Lab",
+  "title": "The best things in open source are built together",
+  "url": "https://blog.github.com/open-source/maintainers/the-best-things-in-open-source-are-built-together"
+ },
+ {
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
@@ -3691,7 +3763,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "37902359fb183e15",
+  "cluster": "2bf6e3b53184cd10",
   "cves": [
    "CVE-2024-10441",
    "CVE-2026-40217",
