@@ -1,0 +1,65 @@
+{
+ "affected": [],
+ "aliases": [],
+ "cvss": [
+  {
+   "assigner": "GitHub (GHSA)",
+   "baseScore": 7.1,
+   "severity": null,
+   "type": "Secondary",
+   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:L/I:H/A:N",
+   "version": "3.1"
+  }
+ ],
+ "cwe": [
+  "CWE-15",
+  "CWE-88"
+ ],
+ "description_official": "### Summary\n\nThe CredSweeper GitHub Action passes user-controlled inputs into the CredSweeper CLI as raw arguments. An attacker who can influence those action inputs can inject `--log_config <malicious.yml>`, which makes CredSweeper load attacker-chosen logging configuration and pass it into Python's `logging.config.dictConfig(...)`. Because logging configuration supports callable factories through the `()` key, this leads to arbitrary command execution on the GitHub Actions runner.\n\nTested against the current upstream checkout:\n\n- repository: `https://github.com/Samsung/CredSweeper`\n- commit: `ed491f25ea4d6f766a0b3b89b5e0a5eb6dc01ae1`\n- version: `1.16.0`\n\nThis advisory scopes the affected range to `>= 1.11.6`, the first release containing the current composite GitHub Action form that passes `error` and `hashed` directly as raw CLI tokens.\n\nThe underlying `--log_config` execution sink also reproduces on older releases, including `v1.4.3`, but the report below is intentionally limited to the currently published Action wrapper issue.\n\n### Details\n\nThe vulnerability is caused by the combination of unsafe action input handling and a trusted-only configuration feature exposed to those inputs.\n\n#### Current vulnerable action path\n\nIn the current `action.yml`, the `error` and `hashed` inputs are presented like boolean-style flags, but they are actually free-form strings:\n\n```yaml\ninputs:\n  hashed:\n    description: \"Report output is hashed by default\"\n    default: \"--hashed\"\n    required: false\n  error:\n    description: \"Exit with an error code if credentials are detected\"\n    default: \"--error\"\n    required: false\n```\n\nThose values are passed directly into the CredSweeper CLI as standalone tokens:\n\n```yaml\nrun: python -m credsweeper --banner --log INFO --no-color --no-stdout \"$error\" \"$hashed\" --save-json \"$report\" --path \"$path\"\n```\n\nBecause `\"$error\"` and `\"$hashed\"` are emitted as independent CLI arguments, an attacker who controls them can transform them into:\n\n- `error = --log_config`\n- `hashed = /tmp/evil_log.yml`\n\nThat yields an effective command line equivalent to:\n\n```bash\npython -m credsweeper --banner --log INFO --no-color --no-stdout --log_config /tmp/evil_log.yml --save-json output.json --path target.txt\n```\n\n#### Logging configuration sink\n\nCredSweeper accepts `--log_config` in the CLI:\n\n```python\nparser.add_argument(\"--log_config\", help=\"use custom log config (default: built-in)\", ...)\n```\n\nDuring startup it loads that file:\n\n```python\nLogger.init_logging(args.log, args.log_config_path)\n```\n\nThe logger then does:\n\n```python\nlogging_config = Util.yaml_load(file_path) if file_path else None\n...\nlogging.config.dictConfig(logging_config)\n```\n\n`Util.yaml_load(...)` uses `yaml.safe_load`, which is not itself the code-execution sink. The execution sink is `logging.config.dictConfig(...)`, because Python logging configuration supports arbitrary callable factories through the `()` key. A malicious logging config can therefore invoke standard-library callables such as `subprocess.Popen` while logging is being initialized.\n\n#### Historical context\n\nThe older Docker-based GitHub Action also exposed a broader raw argument interface.\n\nThe original action exposed a raw `args` input:\n\n```yaml\ninputs:\n  args:\n    description: \"Arguments passed to credsweeper\"\n    default: \"--path . --save-json --ml_validation\"\n    required: true\n```\n\nand the entrypoint executed it unquoted:\n\n```bash\ncredsweeper ${INPUT_ARGS}\n```\n\nOnce `--log_config` was introduced, that old action form also became an execution path into the same logging sink.\n\n#### Affected version boundary\n\nThe current composite action form was introduced in the following commit:\n\n- `8fb9da8dab6716db021e0d758293160e560ba446`\n  Replaced raw `args` with `error` and `hashed`, but still passed them as raw CLI tokens\n  First release containing it: `v1.11.6`\n\nThe underlying `--log_config` execution sink existed earlier, but this advisory is limited to the present Action-wrapper token inject",
+ "exploitation": {
+  "publicExploit": false
+ },
+ "ghsa_severity": "HIGH",
+ "id": "GHSA-q5pw-pp6j-mvfc",
+ "lastModified": "2026-12-03T01:22:39Z",
+ "packages": [
+  {
+   "ecosystem": "actions",
+   "name": "Samsung/CredSweeper",
+   "patched": "1.17.0",
+   "vulnerable": ">= 1.11.6, < 1.17.0"
+  }
+ ],
+ "published": "2026-12-03T01:22:37Z",
+ "references": [
+  {
+   "kind": "analysis",
+   "tags": [],
+   "url": "https://github.com/Samsung/CredSweeper/security/advisories/GHSA-q5pw-pp6j-mvfc"
+  },
+  {
+   "kind": "analysis",
+   "tags": [],
+   "url": "https://github.com/Samsung/CredSweeper/commit/088249b11bd7832afa0051d6bdfb1d1d16aa1b1f"
+  },
+  {
+   "kind": "analysis",
+   "tags": [],
+   "url": "https://github.com/Samsung/CredSweeper/releases/tag/v1.17.0"
+  },
+  {
+   "kind": "analysis",
+   "tags": [],
+   "url": "https://github.com/advisories/GHSA-q5pw-pp6j-mvfc"
+  }
+ ],
+ "sources": [
+  {
+   "kind": "official",
+   "license": "CC-BY-4.0",
+   "name": "GitHub Advisory Database",
+   "url": "https://github.com/advisories/GHSA-q5pw-pp6j-mvfc"
+  }
+ ],
+ "title": "CredSweeper GitHub Action argument injection allows arbitrary command execution via --log_config"
+}

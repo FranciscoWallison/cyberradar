@@ -1,0 +1,75 @@
+{
+ "affected": [],
+ "aliases": [],
+ "cvss": [
+  {
+   "assigner": "GitHub (GHSA)",
+   "baseScore": 8.5,
+   "severity": null,
+   "type": "Secondary",
+   "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:A/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N",
+   "version": "4.0"
+  }
+ ],
+ "cwe": [
+  "CWE-506"
+ ],
+ "description_official": "Part of the \"Hades\" wave of the Shai-Hulud supply-chain campaign. On 2026-06-08, malicious phantom releases of magique-ai were published to PyPI using stolen credentials. The package executes a bundled JavaScript payload (via the Bun runtime) on import that harvests and exfiltrates credentials and attempts self-propagation. This entry is a summary; behavior may not be fully\ncharacterized here. See the linked references for detailed analysis and indicators of compromise.",
+ "exploitation": {
+  "publicExploit": false
+ },
+ "ghsa_severity": "HIGH",
+ "id": "GHSA-298x-3jqf-3wvc",
+ "lastModified": "2026-12-02T21:04:44Z",
+ "packages": [
+  {
+   "ecosystem": "pip",
+   "name": "magique-ai",
+   "patched": null,
+   "vulnerable": "= 0.4.4"
+  },
+  {
+   "ecosystem": "pip",
+   "name": "magique-ai",
+   "patched": null,
+   "vulnerable": "= 0.4.5"
+  }
+ ],
+ "published": "2026-12-02T21:04:40Z",
+ "references": [
+  {
+   "kind": "analysis",
+   "tags": [],
+   "url": "https://github.com/pypa/advisory-database/tree/main/vulns/magique-ai/PYSEC-2026-593.yaml"
+  },
+  {
+   "kind": "analysis",
+   "tags": [],
+   "url": "https://inspector.pypi.io/project/magique-ai/0.4.5/packages/33/51/f36b85977bd09b12a88aff94531b608659312497c8856b73353603f11405/magique_ai-0.4.5-py3-none-any.whl//magique_ai-setup.pth"
+  },
+  {
+   "kind": "analysis",
+   "tags": [],
+   "url": "https://www.endorlabs.com/learn/shai-hulud-hades-wave-hits-six-pypi-bioinformatics-packages"
+  },
+  {
+   "kind": "analysis",
+   "tags": [],
+   "url": "https://www.stepsecurity.io/blog/the-hades-campaign-pypi-packages"
+  },
+  {
+   "kind": "analysis",
+   "tags": [],
+   "url": "https://github.com/advisories/GHSA-298x-3jqf-3wvc"
+  }
+ ],
+ "sources": [
+  {
+   "kind": "official",
+   "license": "CC-BY-4.0",
+   "name": "GitHub Advisory Database",
+   "url": "https://github.com/advisories/GHSA-298x-3jqf-3wvc"
+  }
+ ],
+ "title": "Malicious code in magique-ai (PyPI)"
+}
