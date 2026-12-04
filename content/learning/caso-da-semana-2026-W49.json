@@ -1,0 +1,176 @@
+{
+ "title": "Caso da semana 2026-W49: CVE-2026-136716",
+ "description": "A falha identificada como CVE-2026-136716 afeta o instalador exposto do Drupal core, permitindo que um atacante remoto, sem necessidade de autenticação, explore uma verificação inadequada de condições incomuns ou excepcionais. Em sites que permanecem em estado de instalação incompleto ou em configurações atípicas, o invasor pode assumir o controle total do site, evidenciando o risco crítico (CVSS 9.8) associado a instalações mal protegidas. O incidente reforça a importância de aplicar patches imediatamente, desativar componentes de instalação não utilizados e monitorar a exposição dos ativos à internet, conforme as diretrizes da CISA.",
+ "license": "CC BY 4.0 (conteúdo próprio do projeto)",
+ "generated": {
+  "by": "groq/openai/gpt-oss-120b",
+  "promptVersion": "learn-2026-11-a",
+  "at": "2026-12-02T11:19:26Z",
+  "cve": "CVE-2026-136716"
+ },
+ "note": "RASCUNHO gerado por IA. Revise cada item, corrija o que for preciso e mude status para 'published'.",
+ "items": [
+  {
+   "id": "caso-2026-W49-01",
+   "type": "multiple_choice",
+   "prompt": "Qual CWE está associado à vulnerabilidade CVE-2026-136716?",
+   "explanation": "CWE-754 descreve a falha de verificação inadequada de condições incomuns, que é exatamente o que ocorre nessa vulnerabilidade. As demais opções referem‑se a XSS, SQL Injection e exposição de informações, que não são o caso aqui.",
+   "difficulty": 2,
+   "objectives": [
+    {
+     "exam": "NUCLEO",
+     "code": "CWE"
+    }
+   ],
+   "related": {
+    "cve": [
+     "CVE-2026-136716"
+    ]
+   },
+   "sources": [
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-136716"
+   ],
+   "origin": "ai_draft_human_reviewed",
+   "status": "in_review",
+   "options": [
+    "CWE-754",
+    "CWE-79",
+    "CWE-89",
+    "CWE-200"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "caso-2026-W49-02",
+   "type": "multiple_choice",
+   "prompt": "Qual das versões abaixo NÃO está incluída nos intervalos vulneráveis do Drupal core?",
+   "explanation": "A vulnerabilidade afeta até a versão 11.4.14; a versão 11.5.0 está fora desses intervalos e, portanto, não é vulnerável. As demais versões estão dentro dos intervalos especificados no relatório.",
+   "difficulty": 2,
+   "objectives": [
+    {
+     "exam": "NUCLEO",
+     "code": "Versões afetadas"
+    }
+   ],
+   "related": {
+    "cve": [
+     "CVE-2026-136716"
+    ]
+   },
+   "sources": [
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-136716"
+   ],
+   "origin": "ai_draft_human_reviewed",
+   "status": "in_review",
+   "options": [
+    "10.6.23",
+    "11.3.23",
+    "11.5.0",
+    "11.4.14"
+   ],
+   "answer": 2
+  },
+  {
+   "id": "caso-2026-W49-03",
+   "type": "multiple_choice",
+   "prompt": "Qual das seguintes ações NÃO consta nas recomendações oficiais para mitigação da CVE-2026-136716?",
+   "explanation": "As três primeiras opções são recomendadas explicitamente no relatório. Alterar a senha padrão do administrador, embora seja boa prática, não foi mencionada como medida específica para essa vulnerabilidade.",
+   "difficulty": 2,
+   "objectives": [
+    {
+     "exam": "NUCLEO",
+     "code": "Mitigações"
+    }
+   ],
+   "related": {
+    "cve": [
+     "CVE-2026-136716"
+    ]
+   },
+   "sources": [
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-136716"
+   ],
+   "origin": "ai_draft_human_reviewed",
+   "status": "in_review",
+   "options": [
+    "Aplicar o patch oficial do Drupal",
+    "Avaliar a exposição à internet e aplicar mitigações da CISA",
+    "Manter o Drupal core atualizado",
+    "Alterar a senha padrão do administrador"
+   ],
+   "answer": 3
+  },
+  {
+   "id": "caso-2026-W49-04",
+   "type": "flashcard",
+   "prompt": "Qual é a classificação de severidade CVSS da vulnerabilidade CVE-2026-136716?",
+   "explanation": "O vetor CVSS 3.1 indica severidade CRITICAL com pontuação base de 9.8, refletindo o alto risco de comprometimento total do site.",
+   "difficulty": 1,
+   "objectives": [
+    {
+     "exam": "NUCLEO",
+     "code": "CVSS"
+    }
+   ],
+   "related": {
+    "cve": [
+     "CVE-2026-136716"
+    ]
+   },
+   "sources": [
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-136716"
+   ],
+   "origin": "ai_draft_human_reviewed",
+   "status": "in_review",
+   "answer": "CRITICAL (base score 9.8)"
+  },
+  {
+   "id": "caso-2026-W49-05",
+   "type": "flashcard",
+   "prompt": "O que a vulnerabilidade permite que um atacante faça sem autenticação?",
+   "explanation": "A falha permite que um invasor remoto explore o instalador exposto e tome controle total do site quando ele está em um estado de instalação atípico.",
+   "difficulty": 1,
+   "objectives": [
+    {
+     "exam": "NUCLEO",
+     "code": "Impacto"
+    }
+   ],
+   "related": {
+    "cve": [
+     "CVE-2026-136716"
+    ]
+   },
+   "sources": [
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-136716"
+   ],
+   "origin": "ai_draft_human_reviewed",
+   "status": "in_review",
+   "answer": "Assumir o controle de sites Drupal em estado de instalação incompleto ou incomum"
+  },
+  {
+   "id": "caso-2026-W49-06",
+   "type": "flashcard",
+   "prompt": "Qual diretiva da CISA deve ser considerada ao mitigar essa vulnerabilidade?",
+   "explanation": "A recomendação menciona a conformidade com a diretriz BOD 26-04 da CISA para reduzir a superfície de ataque e monitorar indicadores de comprometimento.",
+   "difficulty": 1,
+   "objectives": [
+    {
+     "exam": "NUCLEO",
+     "code": "Diretriz CISA"
+    }
+   ],
+   "related": {
+    "cve": [
+     "CVE-2026-136716"
+    ]
+   },
+   "sources": [
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-136716"
+   ],
+   "origin": "ai_draft_human_reviewed",
+   "status": "in_review",
+   "answer": "BOD 26-04"
+  }
+ ]
+}
