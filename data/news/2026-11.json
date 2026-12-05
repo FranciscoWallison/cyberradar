@@ -119,6 +119,9 @@
   "url": "https://thehackernews.com/2026/11/new-weight2shell-attack-hides-ai.html"
  },
  {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "outro",
   "cluster": "86e212725e614ccf",
   "cves": [],
   "excerpt": "How Copilot code review combines independent AI reviewers to find more bugs with less noise. The post More agents, fewer blind spots: Inside GitHub Copilot code review appeared first on The GitHub Blog .",
@@ -127,7 +130,9 @@
   "lang": "en",
   "published": "2026-11-30T17:30:00Z",
   "source": "GitHub Security Lab",
+  "summary_pt": "O post explica como o recurso de revisão de código do GitHub Copilot usa múltiplos revisores de IA independentes para detectar mais bugs com menos ruído.",
   "title": "More agents, fewer blind spots: Inside GitHub Copilot code review",
+  "title_pt": "Mais agentes, menos pontos cegos: Por dentro da revisão de código do GitHub Copilot",
   "url": "https://blog.github.com/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review"
  },
  {
@@ -201,6 +206,9 @@
   "url": "https://github.blog/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github"
  },
  {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "vulnerabilidade",
   "cluster": "dfe6a727ca343e6a",
   "cves": [],
   "excerpt": "More repositories are opening a private channel for vulnerability reports—and researchers are using it at record scale. Here’s what the data tells us about adoption, response times, advisory metadata, and the work ahead. The post Private vulnerability reporting is reshaping open…",
@@ -209,7 +217,9 @@
   "lang": "en",
   "published": "2026-11-30T16:00:00Z",
   "source": "GitHub Security Lab",
+  "summary_pt": "A matéria mostra que cada vez mais repositórios adotam canais privados para relatar vulnerabilidades, e que pesquisadores estão usando esses canais em escala recorde, destacando métricas de adoção e tempos de resposta.",
   "title": "Private vulnerability reporting is reshaping open source security on GitHub",
+  "title_pt": "Relato privado de vulnerabilidades está remodelando a segurança de código aberto no GitHub",
   "url": "https://blog.github.com/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github"
  },
  {
@@ -888,7 +898,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "84c049a701a58ce6",
+  "cluster": "659149ed49d822a8",
   "cves": [
    "CVE-2026-62840"
   ],
@@ -1372,6 +1382,9 @@
   "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-critical-unpatched-flaw-in-danfoss-refrigeration-controllers"
  },
  {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "outro",
   "cluster": "4a39cf57bb34d2ba",
   "cves": [],
   "excerpt": "Now that code ships faster than ever, you have more time to spend on projects just for the fun of it. Here’s what we can learn through that process as developers. The post Art of play in the age of AI appeared first on The GitHub Blog .",
@@ -1380,7 +1393,9 @@
   "lang": "en",
   "published": "2026-11-25T16:00:00Z",
   "source": "GitHub Security Lab",
+  "summary_pt": "O artigo discute como, com a aceleração da entrega de código, os desenvolvedores podem dedicar mais tempo a projetos lúdicos e o que se pode aprender com essa prática.",
   "title": "Art of play in the age of AI",
+  "title_pt": "A arte de brincar na era da IA",
   "url": "https://blog.github.com/news-insights/company-news/art-of-play-in-the-age-of-ai"
  },
  {
@@ -1435,6 +1450,9 @@
   "url": "https://www.bleepingcomputer.com/news/security/infratrust-warns-of-exploited-supply-chain-flaws-in-network-appliances"
  },
  {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "outro",
   "cluster": "aceccf6d26d1bb4a",
   "cves": [],
   "excerpt": "Learn how to assess a legacy application, choose a bounded modernization step, and reuse the method with a GitHub Copilot agent skill. The post How to choose the next safe step in application modernization appeared first on The GitHub Blog .",
@@ -1443,7 +1461,9 @@
   "lang": "en",
   "published": "2026-11-25T15:00:00Z",
   "source": "GitHub Security Lab",
+  "summary_pt": "O texto apresenta um método para avaliar aplicações legadas, selecionar um passo de modernização limitado e reutilizar a abordagem com habilidades de agentes do GitHub Copilot.",
   "title": "How to choose the next safe step in application modernization",
+  "title_pt": "Como escolher o próximo passo seguro na modernização de aplicações",
   "url": "https://blog.github.com/ai-and-ml/github-copilot/how-to-choose-the-next-safe-step-in-application-modernization"
  },
  {
@@ -2011,6 +2031,9 @@
   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-112732"
  },
  {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "outro",
   "cluster": "be4b0f16e6b917fc",
   "cves": [],
   "excerpt": "The developer you’re shopping for hasn’t shared their holiday wish list with you yet? Check out these gifts, plus our Black Friday discount all week long. The post These are the gifts developers will actually want appeared first on The GitHub Blog .",
@@ -2019,7 +2042,9 @@
   "lang": "en",
   "published": "2026-11-24T16:00:00Z",
   "source": "GitHub Security Lab",
+  "summary_pt": "A publicação lista sugestões de presentes que realmente agradam desenvolvedores, incluindo uma promoção de Black Friday.",
   "title": "These are the gifts developers will actually want",
+  "title_pt": "Estes são os presentes que os desenvolvedores realmente vão querer",
   "url": "https://blog.github.com/news-insights/company-news/these-are-the-gifts-developers-will-actually-want"
  },
  {
@@ -2628,7 +2653,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "84c049a701a58ce6",
+  "cluster": "659149ed49d822a8",
   "cves": [
    "CVE-2026-70175"
   ],
@@ -2666,7 +2691,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "84c049a701a58ce6",
+  "cluster": "659149ed49d822a8",
   "cves": [
    "CVE-2026-96225"
   ],
@@ -2685,7 +2710,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "84c049a701a58ce6",
+  "cluster": "659149ed49d822a8",
   "cves": [
    "CVE-2026-96233"
   ],
@@ -2704,7 +2729,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "84c049a701a58ce6",
+  "cluster": "659149ed49d822a8",
   "cves": [
    "CVE-2026-109481"
   ],

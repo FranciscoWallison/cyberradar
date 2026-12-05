@@ -2,6 +2,42 @@
  {
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
+  "category": "malware",
+  "cluster": "dc6c0bc0d480b26c",
+  "cves": [],
+  "excerpt": "The official website of computer accessory manufacturer G.SKILL has been hacked, and threat actors have modified software download links to distribute malware that acts as a backdoor on Windows devices. [...]",
+  "id": "dc6c0bc0d480b26c",
+  "kind": "news",
+  "lang": "en",
+  "published": "2026-12-04T21:56:42Z",
+  "source": "BleepingComputer",
+  "summary_pt": "O site oficial da G.SKILL foi comprometido e links de download foram alterados para espalhar um backdoor em dispositivos Windows.",
+  "title": "G.SKILL website hacked to distribute malware in software downloads",
+  "title_pt": "Site da G.SKILL é invadido para distribuir malware em downloads de software",
+  "url": "https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads"
+ },
+ {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "vulnerabilidade",
+  "cluster": "8c9e07c24d82057a",
+  "cves": [
+   "CVE-2026-136858"
+  ],
+  "excerpt": "Hackers are targeting JetBrains TeamCity On-Premises in attacks that exploit a critical vulnerability tracked as CVE-2026-136858 to hijack build agents. [...]",
+  "id": "4d6752de58a46c45",
+  "kind": "news",
+  "lang": "en",
+  "published": "2026-12-04T19:18:19Z",
+  "source": "BleepingComputer",
+  "summary_pt": "Hackers estão atacando o TeamCity on-premises usando a vulnerabilidade CVE-2026-136858 para assumir agentes de compilação.",
+  "title": "Critical JetBrains TeamCity flaw exploited to hijack build agents",
+  "title_pt": "Falha crítica no JetBrains TeamCity explorada para sequestrar agentes de build",
+  "url": "https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents"
+ },
+ {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
   "category": "politica-regulacao",
   "cluster": "ae222cd99fc68e81",
   "cves": [],
@@ -134,6 +170,27 @@
   "title": "GitHub Commit History Exposes 80,409 Espionage Commands From Chinese-Speaking Hackers",
   "title_pt": "Histórico de Commits no GitHub Exibe 80.409 Comandos de Espionagem de Hackers Falantes de Chinês",
   "url": "https://thehackernews.com/2026/12/github-commit-history-exposes-80409.html"
+ },
+ {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "vulnerabilidade",
+  "cluster": "659149ed49d822a8",
+  "cves": [
+   "CVE-2026-80325",
+   "CVE-2026-80326",
+   "CVE-2026-139934"
+  ],
+  "excerpt": "CISA has added three new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-80325 Ping Identity PingIDM Incorrect Permission Assignment for Critical Resource Vulnerability CVE-2026-80326 Ping Identity PingIDM…",
+  "id": "b9e90edbbeed782f",
+  "kind": "official",
+  "lang": "en",
+  "published": "2026-12-04T12:00:00Z",
+  "source": "CISA — Cybersecurity Advisories",
+  "summary_pt": "CISA incluiu três novas vulnerabilidades ao catálogo KEV, com evidências de exploração ativa.",
+  "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
+  "title_pt": "CISA adiciona três vulnerabilidades conhecidas exploradas ao catálogo",
+  "url": "https://www.cisa.gov/news-events/alerts/2026/12/04/cisa-adds-three-known-exploited-vulnerabilities-catalog"
  },
  {
   "ai_model": "groq/openai/gpt-oss-120b",
@@ -621,7 +678,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "84c049a701a58ce6",
+  "cluster": "659149ed49d822a8",
   "cves": [
    "CVE-2026-69515"
   ],
@@ -659,7 +716,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "84c049a701a58ce6",
+  "cluster": "659149ed49d822a8",
   "cves": [
    "CVE-2026-118743"
   ],
@@ -678,7 +735,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "84c049a701a58ce6",
+  "cluster": "659149ed49d822a8",
   "cves": [
    "CVE-2026-139934"
   ],
@@ -1210,6 +1267,9 @@
   "url": "https://www.bleepingcomputer.com/news/security/ai-agents-are-turning-the-open-web-into-a-checkpoint-web"
  },
  {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "vazamento",
   "cluster": "4327463873032ec6",
   "cves": [],
   "excerpt": "pCloud Pass has notified users that encrypted copies of their vault data were exposed during the recently disclosed cyberattack. [...]",
@@ -1218,7 +1278,9 @@
   "lang": "en",
   "published": "2026-12-02T16:06:23Z",
   "source": "BleepingComputer",
+  "summary_pt": "Usuários foram informados que cópias criptografadas de seus cofres de senha foram expostas em um ataque recente.",
   "title": "pCloud confirms hackers accessed encrypted password vaults",
+  "title_pt": "pCloud confirma acesso de hackers a cofres de senhas criptografados",
   "url": "https://www.bleepingcomputer.com/news/security/pcloud-confirms-hackers-accessed-encrypted-password-vaults"
  },
  {
@@ -1241,6 +1303,9 @@
   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-112732"
  },
  {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "patch",
   "cluster": "9d4e2a296b477b3d",
   "cves": [],
   "excerpt": "Three security flaws fixed in Android 17 QPR2 could let an attacker run code on a device without any action from its user, according to the CVE descriptions Google wrote for them. They sit among 85 flaws the company disclosed yesterday in the quarterly release's security notes,…",
@@ -1249,7 +1314,9 @@
   "lang": "en",
   "published": "2026-12-02T15:30:43Z",
   "source": "The Hacker News",
+  "summary_pt": "Três vulnerabilidades críticas foram corrigidas no Android 17 QPR2, permitindo execução remota de código sem ação do usuário.",
   "title": "Google Fixes Android Video Decoder and IMS Flaws That Could Allow RCE Without User Interaction",
+  "title_pt": "Google corrige falhas no decodificador de vídeo e IMS do Android que permitiam RCE sem interação do usuário",
   "url": "https://thehackernews.com/2026/12/google-fixes-android-video-decoder-and.html"
  },
  {
@@ -2017,6 +2084,9 @@
   "url": "https://www.securityweek.com/canadian-government-detects-suspected-ai-assisted-cyberattack-warns-some-services-may-go-offline"
  },
  {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "vulnerabilidade",
   "cluster": "63df87ddc53370d4",
   "cves": [],
   "excerpt": "Insufficient validation allows attackers to cause a website to download a malicious payload, leading to unauthenticated code execution. The post Critical WordPress WP Rocket Vulnerability Exploited Days After Patching appeared first on SecurityWeek .",
@@ -2025,10 +2095,15 @@
   "lang": "en",
   "published": "2026-12-01T10:59:57Z",
   "source": "SecurityWeek",
+  "summary_pt": "Falha de validação insuficiente permite que atacantes façam download de payload malicioso e executem código não autenticado logo após o patch.",
   "title": "Critical WordPress WP Rocket Vulnerability Exploited Days After Patching",
+  "title_pt": "Vulnerabilidade crítica no WP Rocket do WordPress é explorada dias após correção",
   "url": "https://www.securityweek.com/critical-wordpress-wp-rocket-vulnerability-exploited-days-after-patching"
  },
  {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "politica-regulacao",
   "cluster": "c363d6d01c826a81",
   "cves": [],
   "excerpt": "The US Cybersecurity and Infrastructure Security Agency (CISA) warned on Monday that attackers are using AI tools to target federal agencies' networks. [...]",
@@ -2037,10 +2112,15 @@
   "lang": "en",
   "published": "2026-12-01T10:47:28Z",
   "source": "BleepingComputer",
+  "summary_pt": "A agência CISA avisou que invasores estão empregando ferramentas de IA para comprometer redes de agências governamentais dos EUA.",
   "title": "CISA warns of hackers using AI tools to target federal agencies",
+  "title_pt": "CISA alerta que hackers usam ferramentas de IA para atacar agências federais",
   "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-hackers-using-ai-tools-to-target-federal-agencies"
  },
  {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "vulnerabilidade",
   "cluster": "956b0d2e2aecd3cf",
   "cves": [],
   "excerpt": "ARTEX, the autonomous AI penetration-testing tool that criminals have used this year to break into banks and other organizations worldwide, can be compromised by the systems it is sent to attack. In controlled lab tests published late last week, two security teams separately got…",
@@ -2049,10 +2129,15 @@
   "lang": "en",
   "published": "2026-12-01T10:23:27Z",
   "source": "The Hacker News",
+  "summary_pt": "Testes demonstraram que o ARTEX, ferramenta autônoma de pentest IA, pode ser comprometido pelos sistemas que ele tenta atacar.",
   "title": "ARTEX AI Hacking Tool Used by Cybercriminals Can Be Hacked by Its Own Targets",
+  "title_pt": "Ferramenta de hacking IA ARTEX usada por cibercriminosos pode ser hackeada por suas próprias vítimas",
   "url": "https://thehackernews.com/2026/12/artex-ai-hacking-tool-used-by.html"
  },
  {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "apt-espionagem",
   "cluster": "cab8c362c90d91f6",
   "cves": [],
   "excerpt": "Members of Azerbaijani civil society have been the target of a campaign designed to deliver a previously undocumented Windows malware family called Protopterus. According to a joint investigation by Access Now's Digital Security Helpline, the University of Toronto's Citizen Lab,…",
@@ -2061,7 +2146,9 @@
   "lang": "en",
   "published": "2026-12-01T09:37:01Z",
   "source": "The Hacker News",
+  "summary_pt": "Uma campanha de espionagem distribuiu o malware Windows desconhecido Protopterus, visando familiares de presos políticos azerbaijanos.",
   "title": "New Protopterus Windows Spyware Found Targeting Families of Azerbaijani Political Prisoners",
+  "title_pt": "Novo spyware Windows Protopterus encontrado, mirando famílias de presos políticos do Azerbaijão",
   "url": "https://thehackernews.com/2026/12/new-protopterus-windows-spyware-found.html"
  },
  {
@@ -2122,6 +2209,9 @@
   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2022-35737"
  },
  {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "vazamento",
   "cluster": "814be0889e3f5fe7",
   "cves": [],
   "excerpt": "Japan’s largest power producer confirms hackers stole 400 records, potentially including email addresses and business partner information. The post Hackers Exfiltrate Data From Japanese Power Giant JERA appeared first on SecurityWeek .",
@@ -2130,10 +2220,15 @@
   "lang": "en",
   "published": "2026-12-01T09:01:01Z",
   "source": "SecurityWeek",
+  "summary_pt": "Hackers conseguiram extrair cerca de 400 registros da JERA, incluindo possivelmente endereços de e‑mail e informações de parceiros comerciais.",
   "title": "Hackers Exfiltrate Data From Japanese Power Giant JERA",
+  "title_pt": "Hackers exfiltram dados da gigante de energia japonesa JERA",
   "url": "https://www.securityweek.com/hackers-exfiltrate-data-from-japanese-power-giant-jera"
  },
  {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "vulnerabilidade",
   "cluster": "60f5397ddda86f7e",
   "cves": [],
   "excerpt": "A crafted USB device can make an unpatched Linux machine run an attacker's command as root, without anyone logging in, mounting a drive, or clicking anything, researchers at Drivesec showed yesterday. The flaw, dubbed \"USB2Shell,\" is in the Linux kernel, which scans a USB…",
@@ -2142,10 +2237,15 @@
   "lang": "en",
   "published": "2026-12-01T07:38:25Z",
   "source": "The Hacker News",
+  "summary_pt": "Uma vulnerabilidade chamada USB2Shell permite que um dispositivo USB malicioso execute comandos como root em sistemas Linux não corrigidos, sem necessidade de login ou interação do usuário.",
   "title": "USB2Shell Linux Kernel Flaw Lets Malicious USB Devices Gain Root Access Without Login",
+  "title_pt": "Falha USB2Shell no kernel Linux permite que dispositivos USB maliciosos obtenham acesso root sem login",
   "url": "https://thehackernews.com/2026/12/usb2shell-linux-kernel-flaw-lets.html"
  },
  {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "outro",
   "cluster": "13e16b25aab98e36",
   "cves": [],
   "excerpt": "Xerox is replacing printer service labels in the UK after QR codes linked to an expired legacy domain now displaying adult content. The company says certain devices are affected and is advising customers not to use the QR codes while replacement labels are rolled out. [...]",
@@ -2154,10 +2254,15 @@
   "lang": "en",
   "published": "2026-12-01T07:00:00Z",
   "source": "BleepingComputer",
+  "summary_pt": "A Xerox está substituindo etiquetas QR de impressoras no Reino Unido porque os códigos apontavam para um domínio expirado que exibe conteúdo adulto, recomendando que os clientes evitem usá‑los até a troca.",
   "title": "Xerox replacing UK printer QR labels after old domain serves porn",
+  "title_pt": "Xerox substitui etiquetas QR de impressoras no Reino Unido após domínio antigo exibir conteúdo pornográfico",
   "url": "https://www.bleepingcomputer.com/news/security/xerox-replacing-uk-printer-qr-labels-after-old-domain-serves-porn"
  },
  {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "pesquisa",
   "cluster": "f2be19ac10feabaf",
   "cves": [],
   "excerpt": "Anthropic is delaying the training of its latest artificial intelligence model by at least six weeks to make sure it meets safety standards. The post Anthropic Delays the Training of Its Latest AI Model Over Safety Concerns appeared first on SecurityWeek .",
@@ -2166,10 +2271,15 @@
   "lang": "en",
   "published": "2026-12-01T06:56:20Z",
   "source": "SecurityWeek",
+  "summary_pt": "A Anthropic decidiu postergar o treinamento de seu novo modelo de IA em pelo menos seis semanas para garantir que ele atenda aos requisitos de segurança.",
   "title": "Anthropic Delays the Training of Its Latest AI Model Over Safety Concerns",
+  "title_pt": "Anthropic adia o treinamento de seu modelo de IA mais recente por preocupações de segurança",
   "url": "https://www.securityweek.com/anthropic-delays-the-training-of-its-latest-ai-model-over-safety-concerns"
  },
  {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "apt-espionagem",
   "cluster": "32213a0307af4ca8",
   "cves": [],
   "excerpt": "A breach of Canada's online system for military and strategic export permits was uncovered last Wednesday, during weeks of unauthorized activity on federal networks that the government suspects involved AI-enabled tools. Global Affairs Canada, the country's foreign ministry,…",
@@ -2178,7 +2288,9 @@
   "lang": "en",
   "published": "2026-12-01T06:26:48Z",
   "source": "The Hacker News",
+  "summary_pt": "Foi detectada uma invasão ao sistema online de licenças de exportação militar do Canadá, com indícios de uso de ferramentas habilitadas por IA.",
   "title": "Hackers Breach Canada's Military Export Permit System in Suspected AI-Assisted Attack",
+  "title_pt": "Hackers invadem o sistema de permissões de exportação militar do Canadá em ataque suspeito assistido por IA",
   "url": "https://thehackernews.com/2026/12/hackers-breach-canadas-military-export.html"
  },
  {
@@ -2201,6 +2313,9 @@
   "url": "https://thehackernews.com/2026/12/hackers-target-critical-wp-rocket-flaw.html"
  },
  {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "politica-regulacao",
   "cluster": "667033c327404be6",
   "cves": [],
   "excerpt": "Google on Monday said it's introducing a new granular setting that gives users more control of their data, allowing them to opt out of their data being used to train artificial intelligence (AI) models while keeping their search history enabled. \"With this update, you can keep…",
@@ -2209,7 +2324,9 @@
   "lang": "en",
   "published": "2026-12-01T05:27:31Z",
   "source": "The Hacker News",
+  "summary_pt": "O Google lançou uma configuração que permite aos usuários impedir que seus dados sejam usados para treinar IA, sem perder o histórico de buscas.",
   "title": "Google to Let Users Stop AI Training on Their Data Without Losing Search History",
+  "title_pt": "Google permite que usuários impeçam o treinamento de IA com seus dados sem perder histórico de buscas",
   "url": "https://thehackernews.com/2026/12/google-to-let-users-stop-ai-training-on.html"
  },
  {
@@ -2232,6 +2349,9 @@
   "url": "https://thehackernews.com/2026/12/hackers-exploit-rejetto-hfs-to-target.html"
  },
  {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "pesquisa",
   "cluster": "5f77d822e913974c",
   "cves": [],
   "excerpt": "A quantum algorithm found by Anthropic's unreleased Claude models can, in theory, solve some of the math problems behind ML-KEM and ML-DSA faster than any previously known method as key sizes grow, the company said yesterday. The two schemes are the standards meant to keep data…",
@@ -2240,7 +2360,9 @@
   "lang": "en",
   "published": "2026-12-01T02:29:47Z",
   "source": "The Hacker News",
+  "summary_pt": "Um algoritmo quântico descoberto pelos modelos Claude da Anthropic pode, em teoria, acelerar a resolução dos problemas matemáticos do ML‑KEM e ML‑DSA, embora ainda não seja viável na prática.",
   "title": "Claude AI Finds Quantum Attack on ML-KEM and ML-DSA Math, but It Is Far From Practical",
+  "title_pt": "Claude IA descobre ataque quântico ao ML-KEM e ML-DSA, mas ainda está longe de ser prático",
   "url": "https://thehackernews.com/2026/12/anthropics-ai-discovers-new-attack-on.html"
  }
 ]
