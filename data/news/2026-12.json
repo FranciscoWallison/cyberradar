@@ -2,6 +2,329 @@
  {
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
+  "category": "vulnerabilidade",
+  "cluster": "cc0e8ba3fbf777d5",
+  "cves": [
+   "CVE-2026-91745"
+  ],
+  "excerpt": "Information published.",
+  "id": "9b02d2209bcbae7d",
+  "kind": "vendor",
+  "lang": "en",
+  "published": "2026-12-06T09:32:02Z",
+  "source": "Microsoft Security Response Center",
+  "summary_pt": "A Microsoft Security Response Center divulgou informações sobre a vulnerabilidade CVE-2026-91745 no Chromium, que permite uso após liberação de memória.",
+  "title": "Chromium CVE-2026-91745: Use after free",
+  "title_pt": "Chromium CVE-2026-91745: Uso após liberação de memória",
+  "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-91745"
+ },
+ {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "vulnerabilidade",
+  "cluster": "b608ed67b7e2b39a",
+  "cves": [
+   "CVE-2026-91728"
+  ],
+  "excerpt": "Information published.",
+  "id": "b608ed67b7e2b39a",
+  "kind": "vendor",
+  "lang": "en",
+  "published": "2026-12-06T09:31:54Z",
+  "source": "Microsoft Security Response Center",
+  "summary_pt": "A Microsoft Security Response Center publicou detalhes da vulnerabilidade CVE-2026-91728 no Chromium, que envolve um estouro de inteiro.",
+  "title": "Chromium CVE-2026-91728: Integer overflow",
+  "title_pt": "Chromium CVE-2026-91728: estouro de inteiro",
+  "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-91728"
+ },
+ {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "vulnerabilidade",
+  "cluster": "cc0e8ba3fbf777d5",
+  "cves": [
+   "CVE-2026-87625"
+  ],
+  "excerpt": "Information published.",
+  "id": "1b320c123f7d05be",
+  "kind": "vendor",
+  "lang": "en",
+  "published": "2026-12-06T09:28:06Z",
+  "source": "Microsoft Security Response Center",
+  "summary_pt": "A Microsoft Security Response Center divulgou a vulnerabilidade CVE-2026-87625 no Chromium, permitindo uso após liberação de memória no motor V8.",
+  "title": "Chromium CVE-2026-87625: Use after free in V8",
+  "title_pt": "Chromium CVE-2026-87625: Uso após liberação de memória no V8",
+  "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-87625"
+ },
+ {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "vulnerabilidade",
+  "cluster": "dc71fb727f378a4a",
+  "cves": [
+   "CVE-2026-87612"
+  ],
+  "excerpt": "Information published.",
+  "id": "7d6188ea53e148b4",
+  "kind": "vendor",
+  "lang": "en",
+  "published": "2026-12-06T09:28:00Z",
+  "source": "Microsoft Security Response Center",
+  "summary_pt": "A Microsoft Security Response Center publicou informações sobre a vulnerabilidade CVE-2026-87612 no Chromium, que apresenta confusão de tipo no V8.",
+  "title": "Chromium CVE-2026-87612: Type confusion in V8",
+  "title_pt": "Chromium CVE-2026-87612: Confusão de tipo no V8",
+  "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-87612"
+ },
+ {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "vulnerabilidade",
+  "cluster": "0e9c0e545de9543d",
+  "cves": [
+   "CVE-2026-87601"
+  ],
+  "excerpt": "Information published.",
+  "id": "43221078c59a1ebd",
+  "kind": "vendor",
+  "lang": "en",
+  "published": "2026-12-06T09:27:55Z",
+  "source": "Microsoft Security Response Center",
+  "summary_pt": "A Microsoft Security Response Center divulgou a vulnerabilidade CVE-2026-87601 no Chromium, envolvendo uma condição de corrida no motor V8.",
+  "title": "Chromium CVE-2026-87601: Race condition in V8",
+  "title_pt": "Chromium CVE-2026-87601: Condição de corrida no V8",
+  "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-87601"
+ },
+ {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "vulnerabilidade",
+  "cluster": "cc0e8ba3fbf777d5",
+  "cves": [
+   "CVE-2026-87587"
+  ],
+  "excerpt": "Information published.",
+  "id": "ee26d69e2ca5fdd7",
+  "kind": "vendor",
+  "lang": "en",
+  "published": "2026-12-06T09:27:49Z",
+  "source": "Microsoft Security Response Center",
+  "summary_pt": "A Microsoft Security Response Center publicou detalhes da vulnerabilidade CVE-2026-87587 no Chromium, que permite uso após liberação de memória no V8.",
+  "title": "Chromium CVE-2026-87587: Use after free in V8",
+  "title_pt": "Chromium CVE-2026-87587: Uso após liberação de memória no V8",
+  "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-87587"
+ },
+ {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "vulnerabilidade",
+  "cluster": "cc0e8ba3fbf777d5",
+  "cves": [
+   "CVE-2026-87536"
+  ],
+  "excerpt": "Information published.",
+  "id": "4a83da39a1fec151",
+  "kind": "vendor",
+  "lang": "en",
+  "published": "2026-12-06T09:27:43Z",
+  "source": "Microsoft Security Response Center",
+  "summary_pt": "A Microsoft Security Response Center divulgou a vulnerabilidade CVE-2026-87536 no Chromium, permitindo uso após liberação de memória no motor V8.",
+  "title": "Chromium CVE-2026-87536: Use after free in V8",
+  "title_pt": "Chromium CVE-2026-87536: Uso após liberação de memória no V8",
+  "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-87536"
+ },
+ {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "vulnerabilidade",
+  "cluster": "8d2de54cd5e0c6fb",
+  "cves": [
+   "CVE-2026-87489"
+  ],
+  "excerpt": "Information published.",
+  "id": "8d2de54cd5e0c6fb",
+  "kind": "vendor",
+  "lang": "en",
+  "published": "2026-12-06T09:27:37Z",
+  "source": "Microsoft Security Response Center",
+  "summary_pt": "A Microsoft Security Response Center publicou informações sobre a vulnerabilidade CVE-2026-87489 no Chromium, que causa corrupção de memória no V8.",
+  "title": "Chromium CVE-2026-87489: Memory corruption in V8",
+  "title_pt": "Chromium CVE-2026-87489: Corrupção de memória no V8",
+  "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-87489"
+ },
+ {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "vulnerabilidade",
+  "cluster": "2791e2d7d3dd68df",
+  "cves": [
+   "CVE-2021-24112"
+  ],
+  "excerpt": "Information published.",
+  "id": "dbd256ee0b4d3d52",
+  "kind": "vendor",
+  "lang": "en",
+  "published": "2026-12-06T09:18:01Z",
+  "source": "Microsoft Security Response Center",
+  "summary_pt": "A vulnerabilidade foi divulgada pelo Microsoft Security Response Center.",
+  "title": "CVE-2021-24112 .NET Core Remote Code Execution Vulnerability",
+  "title_pt": "CVE-2021-24112: Vulnerabilidade de Execução Remota de Código no .NET Core",
+  "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2021-24112"
+ },
+ {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "vulnerabilidade",
+  "cluster": "cc0e8ba3fbf777d5",
+  "cves": [
+   "CVE-2024-4558"
+  ],
+  "excerpt": "Information published.",
+  "id": "308b96cf20a83125",
+  "kind": "vendor",
+  "lang": "en",
+  "published": "2026-12-06T09:14:56Z",
+  "source": "Microsoft Security Response Center",
+  "summary_pt": "A vulnerabilidade foi divulgada pelo Microsoft Security Response Center.",
+  "title": "Chromium: CVE-2024-4558 Use after free in ANGLE",
+  "title_pt": "Chromium: CVE-2024-4558 Uso após liberação (use‑after‑free) no ANGLE",
+  "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2024-4558"
+ },
+ {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "vulnerabilidade",
+  "cluster": "dc71fb727f378a4a",
+  "cves": [
+   "CVE-2024-4058"
+  ],
+  "excerpt": "Information published.",
+  "id": "a79cbb2d21c2906c",
+  "kind": "vendor",
+  "lang": "en",
+  "published": "2026-12-06T09:14:37Z",
+  "source": "Microsoft Security Response Center",
+  "summary_pt": "A vulnerabilidade foi divulgada pelo Microsoft Security Response Center.",
+  "title": "Chromium: CVE-2024-4058 Type Confusion in ANGLE",
+  "title_pt": "Chromium: CVE-2024-4058 Confusão de tipos no ANGLE",
+  "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2024-4058"
+ },
+ {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "vulnerabilidade",
+  "cluster": "0e9c0e545de9543d",
+  "cves": [
+   "CVE-2026-1220"
+  ],
+  "excerpt": "Information published.",
+  "id": "0e9c0e545de9543d",
+  "kind": "vendor",
+  "lang": "en",
+  "published": "2026-12-06T09:11:29Z",
+  "source": "Microsoft Security Response Center",
+  "summary_pt": "A vulnerabilidade foi divulgada pelo Microsoft Security Response Center.",
+  "title": "Chromium: CVE-2026-1220 Race in V8",
+  "title_pt": "Chromium: CVE-2026-1220 Condição de corrida no V8",
+  "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-1220"
+ },
+ {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "vulnerabilidade",
+  "cluster": "6826ff28b18aafdd",
+  "cves": [
+   "CVE-2024-21907"
+  ],
+  "excerpt": "Information published.",
+  "id": "6826ff28b18aafdd",
+  "kind": "vendor",
+  "lang": "en",
+  "published": "2026-12-06T09:10:11Z",
+  "source": "Microsoft Security Response Center",
+  "summary_pt": "A vulnerabilidade foi divulgada pelo Microsoft Security Response Center.",
+  "title": "CVE-2024-21907 VulnCheck: CVE-2024-21907 Improper Handling of Exceptional Conditions in Newtonsoft.Json",
+  "title_pt": "CVE-2024-21907: Manipulação inadequada de condições excepcionais no Newtonsoft.Json",
+  "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2024-21907"
+ },
+ {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "vulnerabilidade",
+  "cluster": "bf98e77f365ff7be",
+  "cves": [
+   "CVE-2024-21626"
+  ],
+  "excerpt": "Information published.",
+  "id": "bf98e77f365ff7be",
+  "kind": "vendor",
+  "lang": "en",
+  "published": "2026-12-06T09:10:05Z",
+  "source": "Microsoft Security Response Center",
+  "summary_pt": "A vulnerabilidade foi divulgada pelo Microsoft Security Response Center.",
+  "title": "CVE-2024-21626 GitHub: CVE-2024-21626 Container breakout through process.cwd trickery and leaked fds",
+  "title_pt": "CVE-2024-21626: Escape de contêiner via manipulação de process.cwd e descritores de arquivo vazados",
+  "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2024-21626"
+ },
+ {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "vulnerabilidade",
+  "cluster": "37bed940fc17ab6b",
+  "cves": [
+   "CVE-2023-50387"
+  ],
+  "excerpt": "Information published.",
+  "id": "37bed940fc17ab6b",
+  "kind": "vendor",
+  "lang": "en",
+  "published": "2026-12-06T09:07:57Z",
+  "source": "Microsoft Security Response Center",
+  "summary_pt": "A vulnerabilidade foi divulgada pelo Microsoft Security Response Center.",
+  "title": "CVE-2023-50387 MITRE: CVE-2023-50387 DNSSEC verification complexity can be exploited to exhaust CPU resources and stall DNS resolvers",
+  "title_pt": "CVE-2023-50387: Complexidade de verificação DNSSEC pode ser explorada para esgotar CPU e travar resolvedores DNS",
+  "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2023-50387"
+ },
+ {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "vulnerabilidade",
+  "cluster": "7f536318093d9de7",
+  "cves": [
+   "CVE-2026-111497"
+  ],
+  "excerpt": "Information published.",
+  "id": "7f536318093d9de7",
+  "kind": "vendor",
+  "lang": "en",
+  "published": "2026-12-06T09:07:01Z",
+  "source": "Microsoft Security Response Center",
+  "summary_pt": "A vulnerabilidade foi divulgada pelo Microsoft Security Response Center.",
+  "title": "CVE-2026-111497 Google: CVE-2026-111497 Buffer overflow vulnerability in the Brotli decoder",
+  "title_pt": "CVE-2026-111497: Vulnerabilidade de estouro de buffer no decodificador Brotli",
+  "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-111497"
+ },
+ {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "vulnerabilidade",
+  "cluster": "2791e2d7d3dd68df",
+  "cves": [
+   "CVE-2026-21413"
+  ],
+  "excerpt": "Information published.",
+  "id": "7ef9e08132b54dd4",
+  "kind": "vendor",
+  "lang": "en",
+  "published": "2026-12-06T09:06:57Z",
+  "source": "Microsoft Security Response Center",
+  "summary_pt": "Foi divulgada uma vulnerabilidade que permite execução remota de código na extensão Raw Image, identificada como CVE-2026-21413.",
+  "title": "CVE-2026-21413 Raw Image Extension Remote Code Execution Vulnerability",
+  "title_pt": "CVE-2026-21413 Vulnerabilidade de Execução Remota de Código na Extensão Raw Image",
+  "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-21413"
+ },
+ {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
   "category": "vazamento",
   "cluster": "90ab452b86fb6579",
   "cves": [],
@@ -1554,7 +1877,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "9bc4f8ff154626a8",
+  "cluster": "2791e2d7d3dd68df",
   "cves": [
    "CVE-2026-112732"
   ],
