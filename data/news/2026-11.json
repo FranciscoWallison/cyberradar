@@ -2999,7 +2999,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "86d05566c7a214bc",
+  "cluster": "8dee64bf666c5ac0",
   "cves": [],
   "excerpt": "Hackers exploited a vulnerability in GL.iNet's GoodCloud remote management service to install malware on some customer routers and KVM devices, the maker of travel routers and remote-access KVM hardware said in a security notice updated today. The company identified and fixed…",
   "id": "8dee64bf666c5ac0",
