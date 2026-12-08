@@ -1,0 +1,176 @@
+{
+ "title": "Caso da semana 2026-W50: CVE-2026-80325",
+ "description": "A vulnerabilidade CVE-2026-80325 no Ping Identity PingIDM permite que um usuário autenticado explore uma atribuição incorreta de permissões em recursos críticos. Ao validar objetos de política, o atacante pode injetar e executar scripts arbitrários no servidor IDM, obtendo controle não autorizado da aplicação. O incidente demonstra como permissões excessivas, mesmo em ambientes autenticados, podem ser a porta de entrada para comprometimento total, ressaltando a importância de aplicar patches, revisar configurações de permissão e monitorar atividades suspeitas.",
+ "license": "CC BY 4.0 (conteúdo próprio do projeto)",
+ "generated": {
+  "by": "groq/openai/gpt-oss-120b",
+  "promptVersion": "learn-2026-11-a",
+  "at": "2026-12-08T23:46:28Z",
+  "cve": "CVE-2026-80325"
+ },
+ "note": "RASCUNHO gerado por IA. Revise cada item, corrija o que for preciso e mude status para 'published'.",
+ "items": [
+  {
+   "id": "caso-2026-W50-01",
+   "type": "multiple_choice",
+   "prompt": "Qual tipo de vulnerabilidade descreve o CVE-2026-80325?",
+   "explanation": "A vulnerabilidade está classificada como \"Incorrect Permission Assignment\" (CWE‑732). As demais opções não correspondem ao problema relatado.",
+   "difficulty": 2,
+   "objectives": [
+    {
+     "exam": "NUCLEO",
+     "code": "Tipo de vulnerabilidade"
+    }
+   ],
+   "related": {
+    "cve": [
+     "CVE-2026-80325"
+    ]
+   },
+   "sources": [
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-80325"
+   ],
+   "origin": "ai_draft_human_reviewed",
+   "status": "in_review",
+   "options": [
+    "Injeção de SQL",
+    "Cross‑Site Scripting",
+    "Incorrect Permission Assignment",
+    "Buffer Overflow"
+   ],
+   "answer": 2
+  },
+  {
+   "id": "caso-2026-W50-02",
+   "type": "multiple_choice",
+   "prompt": "Qual condição é necessária para que o ataque seja bem‑sucedido?",
+   "explanation": "A exploração requer que o atacante já esteja autenticado no PingIDM; não é preciso acesso físico nem privilégios de administrador.",
+   "difficulty": 2,
+   "objectives": [
+    {
+     "exam": "NUCLEO",
+     "code": "Pré‑requisitos de exploração"
+    }
+   ],
+   "related": {
+    "cve": [
+     "CVE-2026-80325"
+    ]
+   },
+   "sources": [
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-80325"
+   ],
+   "origin": "ai_draft_human_reviewed",
+   "status": "in_review",
+   "options": [
+    "Acesso físico ao servidor",
+    "Ser usuário autenticado",
+    "Privilégios de administrador",
+    "Nenhum acesso necessário"
+   ],
+   "answer": 1
+  },
+  {
+   "id": "caso-2026-W50-03",
+   "type": "multiple_choice",
+   "prompt": "Qual das seguintes ações é recomendada para mitigar a vulnerabilidade?",
+   "explanation": "A correção oficial e a atualização para as versões não afetadas (7.5.4, 8.0.3 ou 8.1.2) são as medidas corretas. As demais opções aumentam o risco ou são ineficazes.",
+   "difficulty": 2,
+   "objectives": [
+    {
+     "exam": "NUCLEO",
+     "code": "Mitigação"
+    }
+   ],
+   "related": {
+    "cve": [
+     "CVE-2026-80325"
+    ]
+   },
+   "sources": [
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-80325"
+   ],
+   "origin": "ai_draft_human_reviewed",
+   "status": "in_review",
+   "options": [
+    "Desativar o firewall do IDM",
+    "Aplicar a correção oficial e atualizar para as versões 7.5.4, 8.0.3 ou 8.1.2",
+    "Permitir acesso aberto ao servidor IDM",
+    "Ignorar a vulnerabilidade até que haja um incidente"
+   ],
+   "answer": 1
+  },
+  {
+   "id": "caso-2026-W50-04",
+   "type": "flashcard",
+   "prompt": "Qual CWE está associado à vulnerabilidade do PingIDM?",
+   "explanation": "CWE‑732 descreve \"Improper Permission Assignment\", que corresponde ao problema de atribuição incorreta de permissões em recursos críticos.",
+   "difficulty": 1,
+   "objectives": [
+    {
+     "exam": "NUCLEO",
+     "code": "CWE"
+    }
+   ],
+   "related": {
+    "cve": [
+     "CVE-2026-80325"
+    ]
+   },
+   "sources": [
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-80325"
+   ],
+   "origin": "ai_draft_human_reviewed",
+   "status": "in_review",
+   "answer": "CWE-732"
+  },
+  {
+   "id": "caso-2026-W50-05",
+   "type": "flashcard",
+   "prompt": "Qual a severidade atribuída ao CVE-2026-80325?",
+   "explanation": "Tanto o vetor CVSS 3.1 quanto o CVSS 4.0 classificam a vulnerabilidade como crítica, refletindo seu alto potencial de impacto.",
+   "difficulty": 1,
+   "objectives": [
+    {
+     "exam": "NUCLEO",
+     "code": "Severidade"
+    }
+   ],
+   "related": {
+    "cve": [
+     "CVE-2026-80325"
+    ]
+   },
+   "sources": [
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-80325"
+   ],
+   "origin": "ai_draft_human_reviewed",
+   "status": "in_review",
+   "answer": "CRITICAL"
+  },
+  {
+   "id": "caso-2026-W50-06",
+   "type": "flashcard",
+   "prompt": "Qual prática de segurança ajuda a detectar a exploração dessa vulnerabilidade?",
+   "explanation": "A exploração ocorre via validação de objetos de política; monitorar esses eventos permite identificar comportamentos anômalos e responder rapidamente.",
+   "difficulty": 1,
+   "objectives": [
+    {
+     "exam": "NUCLEO",
+     "code": "Detecção"
+    }
+   ],
+   "related": {
+    "cve": [
+     "CVE-2026-80325"
+    ]
+   },
+   "sources": [
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-80325"
+   ],
+   "origin": "ai_draft_human_reviewed",
+   "status": "in_review",
+   "answer": "Monitorar atividades de validação de objetos de política"
+  }
+ ]
+}
