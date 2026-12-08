@@ -1,0 +1,70 @@
+{
+ "affected": [],
+ "aliases": [],
+ "cvss": [
+  {
+   "assigner": "GitHub (GHSA)",
+   "baseScore": 5.3,
+   "severity": null,
+   "type": "Secondary",
+   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N",
+   "version": "3.1"
+  }
+ ],
+ "cwe": [
+  "CWE-200"
+ ],
+ "description_official": "> Port of upstream [GHSA-rmjh-cf9q-pv7q](https://github.com/advisories/GHSA-rmjh-cf9q-pv7q) (CVE-2025-53887). d9 inherits the vulnerable code from Directus 9. Fixed in d9 by #426, released in `@wbce-d9/api` 12.6.1, `@wbce-d9/directus9` 12.0.21.\n\n### Summary\n\nThe exact Directus version number is incorrectly being used as OpenAPI Spec version this means that it is being exposed by the `/server/specs/oas` endpoint without authentication. \n\n### Impact\n\nWith the exact version information a malicious attacker can look for known vulnerabilities in Directus core or any of its shipped dependencies in that specific running version.",
+ "exploitation": {
+  "publicExploit": false
+ },
+ "ghsa_severity": "MEDIUM",
+ "id": "GHSA-xvm9-4w4p-2x45",
+ "lastModified": "2026-12-08T18:05:50Z",
+ "packages": [
+  {
+   "ecosystem": "npm",
+   "name": "@wbce-d9/api",
+   "patched": "12.6.1",
+   "vulnerable": "<= 12.6.0"
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@wbce-d9/directus9",
+   "patched": "12.0.21",
+   "vulnerable": "<= 12.0.20"
+  }
+ ],
+ "published": "2026-12-08T18:05:47Z",
+ "references": [
+  {
+   "kind": "analysis",
+   "tags": [],
+   "url": "https://github.com/LaWebcapsule/d9/security/advisories/GHSA-xvm9-4w4p-2x45"
+  },
+  {
+   "kind": "analysis",
+   "tags": [],
+   "url": "https://github.com/LaWebcapsule/d9/pull/426"
+  },
+  {
+   "kind": "analysis",
+   "tags": [],
+   "url": "https://github.com/LaWebcapsule/d9/commit/3a76a3a80f3c4d384d7a99277dca8c2a651e6209"
+  },
+  {
+   "kind": "analysis",
+   "tags": [],
+   "url": "https://github.com/advisories/GHSA-xvm9-4w4p-2x45"
+  }
+ ],
+ "sources": [
+  {
+   "kind": "official",
+   "license": "CC-BY-4.0",
+   "name": "GitHub Advisory Database",
+   "url": "https://github.com/advisories/GHSA-xvm9-4w4p-2x45"
+  }
+ ],
+ "title": "d9: Directus' exact version number is exposed by the OpenAPI Spec"
+}

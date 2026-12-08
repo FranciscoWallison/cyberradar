@@ -1,5 +1,1036 @@
 [
  {
+  "cluster": "dffb78c814c98f33",
+  "cves": [],
+  "excerpt": "Meet gh secure, a free command line extension that turns on the core security settings for a public repository in one pass. The post Secure your repository in two minutes with gh secure appeared first on The GitHub Blog .",
+  "id": "dffb78c814c98f33",
+  "kind": "analysis",
+  "lang": "en",
+  "published": "2026-12-08T20:06:26Z",
+  "source": "GitHub Security Lab",
+  "title": "Secure your repository in two minutes with gh secure",
+  "url": "https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure"
+ },
+ {
+  "cluster": "db45dd52836fbd36",
+  "cves": [],
+  "excerpt": "Microsoft released the Windows 10 KB5134642 extended security update, which includes this month's December 2026 Patch Tuesday fixes and a few bug fixes and security changes. [...]",
+  "id": "db45dd52836fbd36",
+  "kind": "news",
+  "lang": "en",
+  "published": "2026-12-08T19:55:16Z",
+  "source": "BleepingComputer",
+  "title": "Microsoft releases Windows 10 KB5134642 extended security update",
+  "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-windows-10-kb5134642-extended-security-update"
+ },
+ {
+  "cluster": "11217bf1a2834fba",
+  "cves": [],
+  "excerpt": "The Texas Workforce Commission (TWC) has kept its unemployment benefits portal and other online systems offline for days, citing \"emergency maintenance.\" The outage followed reports from Texas residents that attackers hijacked their accounts overnight, changing email addresses,…",
+  "id": "11217bf1a2834fba",
+  "kind": "news",
+  "lang": "en",
+  "published": "2026-12-08T19:34:56Z",
+  "source": "BleepingComputer",
+  "title": "Texas Workforce Commission down for days amid account hijack reports",
+  "url": "https://www.bleepingcomputer.com/news/security/texas-workforce-commission-down-for-days-amid-account-hijack-reports"
+ },
+ {
+  "cluster": "0a98f4aac90a8e91",
+  "cves": [],
+  "excerpt": "Today is Microsoft's December 2026 Patch Tuesday, with security updates addressing a record-breaking 1,541 vulnerabilities, including two publicly disclosed flaws and two zero-days exploited in attacks. [...]",
+  "id": "0a98f4aac90a8e91",
+  "kind": "news",
+  "lang": "en",
+  "published": "2026-12-08T19:03:53Z",
+  "source": "BleepingComputer",
+  "title": "Microsoft December 2026 Patch Tuesday fixes 1,541 flaws, four zero days",
+  "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-december-2026-patch-tuesday-fixes-1-541-flaws-four-zero-days"
+ },
+ {
+  "cluster": "9702171048781a68",
+  "cves": [],
+  "excerpt": "Two of the vulnerabilities fixed with the latest Patch Tuesday updates have been publicly disclosed. The post Microsoft’s December Patches Fix 1,300 Flaws but Not the Exchange Zero-Day appeared first on SecurityWeek .",
+  "id": "9702171048781a68",
+  "kind": "news",
+  "lang": "en",
+  "published": "2026-12-08T18:58:50Z",
+  "source": "SecurityWeek",
+  "title": "Microsoft’s December Patches Fix 1,300 Flaws but Not the Exchange Zero-Day",
+  "url": "https://www.securityweek.com/microsofts-december-patches-fix-1300-flaws-but-not-the-exchange-zero-day"
+ },
+ {
+  "cluster": "920b309576277be6",
+  "cves": [],
+  "excerpt": "A new Rust-based macOS info-stealing malware called LawfulRAT mimics system components to let its operators control infected computers and remotely manipulate installed browsers. [...]",
+  "id": "920b309576277be6",
+  "kind": "news",
+  "lang": "en",
+  "published": "2026-12-08T18:55:03Z",
+  "source": "BleepingComputer",
+  "title": "New macOS malware hides remote access behind virtual display",
+  "url": "https://www.bleepingcomputer.com/news/security/new-macos-malware-hides-remote-access-behind-virtual-display"
+ },
+ {
+  "cluster": "36db8f3ccd865058",
+  "cves": [],
+  "excerpt": "Microsoft has released the Patch Tuesday Windows 11 KB5135566 and KB5135564 cumulative updates for versions 26H2/25H2/24H2 and 26H1 to fix security vulnerabilities and bugs and add new features. [...]",
+  "id": "36db8f3ccd865058",
+  "kind": "news",
+  "lang": "en",
+  "published": "2026-12-08T18:41:02Z",
+  "source": "BleepingComputer",
+  "title": "Windows 11 KB5135566 & KB5131087 cumulative updates released",
+  "url": "https://www.bleepingcomputer.com/news/microsoft/windows-11-kb5135566-and-kb5131087-cumulative-updates-released"
+ },
+ {
+  "cluster": "68b3783ba76e5e1b",
+  "cves": [],
+  "excerpt": "Swiss food and beverage giant Nestlé is investigating a cybersecurity incident after two hacking groups claimed they breached the company's systems and stole corporate data. [...]",
+  "id": "68b3783ba76e5e1b",
+  "kind": "news",
+  "lang": "en",
+  "published": "2026-12-08T16:41:24Z",
+  "source": "BleepingComputer",
+  "title": "Nestlé investigates cyberattack claimed by two hacking groups",
+  "url": "https://www.bleepingcomputer.com/news/security/nestl-investigates-cyberattack-claimed-by-two-hacking-groups"
+ },
+ {
+  "cluster": "32abeb0b4bac1e4b",
+  "cves": [],
+  "excerpt": "Cybersecurity researchers have disclosed details of an indirect prompt injection (IDPI) campaign spanning 531 domains that transmits Git repository data from a developer machine to a third-party domain. The campaign \"tries to trick AI coding agents into pushing their codebases…",
+  "id": "32abeb0b4bac1e4b",
+  "kind": "news",
+  "lang": "en",
+  "published": "2026-12-08T16:41:03Z",
+  "source": "The Hacker News",
+  "title": "531 Websites Try to Trick AI Coding Agents Into Handing Over Entire Git Repositories",
+  "url": "https://thehackernews.com/2026/12/531-websites-try-to-trick-ai-coding.html"
+ },
+ {
+  "cluster": "a6d286efd33be03e",
+  "cves": [],
+  "excerpt": "The cybersecurity startup combines forward-deployed engineers with a specialized AI agent builder and evaluation infrastructure. The post Kora Security Emerges From Stealth Mode With $20 Million in Funding appeared first on SecurityWeek .",
+  "id": "4b6808320954970a",
+  "kind": "news",
+  "lang": "en",
+  "published": "2026-12-08T16:29:40Z",
+  "source": "SecurityWeek",
+  "title": "Kora Security Emerges From Stealth Mode With $20 Million in Funding",
+  "url": "https://www.securityweek.com/kora-security-emerges-from-stealth-mode-with-20-million-in-funding"
+ },
+ {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "vulnerabilidade",
+  "cluster": "f8d0d1935ac4bbfb",
+  "cves": [
+   "CVE-2026-125144"
+  ],
+  "excerpt": "Information published. This CVE was addressed by updates that were released in October 2026, but the CVE was inadvertently omitted from the October 2026 Security Updates. This is an informational change only. Customers who have already installed the October 2026 updates do not…",
+  "id": "fcab8eb781d6171b",
+  "kind": "vendor",
+  "lang": "en",
+  "published": "2026-12-08T16:00:00Z",
+  "source": "Microsoft Security Response Center",
+  "summary_pt": "A vulnerabilidade de elevação de privilégio no serviço Windows Isolation Session (CVE‑2026‑125144) foi corrigida nas atualizações de outubro de 2026, mas foi acidentalmente excluída do pacote de patches; quem já instalou as atualizações está protegido.",
+  "title": "CVE-2026-125144 Windows Isolation Session Service Elevation of Privilege Vulnerability",
+  "title_pt": "CVE-2026-125144 Vulnerabilidade de Elevação de Privilégio no Serviço de Sessão de Isolamento do Windows",
+  "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-125144"
+ },
+ {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "vulnerabilidade",
+  "cluster": "daa8f24c353d62ab",
+  "cves": [
+   "CVE-2026-145696"
+  ],
+  "excerpt": "Execution with unnecessary privileges in Windows Host Guardian Service allows an authorized attacker to perform tampering locally.",
+  "id": "daa8f24c353d62ab",
+  "kind": "vendor",
+  "lang": "en",
+  "published": "2026-12-08T16:00:00Z",
+  "source": "Microsoft Security Response Center",
+  "summary_pt": "Uma falha de manipulação no Windows Host Guardian Service (CVE‑2026‑145696) permite que um atacante autorizado execute ações com privilégios desnecessários e altere o serviço localmente.",
+  "title": "CVE-2026-145696 Windows Host Guardian Service Tampering Vulnerability",
+  "title_pt": "CVE-2026-145696 Vulnerabilidade de Manipulação no Serviço Host Guardian do Windows",
+  "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145696"
+ },
+ {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "vulnerabilidade",
+  "cluster": "4cf8fe65f611abcf",
+  "cves": [
+   "CVE-2026-145697"
+  ],
+  "excerpt": "Out-of-bounds read in Windows Storage allows an authorized attacker to disclose information locally.",
+  "id": "4cf8fe65f611abcf",
+  "kind": "vendor",
+  "lang": "en",
+  "published": "2026-12-08T16:00:00Z",
+  "source": "Microsoft Security Response Center",
+  "summary_pt": "A vulnerabilidade de leitura fora dos limites no Windows Storage (CVE‑2026‑145697) pode ser explorada por um atacante autorizado para revelar informações sensíveis no sistema.",
+  "title": "CVE-2026-145697 Windows Storage Information Disclosure Vulnerability",
+  "title_pt": "CVE-2026-145697 Vulnerabilidade de Divulgação de Informação no Windows Storage",
+  "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145697"
+ },
+ {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "vulnerabilidade",
+  "cluster": "f8d0d1935ac4bbfb",
+  "cves": [
+   "CVE-2026-145698"
+  ],
+  "excerpt": "Use after free in Windows Update Stack allows an authorized attacker to elevate privileges locally.",
+  "id": "0cb044a263dfccea",
+  "kind": "vendor",
+  "lang": "en",
+  "published": "2026-12-08T16:00:00Z",
+  "source": "Microsoft Security Response Center",
+  "summary_pt": "Um erro de uso após liberação (use‑after‑free) na pilha de atualização do Windows (CVE‑2026‑145698) possibilita que um atacante autorizado eleve seus privilégios no computador.",
+  "title": "CVE-2026-145698 Windows Update Stack Elevation of Privilege Vulnerability",
+  "title_pt": "CVE-2026-145698 Vulnerabilidade de Elevação de Privilégio na Pilha de Atualizações do Windows",
+  "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145698"
+ },
+ {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "vulnerabilidade",
+  "cluster": "f8d0d1935ac4bbfb",
+  "cves": [
+   "CVE-2026-109458"
+  ],
+  "excerpt": "Out-of-bounds read in Windows Parental Controls allows an authorized attacker to elevate privileges locally.",
+  "id": "68befc2eae6c21cf",
+  "kind": "vendor",
+  "lang": "en",
+  "published": "2026-12-08T16:00:00Z",
+  "source": "Microsoft Security Response Center",
+  "summary_pt": "A falha de leitura fora dos limites nos Controles Parentais do Windows (CVE‑2026‑109458) permite que um atacante autorizado aumente seus privilégios no sistema.",
+  "title": "CVE-2026-109458 Windows Parental Controls Elevation of Privilege Vulnerability",
+  "title_pt": "CVE-2026-109458 Vulnerabilidade de Elevação de Privilégio nos Controles Parentais do Windows",
+  "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-109458"
+ },
+ {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "vulnerabilidade",
+  "cluster": "4cf8fe65f611abcf",
+  "cves": [
+   "CVE-2026-139913"
+  ],
+  "excerpt": "Buffer over-read in Windows Workstation Service allows an authorized attacker to disclose information locally.",
+  "id": "bd88377ea9b3d805",
+  "kind": "vendor",
+  "lang": "en",
+  "published": "2026-12-08T16:00:00Z",
+  "source": "Microsoft Security Response Center",
+  "summary_pt": "Um estouro de buffer no serviço de estação de trabalho do Windows (CVE‑2026‑139913) pode ser usado por um atacante autorizado para obter informações confidenciais localmente.",
+  "title": "CVE-2026-139913 Windows Workstation Service Information Disclosure Vulnerability",
+  "title_pt": "CVE-2026-139913 Vulnerabilidade de Divulgação de Informação no Serviço de Estação de Trabalho do Windows",
+  "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-139913"
+ },
+ {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "vulnerabilidade",
+  "cluster": "4cb11ce00bb42993",
+  "cves": [
+   "CVE-2026-128173"
+  ],
+  "excerpt": "Heap-based buffer overflow in Microsoft Exchange Online allows an unauthorized attacker to execute code over a network.",
+  "id": "8ad449d25f6518f2",
+  "kind": "vendor",
+  "lang": "en",
+  "published": "2026-12-08T16:00:00Z",
+  "source": "Microsoft Security Response Center",
+  "summary_pt": "Um estouro de buffer no heap no Microsoft Exchange Online (CVE‑2026‑128173) permite que um atacante não autorizado execute código remotamente através da rede.",
+  "title": "CVE-2026-128173 Microsoft Exchange Online Remote Code Execution Vulnerability",
+  "title_pt": "CVE-2026-128173 Vulnerabilidade de Execução Remota de Código no Microsoft Exchange Online",
+  "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-128173"
+ },
+ {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "vulnerabilidade",
+  "cluster": "dbd256ee0b4d3d52",
+  "cves": [
+   "CVE-2026-70061"
+  ],
+  "excerpt": "Untrusted pointer dereference in Windows iSCSI allows an unauthorized attacker to execute code over a network.",
+  "id": "7fc97bdf95f8633c",
+  "kind": "vendor",
+  "lang": "en",
+  "published": "2026-12-08T16:00:00Z",
+  "source": "Microsoft Security Response Center",
+  "summary_pt": "Um ponteiro não confiável no componente iSCSI do Windows pode ser explorado por um atacante não autorizado para executar código remotamente.",
+  "title": "CVE-2026-70061 Windows iSCSI Remote Code Execution Vulnerability",
+  "title_pt": "CVE-2026-70061 Vulnerabilidade de Execução Remota de Código no Windows iSCSI",
+  "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-70061"
+ },
+ {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "vulnerabilidade",
+  "cluster": "b83e3b24a2e7a8b3",
+  "cves": [
+   "CVE-2026-58648"
+  ],
+  "excerpt": "Uncontrolled resource consumption in SQL Server allows an authorized attacker to deny service over a network.",
+  "id": "b83e3b24a2e7a8b3",
+  "kind": "vendor",
+  "lang": "en",
+  "published": "2026-12-08T16:00:00Z",
+  "source": "Microsoft Security Response Center",
+  "summary_pt": "Consumo descontrolado de recursos no Microsoft SQL Server pode ser usado por um atacante autorizado para provocar negação de serviço.",
+  "title": "CVE-2026-58648 Microsoft SQL Server Denial of Service Vulnerability",
+  "title_pt": "CVE-2026-58648 Vulnerabilidade de Negação de Serviço no Microsoft SQL Server",
+  "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-58648"
+ },
+ {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "vulnerabilidade",
+  "cluster": "f8d0d1935ac4bbfb",
+  "cves": [
+   "CVE-2026-85937"
+  ],
+  "excerpt": "Use after free in Windows Maps allows an authorized attacker to elevate privileges locally.",
+  "id": "f231821c5a90c4b2",
+  "kind": "vendor",
+  "lang": "en",
+  "published": "2026-12-08T16:00:00Z",
+  "source": "Microsoft Security Response Center",
+  "summary_pt": "Um erro de uso após liberação de memória no Windows Maps permite que um atacante autorizado eleve privilégios localmente.",
+  "title": "CVE-2026-85937 Windows Maps Elevation of Privilege Vulnerability",
+  "title_pt": "CVE-2026-85937 Vulnerabilidade de Elevação de Privilégio no Windows Maps",
+  "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-85937"
+ },
+ {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "vulnerabilidade",
+  "cluster": "f8d0d1935ac4bbfb",
+  "cves": [
+   "CVE-2026-85944"
+  ],
+  "excerpt": "Use after free in Windows Maps allows an authorized attacker to elevate privileges locally.",
+  "id": "3a271e1e343d23be",
+  "kind": "vendor",
+  "lang": "en",
+  "published": "2026-12-08T16:00:00Z",
+  "source": "Microsoft Security Response Center",
+  "summary_pt": "Um erro de uso após liberação de memória no Windows Maps permite que um atacante autorizado eleve privilégios localmente.",
+  "title": "CVE-2026-85944 Windows Maps Elevation of Privilege Vulnerability",
+  "title_pt": "CVE-2026-85944 Vulnerabilidade de Elevação de Privilégio no Windows Maps",
+  "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-85944"
+ },
+ {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "vulnerabilidade",
+  "cluster": "f8d0d1935ac4bbfb",
+  "cves": [
+   "CVE-2026-87703"
+  ],
+  "excerpt": "Use after free in Windows Maps allows an authorized attacker to elevate privileges locally.",
+  "id": "e5119f6608a4d1d7",
+  "kind": "vendor",
+  "lang": "en",
+  "published": "2026-12-08T16:00:00Z",
+  "source": "Microsoft Security Response Center",
+  "summary_pt": "Um erro de uso após liberação de memória no Windows Maps permite que um atacante autorizado eleve privilégios localmente.",
+  "title": "CVE-2026-87703 Windows Maps Elevation of Privilege Vulnerability",
+  "title_pt": "CVE-2026-87703 Vulnerabilidade de Elevação de Privilégio no Windows Maps",
+  "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-87703"
+ },
+ {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "vulnerabilidade",
+  "cluster": "b83e3b24a2e7a8b3",
+  "cves": [
+   "CVE-2026-125568"
+  ],
+  "excerpt": "Uncontrolled recursion in Microsoft Defender for Identity allows an unauthorized attacker to deny service over a network.",
+  "id": "8c6cc3e447253d99",
+  "kind": "vendor",
+  "lang": "en",
+  "published": "2026-12-08T16:00:00Z",
+  "source": "Microsoft Security Response Center",
+  "summary_pt": "Recursão descontrolada no Microsoft Defender for Identity pode ser explorada por um atacante não autorizado para causar negação de serviço.",
+  "title": "CVE-2026-125568 Microsoft Defender for Identity Denial of Service Vulnerability",
+  "title_pt": "CVE-2026-125568 Vulnerabilidade de Negação de Serviço no Microsoft Defender for Identity",
+  "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-125568"
+ },
+ {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "vulnerabilidade",
+  "cluster": "dbd256ee0b4d3d52",
+  "cves": [
+   "CVE-2026-145709"
+  ],
+  "excerpt": "Heap-based buffer overflow in Windows Fax and Scan Service allows an unauthorized attacker to execute code over an adjacent network.",
+  "id": "ed6aeab8f4c2f2da",
+  "kind": "vendor",
+  "lang": "en",
+  "published": "2026-12-08T16:00:00Z",
+  "source": "Microsoft Security Response Center",
+  "summary_pt": "Um estouro de buffer baseado em heap no serviço Windows Fax e Scan pode ser usado por um atacante não autorizado para executar código em rede adjacente.",
+  "title": "CVE-2026-145709 Windows Fax and Scan Service Remote Code Execution Vulnerability",
+  "title_pt": "CVE-2026-145709 Vulnerabilidade de Execução Remota de Código no Serviço Windows Fax e Scan",
+  "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145709"
+ },
+ {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "vulnerabilidade",
+  "cluster": "f8d0d1935ac4bbfb",
+  "cves": [
+   "CVE-2026-135333"
+  ],
+  "excerpt": "Improper neutralization of input during web page generation (cross-site scripting) in Microsoft Office SharePoint allows an authorized attacker to elevate privileges over a network.",
+  "id": "c62d4aa9a49699de",
+  "kind": "vendor",
+  "lang": "en",
+  "published": "2026-12-08T16:00:00Z",
+  "source": "Microsoft Security Response Center",
+  "summary_pt": "Falha de neutralização de entrada (XSS) na geração de páginas do Microsoft Office SharePoint pode ser explorada por um atacante autorizado para elevar privilégios via rede.",
+  "title": "CVE-2026-135333 Microsoft Office SharePoint Elevation of Privilege Vulnerability",
+  "title_pt": "CVE-2026-135333 Vulnerabilidade de Elevação de Privilégio no Microsoft Office SharePoint",
+  "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-135333"
+ },
+ {
+  "cluster": "dbd256ee0b4d3d52",
+  "cves": [
+   "CVE-2026-144362"
+  ],
+  "excerpt": "Heap-based buffer overflow in Visual Studio allows an unauthorized attacker to execute code over a network.",
+  "id": "4b773a2defa04f25",
+  "kind": "vendor",
+  "lang": "en",
+  "published": "2026-12-08T16:00:00Z",
+  "source": "Microsoft Security Response Center",
+  "title": "CVE-2026-144362 Visual Studio Remote Code Execution Vulnerability",
+  "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-144362"
+ },
+ {
+  "cluster": "dbd256ee0b4d3d52",
+  "cves": [
+   "CVE-2026-144363"
+  ],
+  "excerpt": "Heap-based buffer overflow in VBScript allows an unauthorized attacker to execute code locally.",
+  "id": "f35395b54e16de96",
+  "kind": "vendor",
+  "lang": "en",
+  "published": "2026-12-08T16:00:00Z",
+  "source": "Microsoft Security Response Center",
+  "title": "CVE-2026-144363 Windows VBScript Engine Remote Code Execution Vulnerability",
+  "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-144363"
+ },
+ {
+  "cluster": "f8d0d1935ac4bbfb",
+  "cves": [
+   "CVE-2026-134145"
+  ],
+  "excerpt": "Improper control of generation of code ('code injection') in PowerShellGet allows an authorized attacker to elevate privileges locally.",
+  "id": "dccf56b3534f188d",
+  "kind": "vendor",
+  "lang": "en",
+  "published": "2026-12-08T16:00:00Z",
+  "source": "Microsoft Security Response Center",
+  "title": "CVE-2026-134145 PowerShellGet Elevation of Privilege Vulnerability",
+  "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134145"
+ },
+ {
+  "cluster": "c2d86eda86d1f9ef",
+  "cves": [
+   "CVE-2026-134146"
+  ],
+  "excerpt": "Exposure of sensitive system information to an unauthorized control sphere in Windows Remote Access Connection Manager allows an authorized attacker to disclose information locally.",
+  "id": "c2d86eda86d1f9ef",
+  "kind": "vendor",
+  "lang": "en",
+  "published": "2026-12-08T16:00:00Z",
+  "source": "Microsoft Security Response Center",
+  "title": "CVE-2026-134146 Windows Remote Access Connection Manager Information Disclosure Vulnerability",
+  "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134146"
+ },
+ {
+  "cluster": "f8d0d1935ac4bbfb",
+  "cves": [
+   "CVE-2026-134147"
+  ],
+  "excerpt": "Heap-based buffer overflow in Windows Smart Card allows an authorized attacker to elevate privileges with a physical attack.",
+  "id": "546e6e15d156d6a7",
+  "kind": "vendor",
+  "lang": "en",
+  "published": "2026-12-08T16:00:00Z",
+  "source": "Microsoft Security Response Center",
+  "title": "CVE-2026-134147 Windows Smart Card Elevation of Privilege Vulnerability",
+  "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134147"
+ },
+ {
+  "cluster": "f8d0d1935ac4bbfb",
+  "cves": [
+   "CVE-2026-134149"
+  ],
+  "excerpt": "Use after free in Windows Server Gateway Health Monitoring Service allows an authorized attacker to elevate privileges locally.",
+  "id": "ab4df7dbf8d87f9b",
+  "kind": "vendor",
+  "lang": "en",
+  "published": "2026-12-08T16:00:00Z",
+  "source": "Microsoft Security Response Center",
+  "title": "CVE-2026-134149 Windows Server Gateway Health Monitoring Service Elevation of Privilege Vulnerability",
+  "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134149"
+ },
+ {
+  "cluster": "8d5d9d2a6d54d91d",
+  "cves": [
+   "CVE-2026-134150"
+  ],
+  "excerpt": "Improper access control in Microsoft Local Security Authority Server (lsasrv) allows an authorized attacker to elevate privileges over a network.",
+  "id": "8d5d9d2a6d54d91d",
+  "kind": "vendor",
+  "lang": "en",
+  "published": "2026-12-08T16:00:00Z",
+  "source": "Microsoft Security Response Center",
+  "title": "CVE-2026-134150 Microsoft Local Security Authority (LSA) Server Elevation of Privilege Vulnerability",
+  "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134150"
+ },
+ {
+  "cluster": "c38b36921cc105b0",
+  "cves": [
+   "CVE-2026-134151"
+  ],
+  "excerpt": "Missing release of resource after effective lifetime in Windows Secure Socket Tunneling Protocol (SSTP) allows an unauthorized attacker to deny service over a network.",
+  "id": "c38b36921cc105b0",
+  "kind": "vendor",
+  "lang": "en",
+  "published": "2026-12-08T16:00:00Z",
+  "source": "Microsoft Security Response Center",
+  "title": "CVE-2026-134151 Windows Secure Socket Tunneling Protocol (SSTP) Denial of Service Vulnerability",
+  "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134151"
+ },
+ {
+  "cluster": "eb0a4a3b0e585778",
+  "cves": [
+   "CVE-2026-134152"
+  ],
+  "excerpt": "Improper restriction of communication channel to intended endpoints in Windows Active Directory Lightweight Directory Services allows an authorized attacker to elevate privileges locally.",
+  "id": "eb0a4a3b0e585778",
+  "kind": "vendor",
+  "lang": "en",
+  "published": "2026-12-08T16:00:00Z",
+  "source": "Microsoft Security Response Center",
+  "title": "CVE-2026-134152 Windows Active Directory Lightweight Directory Services Elevation of Privilege Vulnerability",
+  "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134152"
+ },
+ {
+  "cluster": "c38b36921cc105b0",
+  "cves": [
+   "CVE-2026-134153"
+  ],
+  "excerpt": "Divide by zero in Windows Secure Socket Tunneling Protocol (SSTP) allows an unauthorized attacker to deny service over a network.",
+  "id": "9140fb6fdc78c807",
+  "kind": "vendor",
+  "lang": "en",
+  "published": "2026-12-08T16:00:00Z",
+  "source": "Microsoft Security Response Center",
+  "title": "CVE-2026-134153 Windows Secure Socket Tunneling Protocol (SSTP) Denial of Service Vulnerability",
+  "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134153"
+ },
+ {
+  "cluster": "c2d86eda86d1f9ef",
+  "cves": [
+   "CVE-2026-134155"
+  ],
+  "excerpt": "Out-of-bounds read in Windows Remote Access Connection Manager allows an authorized attacker to disclose information locally.",
+  "id": "3991663f8cf13d85",
+  "kind": "vendor",
+  "lang": "en",
+  "published": "2026-12-08T16:00:00Z",
+  "source": "Microsoft Security Response Center",
+  "title": "CVE-2026-134155 Windows Remote Access Connection Manager Information Disclosure Vulnerability",
+  "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134155"
+ },
+ {
+  "cluster": "4c45f95d4d9918b6",
+  "cves": [
+   "CVE-2026-134156"
+  ],
+  "excerpt": "Concurrent execution using shared resource with improper synchronization ('race condition') in Windows Remote Desktop Services allows an authorized attacker to deny service over a network.",
+  "id": "4c45f95d4d9918b6",
+  "kind": "vendor",
+  "lang": "en",
+  "published": "2026-12-08T16:00:00Z",
+  "source": "Microsoft Security Response Center",
+  "title": "CVE-2026-134156 Windows App Client for Windows Desktop Denial of Service Vulnerability",
+  "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134156"
+ },
+ {
+  "cluster": "f8d0d1935ac4bbfb",
+  "cves": [
+   "CVE-2026-134157"
+  ],
+  "excerpt": "Concurrent execution using shared resource with improper synchronization ('race condition') in Windows Image Acquisition allows an authorized attacker to elevate privileges with a physical attack.",
+  "id": "7b4a3fe98fc691a3",
+  "kind": "vendor",
+  "lang": "en",
+  "published": "2026-12-08T16:00:00Z",
+  "source": "Microsoft Security Response Center",
+  "title": "CVE-2026-134157 Windows Image Acquisition Elevation of Privilege Vulnerability",
+  "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134157"
+ },
+ {
+  "cluster": "f8d0d1935ac4bbfb",
+  "cves": [
+   "CVE-2026-134158"
+  ],
+  "excerpt": "Use after free in Windows Routing and Remote Access Service (RRAS) allows an authorized attacker to elevate privileges locally.",
+  "id": "e46872c05079fe04",
+  "kind": "vendor",
+  "lang": "en",
+  "published": "2026-12-08T16:00:00Z",
+  "source": "Microsoft Security Response Center",
+  "title": "CVE-2026-134158 Windows Routing and Remote Access Service (RRAS) Elevation of Privilege Vulnerability",
+  "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134158"
+ },
+ {
+  "cluster": "d79588439c7371d0",
+  "cves": [],
+  "excerpt": "As agriculture becomes increasingly connected and automated, cybersecurity is no longer simply an IT concern. It is a critical component of food safety, operational resilience, and national security. The post Cyberattacks on Our Food Supply: Refrigeration Hacks, AI &…",
+  "id": "d79588439c7371d0",
+  "kind": "news",
+  "lang": "en",
+  "published": "2026-12-08T16:00:00Z",
+  "source": "SecurityWeek",
+  "title": "Cyberattacks on Our Food Supply: Refrigeration Hacks, AI & Agricultural Cybersecurity",
+  "url": "https://www.securityweek.com/cyberattacks-on-our-food-supply-refrigeration-hacks-ai-agricultural-cybersecurity"
+ },
+ {
+  "cluster": "3ad0027c9ed5fcd0",
+  "cves": [],
+  "excerpt": "The software maker has released 38 new and updated security notes and advisories addressing 61 vulnerabilities. The post SAP Patches Critical Flaws on December 2026 Patch Day appeared first on SecurityWeek .",
+  "id": "3ad0027c9ed5fcd0",
+  "kind": "news",
+  "lang": "en",
+  "published": "2026-12-08T15:02:56Z",
+  "source": "SecurityWeek",
+  "title": "SAP Patches Critical Flaws on December 2026 Patch Day",
+  "url": "https://www.securityweek.com/sap-patches-critical-flaws-on-december-2026-patch-day"
+ },
+ {
+  "cluster": "9197da03f0ba65f1",
+  "cves": [],
+  "excerpt": "Zero-day attacks leave managed service providers scrambling to protect client environments when no vendor patch is available. Acronis examines five layers of defense MSPs can implement to detect exploitation, contain attacks, limit their impact, and safely recover affected…",
+  "id": "9197da03f0ba65f1",
+  "kind": "news",
+  "lang": "en",
+  "published": "2026-12-08T15:01:11Z",
+  "source": "BleepingComputer",
+  "title": "When There Is No Patch: Five Layers an MSP Needs Against Zero-Day Attacks",
+  "url": "https://www.bleepingcomputer.com/news/security/when-there-is-no-patch-five-layers-an-msp-needs-against-zero-day-attacks"
+ },
+ {
+  "cluster": "ec78486a98ba8f88",
+  "cves": [],
+  "excerpt": "Fortra has taken the step of revoking all current Cobalt Strike license keys following what it described as an artificial intelligence (AI)-driven \"cybersecurity event.\" Although an investigation into the incident is ongoing, the company said it believes customer information or…",
+  "id": "d49cc446e1bfc307",
+  "kind": "news",
+  "lang": "en",
+  "published": "2026-12-08T13:31:48Z",
+  "source": "The Hacker News",
+  "title": "Fortra Revokes All Current Cobalt Strike License Keys After Reported AI-Driven Cyberattack",
+  "url": "https://thehackernews.com/2026/12/fortra-revokes-all-current-cobalt.html"
+ },
+ {
+  "cluster": "59db81ea625ada21",
+  "cves": [],
+  "excerpt": "Attackers abused two HashiCorp bot accounts to steal secrets, including credentials that could be used to sign and ship releases. The post HashiCorp Restricts Software Releases Following Cyberattack appeared first on SecurityWeek .",
+  "id": "59db81ea625ada21",
+  "kind": "news",
+  "lang": "en",
+  "published": "2026-12-08T13:29:32Z",
+  "source": "SecurityWeek",
+  "title": "HashiCorp Restricts Software Releases Following Cyberattack",
+  "url": "https://www.securityweek.com/hashicorp-restricts-software-releases-following-cyberattack"
+ },
+ {
+  "cluster": "cd5ba9f020f66dcf",
+  "cves": [],
+  "excerpt": "Cloud infrastructure provider Latitude.sh has suspended customer access to its virtual machines and taken its management services offline while it investigates a security incident. The company has told every customer to change root passwords, check SSH keys, rotate stored…",
+  "id": "cd5ba9f020f66dcf",
+  "kind": "news",
+  "lang": "en",
+  "published": "2026-12-08T12:50:20Z",
+  "source": "The Hacker News",
+  "title": "Cloud Infra Provider Latitude Shuts Down VMs, Urges Credential Rotation After Security Incident",
+  "url": "https://thehackernews.com/2026/12/cloud-infra-provider-latitude-shuts.html"
+ },
+ {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "vulnerabilidade",
+  "cluster": "f54fdd5b22ab5b46",
+  "cves": [
+   "CVE-2026-124981"
+  ],
+  "excerpt": "View CSAF Summary Mendix OIDC Provider contains a token verification vulnerability that could allow an remote attack to hijack an Account. Siemens has released new versions for the affected products and recommends to update to the latest versions. The following versions of…",
+  "id": "f54fdd5b22ab5b46",
+  "kind": "official",
+  "lang": "en",
+  "published": "2026-12-08T12:00:00Z",
+  "source": "CISA — Cybersecurity Advisories",
+  "summary_pt": "Foi identificada uma vulnerabilidade de verificação de token que pode permitir que um atacante remoto sequestre uma conta; a Siemens recomenda atualizar para as versões mais recentes.",
+  "title": "Siemens Mendix OIDC Provider",
+  "title_pt": "Provedor OIDC da Siemens Mendix",
+  "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-08"
+ },
+ {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "vulnerabilidade",
+  "cluster": "6d64b457e445c883",
+  "cves": [
+   "CVE-2026-117672",
+   "CVE-2026-129519",
+   "CVE-2026-130431",
+   "CVE-2026-131908",
+   "CVE-2026-133559",
+   "CVE-2026-133567",
+   "CVE-2026-134586",
+   "CVE-2026-134901",
+   "CVE-2026-140180",
+   "CVE-2026-140264"
+  ],
+  "excerpt": "View CSAF Summary Successful exploitation of this vulnerability could allow an attacker to read and write data, bypass login requirements, inject fabricated indicators, leak exception detail, or execute scripts. The following versions of CISA Malcolm are affected: Malcolm…",
+  "id": "6d64b457e445c883",
+  "kind": "official",
+  "lang": "en",
+  "published": "2026-12-08T12:00:00Z",
+  "source": "CISA — Cybersecurity Advisories",
+  "summary_pt": "Exploração bem-sucedida pode permitir que invasores leiam e escrevam dados, contornem login, injetem indicadores falsos, vazem detalhes de exceções ou executem scripts.",
+  "title": "CISA Malcolm",
+  "title_pt": "CISA Malcolm",
+  "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-02"
+ },
+ {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "vulnerabilidade",
+  "cluster": "7ad813bd0e4038e0",
+  "cves": [
+   "CVE-2026-118370",
+   "CVE-2026-77214",
+   "CVE-2026-14569",
+   "CVE-2026-13137",
+   "CVE-2026-86143",
+   "CVE-2026-86139",
+   "CVE-2026-102633",
+   "CVE-2026-41080",
+   "CVE-2026-72522",
+   "CVE-2026-45186",
+   "CVE-2026-117610",
+   "CVE-2026-115506",
+   "CVE-2026-86138",
+   "CVE-2026-66046",
+   "CVE-2026-113351",
+   "CVE-2026-10765",
+   "CVE-2026-124754"
+  ],
+  "excerpt": "View CSAF Summary Hitachi Energy is aware of vulnerabilities that affect RTU500 product versions listed in this document. These vulnerabilities if exploited can have impact on confidentiality, integrity and availability of the product. Please refer to the Recommended Immediate…",
+  "id": "7ad813bd0e4038e0",
+  "kind": "official",
+  "lang": "en",
+  "published": "2026-12-08T12:00:00Z",
+  "source": "CISA — Cybersecurity Advisories",
+  "summary_pt": "Vulnerabilidades detectadas nos dispositivos RTU500 podem comprometer a confidencialidade, integridade e disponibilidade, exigindo medidas corretivas imediatas.",
+  "title": "Hitachi Energy RTU500 series CMU",
+  "title_pt": "Hitachi Energy Série RTU500 CMU",
+  "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-03"
+ },
+ {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "vulnerabilidade",
+  "cluster": "98768d50f2230d74",
+  "cves": [
+   "CVE-2026-114938"
+  ],
+  "excerpt": "View CSAF Summary On November 17, 2026, the OpenJDK project released security updates addressing a critical vulnerability in the hardware-accelerated Base64 decoder in the OpenJDK HotSpot JVM, commonly referred to as \"Java4Shell\" (tracked as CVE-2026-114938). The vulnerability…",
+  "id": "98768d50f2230d74",
+  "kind": "official",
+  "lang": "en",
+  "published": "2026-12-08T12:00:00Z",
+  "source": "CISA — Cybersecurity Advisories",
+  "summary_pt": "Atualizações de segurança do OpenJDK corrigem a vulnerabilidade crítica \"Java4Shell\" que afeta o decodificador Base64 acelerado por hardware, potencialmente permitindo execução de código.",
+  "title": "Siemens Desigo CC, Siveillance Control",
+  "title_pt": "Siemens Desigo CC, Controle Siveillance",
+  "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-05"
+ },
+ {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "vulnerabilidade",
+  "cluster": "18015ed04b3dbb6c",
+  "cves": [
+   "CVE-2026-3414"
+  ],
+  "excerpt": "View CSAF Summary Successful exploitation of this vulnerability could allow an attacker to either take control of the active connection or impersonate a legitimate device. The following versions of CEFALY Connected are affected: Connected vers:all/* (CVE-2026-3414) CVSS Vendor…",
+  "id": "18015ed04b3dbb6c",
+  "kind": "official",
+  "lang": "en",
+  "published": "2026-12-08T12:00:00Z",
+  "source": "CISA — Cybersecurity Advisories",
+  "summary_pt": "Exploração pode permitir que um invasor controle a conexão ativa ou se faça passar por um dispositivo legítimo.",
+  "title": "CEFALY Connected",
+  "title_pt": "CEFALY Connected",
+  "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-01"
+ },
+ {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "vulnerabilidade",
+  "cluster": "98768d50f2230d74",
+  "cves": [
+   "CVE-2026-114938"
+  ],
+  "excerpt": "View CSAF Summary Siemens is currently assessing the impact of Java4Shell (CVE-2026-114938) on Industrial Edge. Please check your Industrial Edge Management (IEM) setup and the underlying hardware. For your system to be exposed to this vulnerability, all of the following…",
+  "id": "40db6e542283c422",
+  "kind": "official",
+  "lang": "en",
+  "published": "2026-12-08T12:00:00Z",
+  "source": "CISA — Cybersecurity Advisories",
+  "summary_pt": "A Siemens está avaliando o impacto da vulnerabilidade Java4Shell nos ambientes Industrial Edge, recomendando verificação da configuração e hardware subjacente.",
+  "title": "Siemens Industrial Edge Management Pro/Virtual",
+  "title_pt": "Siemens Industrial Edge Management Pro/Virtual",
+  "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-07"
+ },
+ {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "vulnerabilidade",
+  "cluster": "98768d50f2230d74",
+  "cves": [
+   "CVE-2026-114938"
+  ],
+  "excerpt": "View CSAF Summary Schneider Electric is aware of a vulnerability (Java4Shell) affecting certain versions of the Java Runtime Environment, including Oracle Java SE and OpenJDK-based distributions. Java is a widely used software platform that enables applications to run across…",
+  "id": "5ea1c4d2f6bbe9c0",
+  "kind": "official",
+  "lang": "en",
+  "published": "2026-12-08T12:00:00Z",
+  "source": "CISA — Cybersecurity Advisories",
+  "summary_pt": "A Schneider Electric alerta sobre a vulnerabilidade Java4Shell que afeta versões do Oracle Java SE e distribuições OpenJDK, exigindo atualização.",
+  "title": "Schneider Electric Oracle Java SE and OpenJDK",
+  "title_pt": "Schneider Electric Oracle Java SE e OpenJDK",
+  "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-04"
+ },
+ {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "vulnerabilidade",
+  "cluster": "a7b11cc482d5eed3",
+  "cves": [
+   "CVE-2026-135278"
+  ],
+  "excerpt": "View CSAF Summary The products listed below contain a session management vulnerability that could allow a deactivated user to continue using an existing session to access and modify data within their previously granted permissions. Siemens has released new versions for several…",
+  "id": "a7b11cc482d5eed3",
+  "kind": "official",
+  "lang": "en",
+  "published": "2026-12-08T12:00:00Z",
+  "source": "CISA — Cybersecurity Advisories",
+  "summary_pt": "Uma falha de gerenciamento de sessão pode permitir que usuários desativados mantenham sessões ativas e modifiquem dados com permissões anteriores.",
+  "title": "Siemens Mendix Runtime",
+  "title_pt": "Siemens Mendix Runtime",
+  "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-09"
+ },
+ {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "vulnerabilidade",
+  "cluster": "98768d50f2230d74",
+  "cves": [
+   "CVE-2026-123007",
+   "CVE-2026-123633",
+   "CVE-2026-123634",
+   "CVE-2026-121810",
+   "CVE-2026-113425"
+  ],
+  "excerpt": "View CSAF Summary Siemens is currently assessing the impact of NGINX2Root (CVE-2026-123007, CVE-2026-123633, CVE-2026-123634, CVE-2026-121810, CVE-2026-113425) on Industrial Edge. Siemens is preparing fixes and recommends specific mitigations for products where fixes are not or…",
+  "id": "30859d0c96536c9a",
+  "kind": "official",
+  "lang": "en",
+  "published": "2026-12-08T12:00:00Z",
+  "source": "CISA — Cybersecurity Advisories",
+  "summary_pt": "A Siemens está avaliando o impacto das vulnerabilidades NGINX2Root (CVE‑2026‑…) em sua plataforma Industrial Edge e já prepara correções, além de indicar mitigações específicas para os produtos ainda sem patches.",
+  "title": "Siemens Industrial Edge",
+  "title_pt": "Siemens Industrial Edge",
+  "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-06"
+ },
+ {
+  "cluster": "26efd0ed6c1488bf",
+  "cves": [],
+  "excerpt": "Transnet Port Terminals said a key operating system was taken offline after the attack. The post South Africa’s Ports Operator Races to Restore Container Terminal Operations After Cyberattack appeared first on SecurityWeek .",
+  "id": "26efd0ed6c1488bf",
+  "kind": "news",
+  "lang": "en",
+  "published": "2026-12-08T12:00:00Z",
+  "source": "SecurityWeek",
+  "title": "South Africa’s Ports Operator Races to Restore Container Terminal Operations After Cyberattack",
+  "url": "https://www.securityweek.com/south-africas-ports-operator-races-to-restore-container-terminal-operations-after-cyberattack"
+ },
+ {
+  "cluster": "ef0da5171b845d03",
+  "cves": [],
+  "excerpt": "CrowdStrike, Palo Alto Networks, IBM, Cogent and Cohere announced significant cybersecurity deals. The post Cybersecurity M&A Roundup: 31 Deals Announced in November 2026 appeared first on SecurityWeek .",
+  "id": "ef0da5171b845d03",
+  "kind": "news",
+  "lang": "en",
+  "published": "2026-12-08T11:53:13Z",
+  "source": "SecurityWeek",
+  "title": "Cybersecurity M&A Roundup: 31 Deals Announced in November 2026",
+  "url": "https://www.securityweek.com/cybersecurity-ma-roundup-31-deals-announced-in-november-2026"
+ },
+ {
+  "cluster": "b0cc228482dbf093",
+  "cves": [],
+  "excerpt": "TL;DR AI agents did real operational work in 2026. They scanned applications, exploited weaknesses, and helped steal data. Human involvement varied across campaigns. Several campaigns repurposed open-source pentesting tools built for defenders and pointed them at real…",
+  "id": "b0cc228482dbf093",
+  "kind": "news",
+  "lang": "en",
+  "published": "2026-12-08T11:39:46Z",
+  "source": "The Hacker News",
+  "title": "5 AI Attacks of 2026: What to Test on Your Website Now",
+  "url": "https://thehackernews.com/2026/12/5-ai-attacks-of-2026-what-to-test-on.html"
+ },
+ {
+  "cluster": "56e86a91b08b2654",
+  "cves": [],
+  "excerpt": "The US Cybersecurity and Infrastructure Security Agency (CISA) ordered government agencies on Monday to mitigate an actively exploited Exchange Server flaw. [...]",
+  "id": "56e86a91b08b2654",
+  "kind": "news",
+  "lang": "en",
+  "published": "2026-12-08T11:35:20Z",
+  "source": "BleepingComputer",
+  "title": "CISA orders feds to mitigate exploited Exchange flaw by Thursday",
+  "url": "https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-mitigate-exploited-exchange-flaw-by-thursday"
+ },
+ {
+  "cluster": "cb0be675e5d0824c",
+  "cves": [
+   "CVE-2026-143532"
+  ],
+  "excerpt": "A nine-year-old flaw in the Linux kernel allows an unprivileged local user to take over a TCP port that another user's service is listening on, so new connections intended for that service reach the attacker instead. The bug, tracked as CVE-2026-143532, was announced on the…",
+  "id": "cb0be675e5d0824c",
+  "kind": "news",
+  "lang": "en",
+  "published": "2026-12-08T11:20:18Z",
+  "source": "The Hacker News",
+  "title": "Linux Issues 2,300+ CVE Notices in 2 Weeks, Including 9-Year-Old TCP Port Hijacking Flaw",
+  "url": "https://thehackernews.com/2026/12/linux-issues-2300-cve-notices-in-2.html"
+ },
+ {
+  "cluster": "439a51da5f28dadd",
+  "cves": [],
+  "excerpt": "LG Energy Solution, which supplies major automakers such as Tesla and General Motors, said in proactively took systems offline after detecting an “external cyberattack”. The post South Korean Battery Maker LG Energy Solution Resumes Production Following Cyberattack appeared…",
+  "id": "439a51da5f28dadd",
+  "kind": "news",
+  "lang": "en",
+  "published": "2026-12-08T10:50:20Z",
+  "source": "SecurityWeek",
+  "title": "South Korean Battery Maker LG Energy Solution Resumes Production Following Cyberattack",
+  "url": "https://www.securityweek.com/south-korean-battery-maker-lg-energy-solution-resumes-production-following-cyberattack"
+ },
+ {
+  "cluster": "7fdfd15714b31317",
+  "cves": [],
+  "excerpt": "Google has previewed the next major iteration of Android, outlining changes for contactless payments and a Rust-based PNG codec in its Skia 2D graphics library. One of the most significant upgrades coming to Android 18 is the introduction of protections against near-field…",
+  "id": "7fdfd15714b31317",
+  "kind": "news",
+  "lang": "en",
+  "published": "2026-12-08T10:49:13Z",
+  "source": "The Hacker News",
+  "title": "Google Releases Android 18 Beta 1 With NFC Relay Attack Protections and Rust PNG Codec",
+  "url": "https://thehackernews.com/2026/12/google-releases-android-18-beta-1-with.html"
+ },
+ {
+  "cluster": "63a1306f02510b3a",
+  "cves": [],
+  "excerpt": "A server-side template injection bug allowed the researcher to execute code and potentially access internal Google services. The post Researcher Earns $75,000 for Google.com Vulnerability appeared first on SecurityWeek .",
+  "id": "63a1306f02510b3a",
+  "kind": "news",
+  "lang": "en",
+  "published": "2026-12-08T10:40:24Z",
+  "source": "SecurityWeek",
+  "title": "Researcher Earns $75,000 for Google.com Vulnerability",
+  "url": "https://www.securityweek.com/researcher-earns-75000-for-google-com-vulnerability"
+ },
+ {
+  "cluster": "fa9790d8472128eb",
+  "cves": [],
+  "excerpt": "Two hacking groups have claimed the theft of more than 987,000 employee and partner records from the company. The post Nestle Investigating Potential Cyberattack as Hackers Claim Data Theft appeared first on SecurityWeek .",
+  "id": "fa9790d8472128eb",
+  "kind": "news",
+  "lang": "en",
+  "published": "2026-12-08T10:30:19Z",
+  "source": "SecurityWeek",
+  "title": "Nestle Investigating Potential Cyberattack as Hackers Claim Data Theft",
+  "url": "https://www.securityweek.com/nestle-investigating-potential-cyberattack-as-hackers-claim-data-theft"
+ },
+ {
+  "cluster": "22d9284f36ddf391",
+  "cves": [],
+  "excerpt": "Australia Post has disclosed a data breach after attackers stole the data of 5 million customers and 335,000 current and former employees. [...]",
+  "id": "66e45b108d3df6ff",
+  "kind": "news",
+  "lang": "en",
+  "published": "2026-12-08T09:57:06Z",
+  "source": "BleepingComputer",
+  "title": "Australia Post discloses data breach affecting 5 million customers",
+  "url": "https://www.bleepingcomputer.com/news/security/australia-post-discloses-data-breach-affecting-5-million-customers"
+ },
+ {
+  "cluster": "70d03caf778b3247",
+  "cves": [],
+  "excerpt": "HashiCorp has restricted new software releases and advised users to temporarily avoid automated upgrades of Terraform, Vault, and its other products. The move follows an attack late last week in which the infrastructure software maker's own automation accounts were used to run…",
+  "id": "70d03caf778b3247",
+  "kind": "news",
+  "lang": "en",
+  "published": "2026-12-08T08:48:17Z",
+  "source": "The Hacker News",
+  "title": "HashiCorp Urges Users to Pause Automated Terraform and Vault Upgrades After CI Attack",
+  "url": "https://thehackernews.com/2026/12/hashicorp-urges-users-to-pause.html"
+ },
+ {
+  "cluster": "17a3ddf2e4a3df68",
+  "cves": [],
+  "excerpt": "Retail giant Woolworths, which operates Australia's largest supermarket chain, has shut down its website and online shopping after a new security breach. [...]",
+  "id": "17a3ddf2e4a3df68",
+  "kind": "news",
+  "lang": "en",
+  "published": "2026-12-08T08:38:40Z",
+  "source": "BleepingComputer",
+  "title": "Woolworths shuts down website, online shopping after new breach",
+  "url": "https://www.bleepingcomputer.com/news/security/woolworths-shuts-down-website-online-shopping-after-new-breach"
+ },
+ {
+  "cluster": "63908ac8f9c0d2af",
+  "cves": [],
+  "excerpt": "Meta-owned WhatsApp has begun to roll out Scam Alert, an optional feature that warns users when they receive a message from someone that's likely a scam. Scam Alert \"warns you when a message from someone you don't know might be a scam,\" WhatsApp said in a blog post. \"Scam Alert…",
+  "id": "63908ac8f9c0d2af",
+  "kind": "news",
+  "lang": "en",
+  "published": "2026-12-08T07:44:42Z",
+  "source": "The Hacker News",
+  "title": "WhatsApp Rolls Out On-Device Scam Detection With End-to-End Encryption Preserved",
+  "url": "https://thehackernews.com/2026/12/whatsapp-rolls-out-on-device-scam.html"
+ },
+ {
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "supply-chain",
@@ -15,6 +1046,20 @@
   "title": "Fortra revokes all Cobalt Strike license keys after cyberattack",
   "title_pt": "Fortra revoga todas as chaves de licença do Cobalt Strike após ataque cibernético",
   "url": "https://www.bleepingcomputer.com/news/security/fortra-revokes-all-cobalt-strike-license-keys-after-cyberattack"
+ },
+ {
+  "cluster": "f8d0d1935ac4bbfb",
+  "cves": [
+   "CVE-2026-145693"
+  ],
+  "excerpt": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Monday added a critical security flaw impacting Microsoft Exchange to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The vulnerability, tracked as CVE-2026-145693…",
+  "id": "cfb9986f3870a096",
+  "kind": "news",
+  "lang": "en",
+  "published": "2026-12-08T06:10:57Z",
+  "source": "The Hacker News",
+  "title": "CISA Warns of Critical Microsoft Exchange Flaw Hackers Are Exploiting to Target Email Accounts",
+  "url": "https://thehackernews.com/2026/12/cisa-warns-of-critical-microsoft.html"
  },
  {
   "ai_model": "groq/openai/gpt-oss-120b",
@@ -311,7 +1356,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "165729c3cbfbb2e3",
+  "cluster": "f8d0d1935ac4bbfb",
   "cves": [
    "CVE-2026-145693"
   ],
@@ -347,7 +1392,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vazamento",
-  "cluster": "555a417fb4d59953",
+  "cluster": "e3895e5aba4edb7e",
   "cves": [],
   "excerpt": "Fortune 500 company NRG Energy has disclosed a data breach after attackers stole the personal information of an unknown number of customers. [...]",
   "id": "e3895e5aba4edb7e",
@@ -364,7 +1409,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "165729c3cbfbb2e3",
+  "cluster": "f8d0d1935ac4bbfb",
   "cves": [
    "CVE-2026-139934"
   ],
@@ -417,7 +1462,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "165729c3cbfbb2e3",
+  "cluster": "f8d0d1935ac4bbfb",
   "cves": [
    "CVE-2026-139934"
   ],
@@ -563,7 +1608,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "165729c3cbfbb2e3",
+  "cluster": "f8d0d1935ac4bbfb",
   "cves": [
    "CVE-2026-145693"
   ],
@@ -1257,7 +2302,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "165729c3cbfbb2e3",
+  "cluster": "f8d0d1935ac4bbfb",
   "cves": [
    "CVE-2026-80325"
   ],
@@ -1448,7 +2493,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "165729c3cbfbb2e3",
+  "cluster": "f8d0d1935ac4bbfb",
   "cves": [
    "CVE-2026-80325",
    "CVE-2026-80326",
@@ -1726,7 +2771,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "165729c3cbfbb2e3",
+  "cluster": "f8d0d1935ac4bbfb",
   "cves": [
    "CVE-2026-87887"
   ],
@@ -1951,7 +2996,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "165729c3cbfbb2e3",
+  "cluster": "f8d0d1935ac4bbfb",
   "cves": [
    "CVE-2026-69515"
   ],
@@ -1989,7 +3034,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "a7d981bae2a1b697",
+  "cluster": "f8d0d1935ac4bbfb",
   "cves": [
    "CVE-2026-118743"
   ],
@@ -2008,7 +3053,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "165729c3cbfbb2e3",
+  "cluster": "f8d0d1935ac4bbfb",
   "cves": [
    "CVE-2026-139934"
   ],
@@ -2197,7 +3242,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "165729c3cbfbb2e3",
+  "cluster": "f8d0d1935ac4bbfb",
   "cves": [
    "CVE-2026-87887"
   ],
@@ -3606,7 +4651,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "165729c3cbfbb2e3",
+  "cluster": "f8d0d1935ac4bbfb",
   "cves": [
    "CVE-2026-61500"
   ],
