@@ -1,0 +1,81 @@
+{
+ "affected": [],
+ "aliases": [],
+ "cvss": [
+  {
+   "assigner": "GitHub (GHSA)",
+   "baseScore": 5.3,
+   "severity": null,
+   "type": "Secondary",
+   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N",
+   "version": "3.1"
+  }
+ ],
+ "cwe": [
+  "CWE-200",
+  "CWE-862"
+ ],
+ "description_official": "> Port of upstream [GHSA-wxwm-3fxv-mrvx](https://github.com/advisories/GHSA-wxwm-3fxv-mrvx) (CVE-2026-35413). d9 inherits the vulnerable code from Directus 9. Fixed in d9 by #441, released in `@wbce-d9/api` 12.7.0 and `@wbce-d9/directus9` 12.0.22.\n\n## Summary\n\nWhen `GRAPHQL_INTROSPECTION=false` is configured, Directus correctly blocks standard GraphQL introspection queries (`__schema`, `__type`). However, the `server_specs_graphql` resolver on the `/graphql/system` endpoint returns an equivalent SDL representation of the schema and was not subject to the same restriction. This allowed the introspection control to be bypassed, exposing schema structure (collection names, field names, types, and relationships) to unauthenticated users at the public permission level, and to authenticated users at their permitted permission level.\n\n## Impact\n\nAdministrators who set `GRAPHQL_INTROSPECTION=false` to hide schema structure from clients would only be disabling introspection but did not disable schema output and equivalent schema information remained accessible via the SDL endpoint without authentication.\n\n## Credit\n\nThis vulnerability was discovered and reported by [bugbunny.ai](https://bugbunny.ai).",
+ "exploitation": {
+  "publicExploit": false
+ },
+ "ghsa_severity": "MEDIUM",
+ "id": "GHSA-qgpj-xrc4-vf62",
+ "lastModified": "2026-12-08T23:03:45Z",
+ "packages": [
+  {
+   "ecosystem": "npm",
+   "name": "@wbce-d9/api",
+   "patched": "12.7.0",
+   "vulnerable": "< 12.7.0"
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@wbce-d9/directus9",
+   "patched": "12.0.22",
+   "vulnerable": "< 12.0.22"
+  }
+ ],
+ "published": "2026-12-08T23:03:43Z",
+ "references": [
+  {
+   "kind": "analysis",
+   "tags": [],
+   "url": "https://github.com/LaWebcapsule/d9/security/advisories/GHSA-qgpj-xrc4-vf62"
+  },
+  {
+   "kind": "analysis",
+   "tags": [],
+   "url": "https://github.com/LaWebcapsule/d9/pull/441"
+  },
+  {
+   "kind": "analysis",
+   "tags": [],
+   "url": "https://github.com/LaWebcapsule/d9/commit/4e869043bb2c092d5aa0d6e893407f79fe5663d0"
+  },
+  {
+   "kind": "analysis",
+   "tags": [],
+   "url": "https://github.com/LaWebcapsule/d9/releases/tag/v12.0.22"
+  },
+  {
+   "kind": "analysis",
+   "tags": [],
+   "url": "https://github.com/advisories/GHSA-wxwm-3fxv-mrvx"
+  },
+  {
+   "kind": "analysis",
+   "tags": [],
+   "url": "https://github.com/advisories/GHSA-qgpj-xrc4-vf62"
+  }
+ ],
+ "sources": [
+  {
+   "kind": "official",
+   "license": "CC-BY-4.0",
+   "name": "GitHub Advisory Database",
+   "url": "https://github.com/advisories/GHSA-qgpj-xrc4-vf62"
+  }
+ ],
+ "title": "d9 exposes GraphQL schema metadata when introspection is disabled"
+}

@@ -1,0 +1,86 @@
+{
+ "affected": [],
+ "aliases": [],
+ "cvss": [
+  {
+   "assigner": "GitHub (GHSA)",
+   "baseScore": 3.1,
+   "severity": null,
+   "type": "Secondary",
+   "vector": "CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:L/I:N/A:N",
+   "version": "3.1"
+  }
+ ],
+ "cwe": [
+  "CWE-200",
+  "CWE-863"
+ ],
+ "description_official": "## Summary\n\nWith `CMS_PERMISSION=True`, the *Page type* field of the add-page form accepts any page type in the database, on any site, including ones the requesting user is not allowed to view. The chosen page type's placeholders, plugins and extensions are copied into the new page, and the copy is created without the view restrictions that protected the source. An authenticated delegated CMS editor who may add a page anywhere can therefore read the content of a page type belonging to another site or to a restricted branch.\n\nThis is the add-page counterpart of GHSA-6x92-6vx4-5fwr, which added the source read check to the *Duplicate* path only.\n\n## Details\n\n`AddPageForm.source` is declared as `forms.ModelChoiceField(queryset=Page.objects.filter(is_page_type=True))`. The queryset spans every site and applies no permission filter.\n\n`AddPageForm.__init__` narrows `source_field.choices` to the page types below the current site's page-type root, but a `ModelChoiceField` validates its value against the *queryset*, not against the choices. When fewer than two choices exist the widget is additionally swapped for a `HiddenInput`, which does not restrict the value either. `source` is therefore a client-controlled field whose accepted values are every `is_page_type=True` row in the database.\n\n`AddPageForm` has `clean_parent_page` and `clean_cms_page` but no `clean_source`. `PageContentAdmin.has_add_permission` only establishes that the user may create *a* page under the parent taken from the query string; nothing establishes that the user may read `source`.\n\n`AddPageForm.save` then calls `from_source(source)`, which invokes `Page.copy(..., permissions=False)`, followed by `extension_pool.copy_extensions` and a per-placeholder `copy_plugins` loop. Two consequences follow:\n\n1. the source's content is disclosed to the requesting user in a page they own; and\n2. because `permissions=False`, a view-restricted source yields an unrestricted copy, republishing that content to anyone who can reach the new page.\n\nThe sibling `DuplicatePageForm.clean_source` performs exactly the missing `user_can_view_page` check, and `DuplicatePageForm.from_source` performs exactly the missing restriction carry-over. `AddPageForm` had neither, and `CreateCMSPageForm` (the page wizard) inherits the unguarded field.\n\nA related, lower-severity consequence: the choices built in `__init__` apply no permission filter either, so the add-page dropdown discloses the *titles* of the current site's page types to any staff user who may add a page.\n\n## Impact and prerequisites\n\nThe attack requires:\n\n- `CMS_PERMISSION=True`;\n- an authenticated staff user with the model and CMS permissions needed to add a page somewhere;\n- at least one row with `is_page_type=True` in the database that is either on a different site or protected by a per-page view restriction.\n\nThe last prerequisite is the limiting one. Page types cannot be created through the interface in django CMS 4.x or 5.x: `AddPageTypeForm` is not referenced by any admin class, there is no admin URL or toolbar entry for creating one, `cms.api` offers no way to create one, and no test creates one. On a clean 4.x or 5.x installation the queryset is empty and the field is inert. Exploitation therefore requires a database that still carries page types migrated from django CMS 3.x, or created programmatically by project or third-party code.\n\nConfidentiality only. Writes are unaffected: the new page is created in a location the user is already authorized to add to.\n\n## Reproduction summary\n\n1. On site A, give a staff editor the `add_page` model permission and an add/change CMS grant on one page.\n2. Create a page type (set `is_page_type=True` on a page) either on site B or restricted by a `can_view` `PagePermission` granted to a different user, and place a distinct text marker in one of its placeholders.\n3. Confirm `user_can_view_page(editor, page_type)` is `False`, or that the page type belongs to a site the editor has no rights on.",
+ "exploitation": {
+  "publicExploit": false
+ },
+ "ghsa_severity": "LOW",
+ "id": "GHSA-7fqg-chmv-c89g",
+ "lastModified": "2026-12-08T23:40:03Z",
+ "packages": [
+  {
+   "ecosystem": "pip",
+   "name": "django-cms",
+   "patched": "5.1.3",
+   "vulnerable": ">= 5.1.0a1, < 5.1.3"
+  },
+  {
+   "ecosystem": "pip",
+   "name": "django-cms",
+   "patched": "5.0.12",
+   "vulnerable": ">= 5.0.0, < 5.0.12"
+  }
+ ],
+ "published": "2026-12-08T23:39:59Z",
+ "references": [
+  {
+   "kind": "analysis",
+   "tags": [],
+   "url": "https://github.com/django-cms/django-cms/security/advisories/GHSA-7fqg-chmv-c89g"
+  },
+  {
+   "kind": "analysis",
+   "tags": [],
+   "url": "https://github.com/django-cms/django-cms/commit/39699ff18abf392222fd62c7f1acdff219ec0cb9"
+  },
+  {
+   "kind": "analysis",
+   "tags": [],
+   "url": "https://github.com/django-cms/django-cms/commit/d9bdb7ef883b639eb86ac6685d422e9e5ea760d9"
+  },
+  {
+   "kind": "analysis",
+   "tags": [],
+   "url": "https://github.com/django-cms/django-cms/commit/ebfa15e141e9b75b05614349a3d09e490c4b2981"
+  },
+  {
+   "kind": "analysis",
+   "tags": [],
+   "url": "https://github.com/django-cms/django-cms/releases/tag/5.0.12"
+  },
+  {
+   "kind": "analysis",
+   "tags": [],
+   "url": "https://github.com/django-cms/django-cms/releases/tag/5.1.3"
+  },
+  {
+   "kind": "analysis",
+   "tags": [],
+   "url": "https://github.com/advisories/GHSA-7fqg-chmv-c89g"
+  }
+ ],
+ "sources": [
+  {
+   "kind": "official",
+   "license": "CC-BY-4.0",
+   "name": "GitHub Advisory Database",
+   "url": "https://github.com/advisories/GHSA-7fqg-chmv-c89g"
+  }
+ ],
+ "title": "django CMS page creation can disclose cross-site or restricted page-type content"
+}

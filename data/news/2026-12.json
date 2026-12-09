@@ -1,5 +1,107 @@
 [
  {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "politica-regulacao",
+  "cluster": "c9cc78adb520ae5f",
+  "cves": [],
+  "excerpt": "Anthropic on Tuesday announced new safeguards and updated its usage policy to bar its Claude artificial intelligence (AI) models from being used to develop new methods that could be used to break cryptography. \"Starting today, our Usage Policy will prohibit using Claude to…",
+  "id": "c9cc78adb520ae5f",
+  "kind": "news",
+  "lang": "en",
+  "published": "2026-12-09T04:52:38Z",
+  "source": "The Hacker News",
+  "summary_pt": "A Anthropic atualizou sua política de uso, impedindo que os modelos Claude sejam empregados para desenvolver técnicas que quebrem criptografia.",
+  "title": "Anthropic Bans Use of Claude AI to Develop New Attacks on Widely Used Cryptography",
+  "title_pt": "Anthropic proíbe o uso da IA Claude para criar novos ataques contra criptografia amplamente utilizada",
+  "url": "https://thehackernews.com/2026/12/anthropic-bans-use-of-claude-ai-to.html"
+ },
+ {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "patch",
+  "cluster": "b24b8e88084fd72f",
+  "cves": [],
+  "excerpt": "Microsoft today released updates to plug more than 1,300 security holes in Windows and related software, the second-largest Patch Tuesday ever for Redmond. The software giant also warned that attackers are exploiting a critical, as-yet unpatched bug in Outlook Web Access to read…",
+  "id": "84f11d4a2f91842a",
+  "kind": "news",
+  "lang": "en",
+  "published": "2026-12-09T00:42:14Z",
+  "source": "Krebs on Security",
+  "summary_pt": "A Microsoft lançou atualizações que corrigem mais de 1.300 vulnerabilidades em Windows e softwares relacionados, e avisou que um zero‑day crítico no Outlook Web Access está sendo explorado.",
+  "title": "Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day",
+  "title_pt": "Microsoft corrige mais de 1.300 falhas e alerta sobre zero‑day no Exchange",
+  "url": "https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day"
+ },
+ {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "politica-regulacao",
+  "cluster": "932979cd72748b37",
+  "cves": [],
+  "excerpt": "Anthropic has introduced new safeguards and updated its usage policy to prevent its Claude AI models from developing new methods to break widely used cryptography, amid growing concerns over a reported weakness in elliptic curve cryptography (ECC). [...]",
+  "id": "932979cd72748b37",
+  "kind": "news",
+  "lang": "en",
+  "published": "2026-12-08T22:56:57Z",
+  "source": "BleepingComputer",
+  "summary_pt": "A Anthropic implementou novas salvaguardas que impedem seus modelos Claude de serem usados para criar métodos de criptoanálise, em resposta a preocupações sobre possíveis fraquezas na criptografia de curvas elípticas.",
+  "title": "Anthropic blocks AI-assisted cryptanalysis amid fears of ECC weakness",
+  "title_pt": "Anthropic bloqueia criptoanálise assistida por IA devido a temores de vulnerabilidade em ECC",
+  "url": "https://www.bleepingcomputer.com/news/security/anthropic-blocks-ai-assisted-cryptanalysis-amid-fears-of-ecc-weakness"
+ },
+ {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "vulnerabilidade",
+  "cluster": "aca43a42acb27f65",
+  "cves": [],
+  "excerpt": "A threat actor using an LLM-assisted attack framework compromised three organizations running Apereo Central Authentication Service (CAS), an open-source single sign-on (SSO) solution. [...]",
+  "id": "aca43a42acb27f65",
+  "kind": "news",
+  "lang": "en",
+  "published": "2026-12-08T22:26:09Z",
+  "source": "BleepingComputer",
+  "summary_pt": "Um ator de ameaça utilizou um framework assistido por LLM para comprometer três organizações que utilizam o Apereo Central Authentication Service, obtendo segredos de autenticação.",
+  "title": "AI-assisted hackers stole auth secrets in Apereo CAS attacks",
+  "title_pt": "Hackers assistidos por IA roubaram segredos de autenticação em ataques ao Apereo CAS",
+  "url": "https://www.bleepingcomputer.com/news/security/ai-assisted-hackers-stole-auth-secrets-in-apereo-cas-attacks"
+ },
+ {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "outro",
+  "cluster": "9ebed00afa5a8579",
+  "cves": [],
+  "excerpt": "AGCO Corporation disclosed a cybersecurity incident affecting PTx, its precision agriculture technology business, disrupting manufacturing operations and delaying customer orders. [...]",
+  "id": "9ebed00afa5a8579",
+  "kind": "news",
+  "lang": "en",
+  "published": "2026-12-08T21:55:55Z",
+  "source": "BleepingComputer",
+  "summary_pt": "A AGCO revelou um incidente de segurança que afetou sua unidade de tecnologia agrícola de precisão (PTx), interrompendo operações de fabricação e provocando atrasos nas entregas aos clientes.",
+  "title": "AGCO cyberattack disrupts manufacturing, delays customer orders",
+  "title_pt": "Ciberataque à AGCO interrompe produção e atrasa pedidos de clientes",
+  "url": "https://www.bleepingcomputer.com/news/security/agco-cyberattack-disrupts-manufacturing-delays-customer-orders"
+ },
+ {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "supply-chain",
+  "cluster": "4d2292de07735eda",
+  "cves": [],
+  "excerpt": "A supply-chain attack poisoned the notification feeds of eight WordPress plugins from ExtendThemes to execute malicious JavaScript and create rogue administrator accounts. [...]",
+  "id": "4d2292de07735eda",
+  "kind": "news",
+  "lang": "en",
+  "published": "2026-12-08T20:55:48Z",
+  "source": "BleepingComputer",
+  "summary_pt": "Um ataque à cadeia de suprimentos comprometeu os feeds de notificação de oito plugins da ExtendThemes, injetando JavaScript malicioso que gera contas de administrador não autorizadas.",
+  "title": "ExtendThemes supply chain attack creates rogue WordPress admins",
+  "title_pt": "Ataque à cadeia de suprimentos da ExtendThemes cria administradores falsos no WordPress",
+  "url": "https://www.bleepingcomputer.com/news/security/extendthemes-supply-chain-attack-creates-rogue-wordpress-admins"
+ },
+ {
   "cluster": "dffb78c814c98f33",
   "cves": [],
   "excerpt": "Meet gh secure, a free command line extension that turns on the core security settings for a public repository in one pass. The post Secure your repository in two minutes with gh secure appeared first on The GitHub Blog .",
@@ -48,7 +150,7 @@
   "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-december-2026-patch-tuesday-fixes-1-541-flaws-four-zero-days"
  },
  {
-  "cluster": "9702171048781a68",
+  "cluster": "b24b8e88084fd72f",
   "cves": [],
   "excerpt": "Two of the vulnerabilities fixed with the latest Patch Tuesday updates have been publicly disclosed. The post Microsoft’s December Patches Fix 1,300 Flaws but Not the Exchange Zero-Day appeared first on SecurityWeek .",
   "id": "9702171048781a68",
@@ -405,6 +507,9 @@
   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-135333"
  },
  {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "vulnerabilidade",
   "cluster": "dbd256ee0b4d3d52",
   "cves": [
    "CVE-2026-144362"
@@ -415,10 +520,15 @@
   "lang": "en",
   "published": "2026-12-08T16:00:00Z",
   "source": "Microsoft Security Response Center",
+  "summary_pt": "Um estouro de buffer baseado em heap no Visual Studio permite que um atacante não autorizado execute código pela rede.",
   "title": "CVE-2026-144362 Visual Studio Remote Code Execution Vulnerability",
+  "title_pt": "CVE-2026-144362 Vulnerabilidade de Execução Remota de Código no Visual Studio",
   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-144362"
  },
  {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "vulnerabilidade",
   "cluster": "dbd256ee0b4d3d52",
   "cves": [
    "CVE-2026-144363"
@@ -429,10 +539,15 @@
   "lang": "en",
   "published": "2026-12-08T16:00:00Z",
   "source": "Microsoft Security Response Center",
+  "summary_pt": "Um estouro de buffer baseado em heap no VBScript permite que um atacante não autorizado execute código localmente.",
   "title": "CVE-2026-144363 Windows VBScript Engine Remote Code Execution Vulnerability",
+  "title_pt": "CVE-2026-144363 Vulnerabilidade de Execução Remota de Código no Motor VBScript do Windows",
   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-144363"
  },
  {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "vulnerabilidade",
   "cluster": "f8d0d1935ac4bbfb",
   "cves": [
    "CVE-2026-134145"
@@ -443,10 +558,15 @@
   "lang": "en",
   "published": "2026-12-08T16:00:00Z",
   "source": "Microsoft Security Response Center",
+  "summary_pt": "Falha no controle da geração de código (injeção) no PowerShellGet permite que um atacante autorizado eleve privilégios localmente.",
   "title": "CVE-2026-134145 PowerShellGet Elevation of Privilege Vulnerability",
+  "title_pt": "CVE-2026-134145 Vulnerabilidade de Elevação de Privilégio no PowerShellGet",
   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134145"
  },
  {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "vulnerabilidade",
   "cluster": "c2d86eda86d1f9ef",
   "cves": [
    "CVE-2026-134146"
@@ -457,10 +577,15 @@
   "lang": "en",
   "published": "2026-12-08T16:00:00Z",
   "source": "Microsoft Security Response Center",
+  "summary_pt": "Exposição de informações sensíveis do sistema ao controle não autorizado no Windows Remote Access Connection Manager permite que um atacante autorizado divulgue informações localmente.",
   "title": "CVE-2026-134146 Windows Remote Access Connection Manager Information Disclosure Vulnerability",
+  "title_pt": "CVE-2026-134146 Vulnerabilidade de Divulgação de Informação no Gerenciador de Conexão de Acesso Remoto do Windows",
   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134146"
  },
  {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "vulnerabilidade",
   "cluster": "f8d0d1935ac4bbfb",
   "cves": [
    "CVE-2026-134147"
@@ -471,10 +596,15 @@
   "lang": "en",
   "published": "2026-12-08T16:00:00Z",
   "source": "Microsoft Security Response Center",
+  "summary_pt": "Um estouro de buffer baseado em heap no Smart Card do Windows permite que um atacante autorizado eleve privilégios mediante ataque físico.",
   "title": "CVE-2026-134147 Windows Smart Card Elevation of Privilege Vulnerability",
+  "title_pt": "CVE-2026-134147 Vulnerabilidade de Elevação de Privilégio no Smart Card do Windows",
   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134147"
  },
  {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "vulnerabilidade",
   "cluster": "f8d0d1935ac4bbfb",
   "cves": [
    "CVE-2026-134149"
@@ -485,10 +615,15 @@
   "lang": "en",
   "published": "2026-12-08T16:00:00Z",
   "source": "Microsoft Security Response Center",
+  "summary_pt": "Uso após liberação (use after free) no Windows Server Gateway Health Monitoring Service permite que um atacante autorizado eleve privilégios localmente.",
   "title": "CVE-2026-134149 Windows Server Gateway Health Monitoring Service Elevation of Privilege Vulnerability",
+  "title_pt": "CVE-2026-134149 Vulnerabilidade de Elevação de Privilégio no Serviço de Monitoramento de Saúde do Gateway do Windows Server",
   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134149"
  },
  {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "vulnerabilidade",
   "cluster": "8d5d9d2a6d54d91d",
   "cves": [
    "CVE-2026-134150"
@@ -499,10 +634,15 @@
   "lang": "en",
   "published": "2026-12-08T16:00:00Z",
   "source": "Microsoft Security Response Center",
+  "summary_pt": "Controle de acesso inadequado no servidor LSA permite que um atacante autorizado eleve privilégios através da rede.",
   "title": "CVE-2026-134150 Microsoft Local Security Authority (LSA) Server Elevation of Privilege Vulnerability",
+  "title_pt": "CVE-2026-134150 Vulnerabilidade de Elevação de Privilégio no Servidor de Autoridade de Segurança Local (LSA) da Microsoft",
   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134150"
  },
  {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "vulnerabilidade",
   "cluster": "c38b36921cc105b0",
   "cves": [
    "CVE-2026-134151"
@@ -513,10 +653,15 @@
   "lang": "en",
   "published": "2026-12-08T16:00:00Z",
   "source": "Microsoft Security Response Center",
+  "summary_pt": "A falta de liberação de recurso após o tempo de vida efetivo no SSTP permite que um atacante não autorizado cause negação de serviço pela rede.",
   "title": "CVE-2026-134151 Windows Secure Socket Tunneling Protocol (SSTP) Denial of Service Vulnerability",
+  "title_pt": "CVE-2026-134151 Vulnerabilidade de Negação de Serviço no Protocolo Seguro de Tunelamento de Socket (SSTP) do Windows",
   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134151"
  },
  {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "vulnerabilidade",
   "cluster": "eb0a4a3b0e585778",
   "cves": [
    "CVE-2026-134152"
@@ -527,10 +672,15 @@
   "lang": "en",
   "published": "2026-12-08T16:00:00Z",
   "source": "Microsoft Security Response Center",
+  "summary_pt": "Falha de restrição inadequada do canal de comunicação permite que um atacante autorizado eleve privilégios localmente no AD LDS.",
   "title": "CVE-2026-134152 Windows Active Directory Lightweight Directory Services Elevation of Privilege Vulnerability",
+  "title_pt": "CVE-2026-134152 Vulnerabilidade de Elevação de Privilégio no Windows Active Directory Lightweight Directory Services",
   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134152"
  },
  {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "vulnerabilidade",
   "cluster": "c38b36921cc105b0",
   "cves": [
    "CVE-2026-134153"
@@ -541,10 +691,15 @@
   "lang": "en",
   "published": "2026-12-08T16:00:00Z",
   "source": "Microsoft Security Response Center",
+  "summary_pt": "Um erro de divisão por zero no SSTP pode ser explorado por um atacante não autorizado para causar negação de serviço na rede.",
   "title": "CVE-2026-134153 Windows Secure Socket Tunneling Protocol (SSTP) Denial of Service Vulnerability",
+  "title_pt": "CVE-2026-134153 Vulnerabilidade de Negação de Serviço no Windows Secure Socket Tunneling Protocol (SSTP)",
   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134153"
  },
  {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "vulnerabilidade",
   "cluster": "c2d86eda86d1f9ef",
   "cves": [
    "CVE-2026-134155"
@@ -555,10 +710,15 @@
   "lang": "en",
   "published": "2026-12-08T16:00:00Z",
   "source": "Microsoft Security Response Center",
+  "summary_pt": "Leitura fora dos limites permite que um atacante autorizado obtenha informações localmente.",
   "title": "CVE-2026-134155 Windows Remote Access Connection Manager Information Disclosure Vulnerability",
+  "title_pt": "CVE-2026-134155 Vulnerabilidade de Divulgação de Informação no Windows Remote Access Connection Manager",
   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134155"
  },
  {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "vulnerabilidade",
   "cluster": "4c45f95d4d9918b6",
   "cves": [
    "CVE-2026-134156"
@@ -569,10 +729,15 @@
   "lang": "en",
   "published": "2026-12-08T16:00:00Z",
   "source": "Microsoft Security Response Center",
+  "summary_pt": "Condição de corrida ao usar recurso compartilhado em Remote Desktop Services pode levar a negação de serviço na rede por atacante autorizado.",
   "title": "CVE-2026-134156 Windows App Client for Windows Desktop Denial of Service Vulnerability",
+  "title_pt": "CVE-2026-134156 Vulnerabilidade de Negação de Serviço no Windows App Client for Windows Desktop",
   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134156"
  },
  {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "vulnerabilidade",
   "cluster": "f8d0d1935ac4bbfb",
   "cves": [
    "CVE-2026-134157"
@@ -583,10 +748,15 @@
   "lang": "en",
   "published": "2026-12-08T16:00:00Z",
   "source": "Microsoft Security Response Center",
+  "summary_pt": "Condição de corrida em Image Acquisition permite que atacante autorizado eleve privilégios mediante ataque físico.",
   "title": "CVE-2026-134157 Windows Image Acquisition Elevation of Privilege Vulnerability",
+  "title_pt": "CVE-2026-134157 Vulnerabilidade de Elevação de Privilégio no Windows Image Acquisition",
   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134157"
  },
  {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "vulnerabilidade",
   "cluster": "f8d0d1935ac4bbfb",
   "cves": [
    "CVE-2026-134158"
@@ -597,7 +767,9 @@
   "lang": "en",
   "published": "2026-12-08T16:00:00Z",
   "source": "Microsoft Security Response Center",
+  "summary_pt": "Uso após liberação (use‑after‑free) no RRAS permite elevação de privilégios localmente por atacante autorizado.",
   "title": "CVE-2026-134158 Windows Routing and Remote Access Service (RRAS) Elevation of Privilege Vulnerability",
+  "title_pt": "CVE-2026-134158 Vulnerabilidade de Elevação de Privilégio no Windows Routing and Remote Access Service (RRAS)",
   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134158"
  },
  {
@@ -611,6 +783,44 @@
   "source": "SecurityWeek",
   "title": "Cyberattacks on Our Food Supply: Refrigeration Hacks, AI & Agricultural Cybersecurity",
   "url": "https://www.securityweek.com/cyberattacks-on-our-food-supply-refrigeration-hacks-ai-agricultural-cybersecurity"
+ },
+ {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "vulnerabilidade",
+  "cluster": "f8d0d1935ac4bbfb",
+  "cves": [
+   "CVE-2026-134160"
+  ],
+  "excerpt": "Use after free in Windows Storage Spaces Controller allows an unauthorized attacker to elevate privileges over a network.",
+  "id": "5e118741f1331388",
+  "kind": "vendor",
+  "lang": "en",
+  "published": "2026-12-08T16:00:00Z",
+  "source": "Microsoft Security Response Center",
+  "summary_pt": "Falha de uso após liberação permite que atacante não autorizado eleve privilégios através da rede.",
+  "title": "CVE-2026-134160 Windows Storage Spaces Controller Elevation of Privilege Vulnerability",
+  "title_pt": "CVE-2026-134160 Vulnerabilidade de Elevação de Privilégio no Windows Storage Spaces Controller",
+  "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134160"
+ },
+ {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "vulnerabilidade",
+  "cluster": "4c45f95d4d9918b6",
+  "cves": [
+   "CVE-2026-134161"
+  ],
+  "excerpt": "Null pointer dereference in Windows Hyper-V allows an authorized attacker to deny service locally.",
+  "id": "3f2701025d301054",
+  "kind": "vendor",
+  "lang": "en",
+  "published": "2026-12-08T16:00:00Z",
+  "source": "Microsoft Security Response Center",
+  "summary_pt": "Desreferência de ponteiro nulo pode ser explorada por atacante autorizado para causar negação de serviço localmente.",
+  "title": "CVE-2026-134161 Windows Hyper-V Denial of Service Vulnerability",
+  "title_pt": "CVE-2026-134161 Vulnerabilidade de Negação de Serviço no Windows Hyper‑V",
+  "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134161"
  },
  {
   "cluster": "3ad0027c9ed5fcd0",
@@ -921,6 +1131,9 @@
   "url": "https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-mitigate-exploited-exchange-flaw-by-thursday"
  },
  {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "vulnerabilidade",
   "cluster": "cb0be675e5d0824c",
   "cves": [
    "CVE-2026-143532"
@@ -931,7 +1144,9 @@
   "lang": "en",
   "published": "2026-12-08T11:20:18Z",
   "source": "The Hacker News",
+  "summary_pt": "Um defeito de nove anos no kernel Linux permite que um usuário local sem privilégios assuma uma porta TCP usada por outro serviço, redirecionando novas conexões para o atacante.",
   "title": "Linux Issues 2,300+ CVE Notices in 2 Weeks, Including 9-Year-Old TCP Port Hijacking Flaw",
+  "title_pt": "Linux publica mais de 2.300 avisos de CVE em 2 semanas, incluindo falha de sequestro de porta TCP com 9 anos",
   "url": "https://thehackernews.com/2026/12/linux-issues-2300-cve-notices-in-2.html"
  },
  {
@@ -1048,6 +1263,9 @@
   "url": "https://www.bleepingcomputer.com/news/security/fortra-revokes-all-cobalt-strike-license-keys-after-cyberattack"
  },
  {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "vulnerabilidade",
   "cluster": "f8d0d1935ac4bbfb",
   "cves": [
    "CVE-2026-145693"
@@ -1058,7 +1276,9 @@
   "lang": "en",
   "published": "2026-12-08T06:10:57Z",
   "source": "The Hacker News",
+  "summary_pt": "A agência CISA incluiu a vulnerabilidade crítica do Microsoft Exchange (CVE‑2026‑145693) em seu catálogo de vulnerabilidades exploradas, indicando que está sendo usada ativamente para comprometer contas de e‑mail.",
   "title": "CISA Warns of Critical Microsoft Exchange Flaw Hackers Are Exploiting to Target Email Accounts",
+  "title_pt": "CISA alerta sobre falha crítica no Microsoft Exchange que hackers estão explorando para atingir contas de e‑mail",
   "url": "https://thehackernews.com/2026/12/cisa-warns-of-critical-microsoft.html"
  },
  {

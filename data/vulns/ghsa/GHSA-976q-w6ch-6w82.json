@@ -1,0 +1,81 @@
+{
+ "affected": [],
+ "aliases": [],
+ "cvss": [
+  {
+   "assigner": "GitHub (GHSA)",
+   "baseScore": 6.5,
+   "severity": null,
+   "type": "Secondary",
+   "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:N",
+   "version": "3.1"
+  }
+ ],
+ "cwe": [
+  "CWE-281",
+  "CWE-862"
+ ],
+ "description_official": "## Summary\n\nWith `CMS_PERMISSION=True`, three page-tree operations relocate pages without preserving the view restrictions that protected them, and two of them authorize only the entry point of the subtree they act on. In each case content protected by per-page view restrictions can end up readable by anonymous visitors.\n\n**Copy.** An authenticated delegated CMS editor who can view a source page and add pages at a destination can copy descendants they cannot view. When permission copying is disabled, the copied descendants lose their source PagePermission records. At an unrestricted destination, their content can become accessible to anonymous visitors. A separate defect in the same operation ignores `copy_permissions` for the copied root: even when the operator selects Copy permissions, the root's own PagePermission records are omitted, so a root restricted by those records can become publicly readable at an unrestricted destination.\n\n**Duplicate.** The single-page Duplicate creates the new page with no PagePermission records at all. Since GHSA-6x92-6vx4-5fwr the editor must be able to view the source, so this is publication rather than disclosure to the editor: a view-restricted page duplicated into an unrestricted destination becomes anonymously readable, and the Duplicate flow offers no permission-copying option at all.\n\n**Move.** Moving a page out of a restricted branch discards the view restrictions that it and its descendants inherited from the ancestors they leave behind. Unlike Copy and Duplicate this exposes the original pages rather than a new copy, and `PageAdmin.move_page` authorizes only the moved root, so descendants the moving editor is not allowed to view are exposed as well — and become readable to that editor afterwards.\n\n## Details\n\n`PageAdmin.copy_page` checks source view permission on the root only. `Page.copy_with_descendants` copies all descendants and their content without a per-descendant authorization decision. `CopyPageForm.copy_permissions` is optional and false by default.\n\nThe model method forwards `permissions=copy_permissions` to descendant copies but omits it from the root copy. `Page.copy` defaults `permissions` to false.\n\n`AddPageForm.from_source` calls `Page.copy(..., permissions=False)`, and `DuplicatePageForm` inherits it unchanged, so a duplicate carries no permission records. `DuplicatePageForm.clean_source`, added for GHSA-6x92-6vx4-5fwr, still refuses a source the editor cannot view; the defect is that the readable-but-restricted source is republished without its restrictions.\n\n`PageAdmin.move_page` checks `user_can_move_page` on the moved root and add permission on the target. `Page.move_page` runs the tree move and does not touch permissions. Because `PagePermission.objects.for_page()` resolves inherited grants by tree path, a subtree that leaves its restricted ancestors silently loses those grants. The `move_page` action requires both `can_change` and `can_move_page`, and change permission implies view permission, so the moving editor can always read the moved root; the authorization gap is on the descendants, which are never consulted.\n\nCopying direct permission records alone is insufficient to preserve restrictions inherited from ancestors outside the copied or moved subtree. Destination grants also matter: django CMS grants view access to users who can change a page, even if that page has view restrictions.\n\nThe admin endpoints use their existing JSON error protocol: a permission denial is represented by a JSON `status` value of 403 inside an HTTP 200 response.\n\n## Impact and prerequisites\n\nThe demonstrated attacks require:\n\n- `CMS_PERMISSION=True` and source content protected by per-page view restrictions;\n- an authenticated staff editor with the model and CMS permissions needed to add pages at a destination, plus copy, duplicate or move rights on the source;\n- for the descendant variants, a readable source root containing an unreadable descendant;\n- a destination and publicati",
+ "exploitation": {
+  "publicExploit": false
+ },
+ "ghsa_severity": "MEDIUM",
+ "id": "GHSA-976q-w6ch-6w82",
+ "lastModified": "2026-12-08T23:45:25Z",
+ "packages": [
+  {
+   "ecosystem": "pip",
+   "name": "django-cms",
+   "patched": "5.1.3",
+   "vulnerable": ">= 5.1.0a1, < 5.1.3"
+  },
+  {
+   "ecosystem": "pip",
+   "name": "django-cms",
+   "patched": "5.0.12",
+   "vulnerable": "< 5.0.12"
+  }
+ ],
+ "published": "2026-12-08T23:45:22Z",
+ "references": [
+  {
+   "kind": "analysis",
+   "tags": [],
+   "url": "https://github.com/django-cms/django-cms/security/advisories/GHSA-976q-w6ch-6w82"
+  },
+  {
+   "kind": "analysis",
+   "tags": [],
+   "url": "https://github.com/django-cms/django-cms/commit/d9bdb7ef883b639eb86ac6685d422e9e5ea760d9"
+  },
+  {
+   "kind": "analysis",
+   "tags": [],
+   "url": "https://github.com/django-cms/django-cms/commit/ebfa15e141e9b75b05614349a3d09e490c4b2981"
+  },
+  {
+   "kind": "analysis",
+   "tags": [],
+   "url": "https://github.com/django-cms/django-cms/releases/tag/5.0.12"
+  },
+  {
+   "kind": "analysis",
+   "tags": [],
+   "url": "https://github.com/django-cms/django-cms/releases/tag/5.1.3"
+  },
+  {
+   "kind": "analysis",
+   "tags": [],
+   "url": "https://github.com/advisories/GHSA-976q-w6ch-6w82"
+  }
+ ],
+ "sources": [
+  {
+   "kind": "official",
+   "license": "CC-BY-4.0",
+   "name": "GitHub Advisory Database",
+   "url": "https://github.com/advisories/GHSA-976q-w6ch-6w82"
+  }
+ ],
+ "title": "Django-cms Page-tree copy, duplicate and move can disclose view-restricted pages and discard their view restrictions"
+}

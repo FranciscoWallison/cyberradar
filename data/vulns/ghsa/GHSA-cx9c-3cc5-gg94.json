@@ -1,0 +1,96 @@
+{
+ "affected": [],
+ "aliases": [],
+ "cvss": [
+  {
+   "assigner": "GitHub (GHSA)",
+   "baseScore": 6.0,
+   "severity": null,
+   "type": "Secondary",
+   "vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:L/I:H/A:L",
+   "version": "3.1"
+  }
+ ],
+ "cwe": [
+  "CWE-266",
+  "CWE-269"
+ ],
+ "description_official": "## Summary\n\nOn installations running with `CMS_PERMISSION = True`, a non-superuser delegate whose\nonly elevated right is `can_change_permissions` can use the *Page global permissions*\nadmin to grant themselves — or any other account — page rights they do not hold,\nincluding `can_publish`, `can_delete`, `can_change_advanced_settings` and\n`can_move_page`, site-wide.\n\nThis breaks the invariant documented in `docs/explanation/permissions.rst`, that\ndelegated administrators \"cannot hand out rights they do not have.\"\n\n## Details\n\ndjango CMS restricts per-page permission grants: `PagePermissionInlineAdmin.get_formset()`\nexcludes each `can_*` flag the acting user does not themselves hold.\n\n`GlobalPagePermissionAdmin`, which manages the site-wide equivalent, had no such\nrestriction. It defined only `has_add_permission` / `has_change_permission` /\n`has_delete_permission`, which gate *access to the changelist* but not *which flags may\nbe set*. `GlobalPagePermissionAdminForm` exposed all eight `can_*` flags through a bare\n`Meta.fields` list, with no `__init__`, no `clean()` and no queryset limiting.\n\n`BasePermissionAdminForm.__init__` forces to `False` only the permission fields **absent**\nfrom `base_fields`. That is an effective defence for the inline, where `get_formset()`\nactually removes fields — but on the global form every flag is present, so the loop was a\nno-op and nothing was constrained.\n\nReaching the admin requires `permissions._has_global_permission(user, site, 'change')`,\nwhich needs only:\n\n1. the Django model permission `cms.change_globalpagepermission`, and\n2. with `CMS_PERMISSION = True`, an existing `GlobalPagePermission` for the user carrying\n   `can_change_permissions = True`.\n\n**Superuser is not required.** This is precisely the \"delegated permission manager\" role\nthe permission system is designed to support, which is what makes the escalation\nmeaningful rather than theoretical.\n\nAffected code (paths as of 5.1.2):\n\n- `cms/admin/forms.py` — `GlobalPagePermissionAdminForm.Meta.fields`, all flags exposed\n- `cms/admin/forms.py` — `BasePermissionAdminForm.__init__`, only nullifies absent fields\n- `cms/admin/permissionadmin.py` — `GlobalPagePermissionAdmin`, no restricting hook\n- `cms/utils/permissions.py` — `_has_global_permission`, the access gate\n\n## Proof of concept\n\nSetup: `CMS_PERMISSION = True`. Delegate is non-superuser staff holding the Django model\npermissions `cms.add_globalpagepermission` and `cms.change_globalpagepermission`, plus the\nusual page model permissions a content manager carries (`cms.change_page`,\n`cms.publish_page`, `cms.change_page_advanced_settings`, `cms.move_page`,\n`cms.delete_page`). Their single `GlobalPagePermission` row has `can_change = True` and\n`can_change_permissions = True`, every other flag `False`.\n\nBaseline: `user_can_publish_page()` and `user_can_change_page_advanced_settings()` return\n`False` for the delegate on any page.\n\n```\nPOST /admin/cms/globalpagepermission/add/\nuser=<self>&sites=<site>&can_add=on&can_change=on&can_delete=on&can_publish=on\n&can_change_advanced_settings=on&can_change_permissions=on&can_move_page=on&can_view=on\n```\n\nResult: HTTP 302, and a new `GlobalPagePermission` is stored for the delegate with\n`can_delete = can_publish = can_change_advanced_settings = can_move_page = True`.\n`user_can_publish_page()`, `user_can_change_page_advanced_settings()` and\n`user_can_move_page()` then all return `True`.\n\n> **Note on the two permission layers.** The page-permission checks are wrapped in\n> `@auth_permission_required(...)`, so they also require the corresponding Django *model*\n> permissions. With only the two `globalpagepermission` model perms, the escalated row is\n> still written but the effective checks stay `False`. The transition to `True` requires\n> the delegate to also hold the page model permissions — which any staff content manager\n> normally does. The stored-privilege escalation happens either way.\n\n## Impact\n\nA partially-trusted delegate escalates to full page-m",
+ "exploitation": {
+  "publicExploit": false
+ },
+ "ghsa_severity": "MEDIUM",
+ "id": "GHSA-cx9c-3cc5-gg94",
+ "lastModified": "2026-12-09T00:41:26Z",
+ "packages": [
+  {
+   "ecosystem": "pip",
+   "name": "django-cms",
+   "patched": "5.0.12",
+   "vulnerable": "< 5.0.12"
+  },
+  {
+   "ecosystem": "pip",
+   "name": "django-cms",
+   "patched": "5.1.3",
+   "vulnerable": ">= 5.1.0, < 5.1.3"
+  }
+ ],
+ "published": "2026-12-09T00:41:22Z",
+ "references": [
+  {
+   "kind": "analysis",
+   "tags": [],
+   "url": "https://github.com/django-cms/django-cms/security/advisories/GHSA-cx9c-3cc5-gg94"
+  },
+  {
+   "kind": "analysis",
+   "tags": [],
+   "url": "https://github.com/django-cms/django-cms/pull/8874"
+  },
+  {
+   "kind": "analysis",
+   "tags": [],
+   "url": "https://github.com/django-cms/django-cms/pull/8877"
+  },
+  {
+   "kind": "analysis",
+   "tags": [],
+   "url": "https://github.com/django-cms/django-cms/pull/8878"
+  },
+  {
+   "kind": "analysis",
+   "tags": [],
+   "url": "https://github.com/django-cms/django-cms/commit/2309c59408239bb078ecd8ecf6786ee5eb245019"
+  },
+  {
+   "kind": "analysis",
+   "tags": [],
+   "url": "https://github.com/django-cms/django-cms/commit/560c2dac6be72979a9c58085576b5a1c03271faa"
+  },
+  {
+   "kind": "analysis",
+   "tags": [],
+   "url": "https://github.com/django-cms/django-cms/releases/tag/5.0.12"
+  },
+  {
+   "kind": "analysis",
+   "tags": [],
+   "url": "https://github.com/django-cms/django-cms/releases/tag/5.1.3"
+  },
+  {
+   "kind": "analysis",
+   "tags": [],
+   "url": "https://github.com/advisories/GHSA-cx9c-3cc5-gg94"
+  }
+ ],
+ "sources": [
+  {
+   "kind": "official",
+   "license": "CC-BY-4.0",
+   "name": "GitHub Advisory Database",
+   "url": "https://github.com/advisories/GHSA-cx9c-3cc5-gg94"
+  }
+ ],
+ "title": "django-cms privilege escalation via global page permissions"
+}
