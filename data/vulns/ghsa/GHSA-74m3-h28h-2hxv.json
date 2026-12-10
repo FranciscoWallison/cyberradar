@@ -1,0 +1,59 @@
+{
+ "affected": [],
+ "aliases": [],
+ "cvss": [
+  {
+   "assigner": "GitHub (GHSA)",
+   "baseScore": 6.5,
+   "severity": null,
+   "type": "Secondary",
+   "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H",
+   "version": "3.1"
+  }
+ ],
+ "cwe": [
+  "CWE-770"
+ ],
+ "description_official": "### Duplicate Advisory\nThis advisory has been withdrawn because it is a duplicate of GHSA-47j5-f64q-w7xc. This link is maintained to preserve external references.\n\n### Original Description\nAllocation of resources without limits or throttling in ASP.NET Core allows an authorized attacker to deny service over a network.",
+ "exploitation": {
+  "publicExploit": false
+ },
+ "ghsa_severity": "MEDIUM",
+ "id": "GHSA-74m3-h28h-2hxv",
+ "lastModified": "2026-12-10T01:02:10Z",
+ "packages": [
+  {
+   "ecosystem": "nuget",
+   "name": "Microsoft.AspNetCore.App.Runtime.win-arm64",
+   "patched": "10.0.16",
+   "vulnerable": ">= 10.0.0, <= 10.0.15"
+  }
+ ],
+ "published": "2026-12-08T18:37:37Z",
+ "references": [
+  {
+   "kind": "analysis",
+   "tags": [],
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136581"
+  },
+  {
+   "kind": "analysis",
+   "tags": [],
+   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-136581"
+  },
+  {
+   "kind": "analysis",
+   "tags": [],
+   "url": "https://github.com/advisories/GHSA-74m3-h28h-2hxv"
+  }
+ ],
+ "sources": [
+  {
+   "kind": "official",
+   "license": "CC-BY-4.0",
+   "name": "GitHub Advisory Database",
+   "url": "https://github.com/advisories/GHSA-74m3-h28h-2hxv"
+  }
+ ],
+ "title": "Duplicate Advisory: Microsoft Security Advisory CVE-2026-136581 - ASP.NET Core Denial of Service Vulnerability"
+}

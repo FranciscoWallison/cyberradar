@@ -2,6 +2,216 @@
  {
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
+  "category": "patch",
+  "cluster": "6cf55435c0d0b425",
+  "cves": [],
+  "excerpt": "Microsoft has confirmed that this month's Windows 11 KB5135566 security update is causing Bluetooth issues that prevent users from making calls using hands-free devices. [...]",
+  "id": "6cf55435c0d0b425",
+  "kind": "news",
+  "lang": "en",
+  "published": "2026-12-10T08:40:20Z",
+  "source": "BleepingComputer",
+  "summary_pt": "A atualização de segurança KB5135566 do Windows 11 está provocando falhas de Bluetooth que impedem chamadas em dispositivos mãos‑livres, conforme confirmado pela Microsoft.",
+  "title": "Microsoft confirms Bluetooth issues after December Windows updates",
+  "title_pt": "Microsoft confirma problemas de Bluetooth após atualizações do Windows em dezembro",
+  "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-bluetooth-calling-issues-after-december-updates"
+ },
+ {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "outro",
+  "cluster": "9ba76b79524c4cbc",
+  "cves": [],
+  "excerpt": "The Texas Workforce Commission (TWC) has confirmed a cyber incident behind its days-long unemployment portal outage, following reports of hijacked claimant accounts. The U.S. Labor Department has opened a criminal probe as attacks hit unemployment systems in at least 17 states.…",
+  "id": "9ba76b79524c4cbc",
+  "kind": "news",
+  "lang": "en",
+  "published": "2026-12-10T08:01:11Z",
+  "source": "BleepingComputer",
+  "summary_pt": "O Texas Workforce Commission confirmou um incidente cibernético que derrubou o portal de desemprego e sequestrou contas de requerentes; o Departamento do Trabalho dos EUA abriu investigação criminal.",
+  "title": "Texas, Maryland confirm cyber incidents as unemployment sites go dark",
+  "title_pt": "Texas e Maryland confirmam incidentes cibernéticos enquanto sites de desemprego ficam fora do ar",
+  "url": "https://www.bleepingcomputer.com/news/security/texas-maryland-confirm-cyber-incidents-as-unemployment-sites-go-dark"
+ },
+ {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "vulnerabilidade",
+  "cluster": "a229405419bf8ee7",
+  "cves": [
+   "CVE-2026-131530"
+  ],
+  "excerpt": "The vulnerability, tracked as CVE-2026-131530, can be exploited by an unauthenticated remote attacker to execute arbitrary code with root privileges. The post Cisco Warns of Another Exploited Secure Email Gateway Vulnerability appeared first on SecurityWeek .",
+  "id": "450ca99656749021",
+  "kind": "news",
+  "lang": "en",
+  "published": "2026-12-10T07:40:54Z",
+  "source": "SecurityWeek",
+  "summary_pt": "A vulnerabilidade CVE-2026-131530 permite que um atacante remoto não autenticado execute código arbitrário com privilégios de root no Secure Email Gateway da Cisco.",
+  "title": "Cisco Warns of Another Exploited Secure Email Gateway Vulnerability",
+  "title_pt": "Cisco alerta sobre outra vulnerabilidade explorada no Secure Email Gateway",
+  "url": "https://www.securityweek.com/cisco-warns-of-another-exploited-secure-email-gateway-vulnerability"
+ },
+ {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "vulnerabilidade",
+  "cluster": "3839f95bebc63cfc",
+  "cves": [],
+  "excerpt": "Threat actors have begun exploiting a critical ASP.NET vulnerability (dubbed NemesIIS) in widespread attacks hours after Microsoft released security patches on Tuesday. [...]",
+  "id": "3839f95bebc63cfc",
+  "kind": "news",
+  "lang": "en",
+  "published": "2026-12-10T07:35:31Z",
+  "source": "BleepingComputer",
+  "summary_pt": "A vulnerabilidade ASP.NET conhecida como NemesIIS está sendo usada por agentes de ameaça em ataques generalizados logo após a Microsoft publicar os patches de segurança.",
+  "title": "Critical NemesIIS Microsoft flaw now widely exploited in attacks",
+  "title_pt": "Falha crítica NemesIIS da Microsoft agora amplamente explorada em ataques",
+  "url": "https://www.bleepingcomputer.com/news/security/critical-nemesiis-microsoft-flaw-now-widely-exploited-in-attacks"
+ },
+ {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "vulnerabilidade",
+  "cluster": "162952dfcef95f7a",
+  "cves": [],
+  "excerpt": "A critical flaw in Apache HTTP Server's HTTP/2 module allows a remote attacker to corrupt the server's memory, crash one of its child processes, and potentially lead to remote code execution. Only servers that have HTTP/2 turned on and that perform reverse DNS lookups of a…",
+  "id": "162952dfcef95f7a",
+  "kind": "news",
+  "lang": "en",
+  "published": "2026-12-10T07:27:01Z",
+  "source": "The Hacker News",
+  "summary_pt": "Uma falha crítica no módulo HTTP/2 do Apache HTTP Server permite que um atacante remoto corrompa a memória e possivelmente execute código arbitrário, afetando servidores que têm HTTP/2 ativado e realizam consultas DNS reversas.",
+  "title": "Apache Patches Critical HTTP/2 Flaw That Could Allow RCE on Servers Using Reverse DNS Lookups",
+  "title_pt": "Apache corrige falha crítica no HTTP/2 que pode permitir RCE em servidores que usam consultas DNS reversas",
+  "url": "https://thehackernews.com/2026/12/apache-patches-critical-http2-flaw-that.html"
+ },
+ {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "vulnerabilidade",
+  "cluster": "37d2927d0d823757",
+  "cves": [],
+  "excerpt": "Threat actors have been observed attempting to break into Ivanti IT Service Management (ITSM) and execute arbitrary code, according to telemetry data from Previdian. The threat intelligence firm said it observed an exploitation attempt targeting Ivanti ITSM through its global…",
+  "id": "37d2927d0d823757",
+  "kind": "news",
+  "lang": "en",
+  "published": "2026-12-10T06:41:22Z",
+  "source": "The Hacker News",
+  "summary_pt": "Após a divulgação de um patch para uma vulnerabilidade de execução remota com pontuação CVSS 10.0, atores de ameaça foram detectados tentando explorar o Ivanti IT Service Management para executar código arbitrário.",
+  "title": "Attackers Target Ivanti ITSM Just One Day After Patch Released for CVSS 10.0 RCE Flaw",
+  "title_pt": "Atacantes visam Ivanti ITSM um dia após lançamento de patch para falha de RCE com CVSS 10.0",
+  "url": "https://thehackernews.com/2026/12/attackers-target-ivanti-itsm-just-one.html"
+ },
+ {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "vulnerabilidade",
+  "cluster": "a229405419bf8ee7",
+  "cves": [
+   "CVE-2026-144435"
+  ],
+  "excerpt": "Two security vulnerabilities impacting F5 BIG-IP Access Policy Manager (APM), AI Guardrails, and AI Red Team have come under active exploitation, F5 said Wednesday. The first of the two flaws is CVE-2026-144435 (CVSS v3 score: 6.5/CVSS v4 score: 8.5), which affects the Web…",
+  "id": "dfc768aefd1c4745",
+  "kind": "news",
+  "lang": "en",
+  "published": "2026-12-10T06:25:53Z",
+  "source": "The Hacker News",
+  "summary_pt": "Duas vulnerabilidades que afetam o F5 BIG‑IP Access Policy Manager, AI Guardrails e AI Red Team estão sob exploração ativa, sendo a primeira a CVE-2026-144435 com pontuação CVSS alta.",
+  "title": "F5 Warns of Two Actively Exploited Flaws, Including Critical BIG-IP RCE Vulnerability",
+  "title_pt": "F5 alerta sobre duas falhas ativamente exploradas, incluindo vulnerabilidade crítica de RCE no BIG‑IP",
+  "url": "https://thehackernews.com/2026/12/f5-warns-of-two-actively-exploited.html"
+ },
+ {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "vulnerabilidade",
+  "cluster": "a229405419bf8ee7",
+  "cves": [
+   "CVE-2026-131530"
+  ],
+  "excerpt": "Cisco has released security updates for a Critical-severity security flaw impacting Secure Email Gateway that has come under active exploitation in the wild. The vulnerability, tracked as CVE-2026-131530 (CVSS score: 6.5), is a case of code injection impacting the Anti-Spam…",
+  "id": "35c3cef3576b1f69",
+  "kind": "news",
+  "lang": "en",
+  "published": "2026-12-10T06:20:08Z",
+  "source": "The Hacker News",
+  "summary_pt": "A falha crítica CVE-2026-131530, que permite injeção de código no anti‑spam, está sendo explorada ativamente; a Cisco lançou atualizações de segurança para mitigar o risco.",
+  "title": "Hackers Exploit Cisco Secure Email Gateway Flaw That Can Grant Full Root Access",
+  "title_pt": "Hackers exploram falha no Cisco Secure Email Gateway que pode conceder acesso root completo",
+  "url": "https://thehackernews.com/2026/12/hackers-exploit-cisco-secure-email.html"
+ },
+ {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "outro",
+  "cluster": "f6ededc1f32da390",
+  "cves": [],
+  "excerpt": "In November, we experienced five incidents that resulted in degraded performance across GitHub services. The post GitHub availability report: November 2026 appeared first on The GitHub Blog .",
+  "id": "f6ededc1f32da390",
+  "kind": "analysis",
+  "lang": "en",
+  "published": "2026-12-10T01:36:41Z",
+  "source": "GitHub Security Lab",
+  "summary_pt": "Em novembro de 2026, o GitHub registrou cinco incidentes que resultaram em degradação de desempenho em seus serviços.",
+  "title": "GitHub availability report: November 2026",
+  "title_pt": "Relatório de disponibilidade do GitHub: novembro de 2026",
+  "url": "https://blog.github.com/news-insights/company-news/github-availability-report-november-2026"
+ },
+ {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "vazamento",
+  "cluster": "67cd38fafcd47488",
+  "cves": [],
+  "excerpt": "IBM subsidiary HashiCorp has suspended its HCP Terraform cloud services after discovering that attackers gained unauthorized access to the environment, as the company continues to investigate a security breach disclosed earlier this week. [...]",
+  "id": "67cd38fafcd47488",
+  "kind": "news",
+  "lang": "en",
+  "published": "2026-12-09T23:05:10Z",
+  "source": "BleepingComputer",
+  "summary_pt": "A HashiCorp suspendeu os serviços do Terraform Cloud após descobrir acesso não autorizado de atacantes ao ambiente, iniciando investigação sobre a violação.",
+  "title": "HashiCorp confirms Terraform cloud breach, suspends services",
+  "title_pt": "HashiCorp confirma violação no Terraform Cloud e suspende serviços",
+  "url": "https://www.bleepingcomputer.com/news/security/hashicorp-confirms-terraform-cloud-breach-suspends-services"
+ },
+ {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "pesquisa",
+  "cluster": "0d2aa50801780132",
+  "cves": [],
+  "excerpt": "Incomplete telemetry, untested controls, and headline-driven priorities can give security teams false confidence and divert resources from the risks their organizations actually face. The post The Hidden Cost of Bias in Cybersecurity appeared first on SecurityWeek .",
+  "id": "0d2aa50801780132",
+  "kind": "news",
+  "lang": "en",
+  "published": "2026-12-09T23:00:00Z",
+  "source": "SecurityWeek",
+  "summary_pt": "O texto analisa como a falta de telemetria completa e controles não testados gera viés que desvia recursos e cria falsa sensação de segurança nas equipes de segurança.",
+  "title": "The Hidden Cost of Bias in Cybersecurity",
+  "title_pt": "O custo oculto do viés na cibersegurança",
+  "url": "https://www.securityweek.com/the-hidden-cost-of-bias-in-cybersecurity"
+ },
+ {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "vazamento",
+  "cluster": "e573f4c3bc0d2a1f",
+  "cves": [],
+  "excerpt": "Cloud infrastructure provider Latitude.sh was hit by a cyberattack that caused service disruption to the management platform and virtual machines. [...]",
+  "id": "e573f4c3bc0d2a1f",
+  "kind": "news",
+  "lang": "en",
+  "published": "2026-12-09T20:57:15Z",
+  "source": "BleepingComputer",
+  "summary_pt": "A Latitude.sh sofreu um ataque cibernético que interrompeu a plataforma de gerenciamento e máquinas virtuais, permitindo que invasores comprometesse servidores de clientes.",
+  "title": "Bare metal host Latitude.sh breach led to customer server hacks",
+  "title_pt": "Violação no host bare metal Latitude.sh levou a invasões de servidores de clientes",
+  "url": "https://www.bleepingcomputer.com/news/security/bare-metal-host-latitudesh-breach-led-to-customer-server-hacks"
+ },
+ {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
   "category": "malware",
   "cluster": "f012d9ff435b0dde",
   "cves": [],
@@ -71,7 +281,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "dbd256ee0b4d3d52",
+  "cluster": "a229405419bf8ee7",
   "cves": [
    "CVE-2026-142748"
   ],
@@ -90,7 +300,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "61e3be14c2b6cad9",
+  "cluster": "a229405419bf8ee7",
   "cves": [
    "CVE-2026-136558"
   ],
@@ -104,6 +314,25 @@
   "title": "CVE-2026-136558 Microsoft Azure Kubernetes Service Elevation of Privilege Vulnerability",
   "title_pt": "CVE-2026-136558 Vulnerabilidade de Elevação de Privilégios no Microsoft Azure Kubernetes Service",
   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-136558"
+ },
+ {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "vulnerabilidade",
+  "cluster": "a229405419bf8ee7",
+  "cves": [
+   "CVE-2026-122215"
+  ],
+  "excerpt": "Added Window software to the Security Updates table. Customers that are running supported version of Windows are encouraged to update to the indicated version to be protected from this vulnerability.",
+  "id": "017cf8c2e8a03f86",
+  "kind": "vendor",
+  "lang": "en",
+  "published": "2026-12-09T16:00:00Z",
+  "source": "Microsoft Security Response Center",
+  "summary_pt": "A Microsoft adicionou a vulnerabilidade à tabela de atualizações de segurança e recomenda que clientes em versões suportadas apliquem o patch correspondente.",
+  "title": "CVE-2026-122215 Windows Cryptographic Services Remote Code Execution Vulnerability",
+  "title_pt": "Vulnerabilidade CVE-2026-122215 permite execução remota de código nos Serviços Criptográficos do Windows",
+  "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122215"
  },
  {
   "ai_model": "groq/openai/gpt-oss-120b",
@@ -265,6 +494,30 @@
  {
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
+  "category": "vulnerabilidade",
+  "cluster": "a229405419bf8ee7",
+  "cves": [
+   "CVE-2026-23871",
+   "CVE-2026-52910",
+   "CVE-2026-131530",
+   "CVE-2026-142748",
+   "CVE-2026-144435",
+   "CVE-2026-145717"
+  ],
+  "excerpt": "CISA has added six new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-23871 Meta Platforms WhatsApp Improper Input Validation Vulnerability CVE-2026-52910 Linux Kernel BPF Reuseport Race Condition…",
+  "id": "c7da010ead1f8a49",
+  "kind": "official",
+  "lang": "en",
+  "published": "2026-12-09T12:00:00Z",
+  "source": "CISA — Cybersecurity Advisories",
+  "summary_pt": "A CISA incluiu seis novas vulnerabilidades ao catálogo KEV, com evidências de exploração ativa, entre elas CVE-2026-23871 (WhatsApp) e CVE-2026-52910 (Linux Kernel).",
+  "title": "CISA Adds Six Known Exploited Vulnerabilities to Catalog",
+  "title_pt": "CISA adiciona seis vulnerabilidades conhecidas exploradas ao catálogo",
+  "url": "https://www.cisa.gov/news-events/alerts/2026/12/09/cisa-adds-six-known-exploited-vulnerabilities-catalog"
+ },
+ {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
   "category": "patch",
   "cluster": "c3b7aac3aa796e20",
   "cves": [],
@@ -283,7 +536,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "dbd256ee0b4d3d52",
+  "cluster": "a229405419bf8ee7",
   "cves": [
    "CVE-2026-142748"
   ],
@@ -336,7 +589,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "dbd256ee0b4d3d52",
+  "cluster": "a229405419bf8ee7",
   "cves": [
    "CVE-2026-142748"
   ],
@@ -386,6 +639,9 @@
   "url": "https://www.bleepingcomputer.com/news/security/emperador-ransomware-uses-new-systemkiller-tool-to-disable-security"
  },
  {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "outro",
   "cluster": "1e22a3c7b8865b20",
   "cves": [],
   "excerpt": "The reinsurance giant took its internet-facing systems offline worldwide and is investigating whether customer data was compromised. The post Cyberattacks Hit Several Munich Re Group Companies appeared first on SecurityWeek .",
@@ -394,10 +650,15 @@
   "lang": "en",
   "published": "2026-12-09T10:54:02Z",
   "source": "SecurityWeek",
+  "summary_pt": "A Munich Re desligou seus sistemas expostos à internet globalmente e está investigando se dados de clientes foram comprometidos após os ciberataques.",
   "title": "Cyberattacks Hit Several Munich Re Group Companies",
+  "title_pt": "Ciberataques atingem várias empresas do grupo Munich Re",
   "url": "https://www.securityweek.com/cyberattacks-hit-several-munich-re-group-companies"
  },
  {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "vulnerabilidade",
   "cluster": "a83790a6519e7057",
   "cves": [],
   "excerpt": "​Ivanti has patched a maximum-severity flaw in its IT Service Management (ITSM) platforms that can be exploited to gain remote code execution on unpatched systems. [...]",
@@ -406,10 +667,15 @@
   "lang": "en",
   "published": "2026-12-09T10:50:25Z",
   "source": "BleepingComputer",
+  "summary_pt": "A Ivanti lançou um patch para corrigir uma vulnerabilidade de execução remota de código de severidade máxima em suas plataformas ITSM, que poderia ser explorada em sistemas não atualizados.",
   "title": "Ivanti warns of max-severity ITSM remote code execution flaw",
+  "title_pt": "Ivanti alerta sobre falha de execução remota de código de severidade máxima no ITSM",
   "url": "https://www.bleepingcomputer.com/news/security/ivanti-warns-of-max-severity-itsm-remote-code-execution-flaw"
  },
  {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "patch",
   "cluster": "c3b7aac3aa796e20",
   "cves": [],
   "excerpt": "Microsoft has resolved a known issue that caused boot problems on systems with outdated PxHlpa64.sys drivers after installing Windows 11 updates released since October 2026. [...]",
@@ -418,10 +684,15 @@
   "lang": "en",
   "published": "2026-12-09T09:44:22Z",
   "source": "BleepingComputer",
+  "summary_pt": "A Microsoft solucionou um problema conhecido que impedia a inicialização de sistemas com drivers PxHlpa64.sys desatualizados após as atualizações do Windows 11 lançadas a partir de outubro de 2026.",
   "title": "Microsoft fixes boot issues caused by recent Windows updates",
+  "title_pt": "Microsoft corrige problemas de inicialização causados por atualizações recentes do Windows",
   "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-boot-issues-caused-by-recent-windows-updates"
  },
  {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "patch",
   "cluster": "0425c264d4e838f6",
   "cves": [],
   "excerpt": "Adobe, Arista, Fortra, Ivanti, Nvidia, and WatchGuard released their Patch Tuesday security advisories. The post Enterprise Patch Tuesday: Adobe, Fortra, Ivanti, Nvidia Fix Vulnerabilities appeared first on SecurityWeek .",
@@ -430,14 +701,16 @@
   "lang": "en",
   "published": "2026-12-09T09:11:10Z",
   "source": "SecurityWeek",
+  "summary_pt": "Adobe, Arista, Fortra, Ivanti, Nvidia e WatchGuard publicaram seus avisos de Patch Tuesday, contendo correções para vulnerabilidades identificadas.",
   "title": "Enterprise Patch Tuesday: Adobe, Fortra, Ivanti, Nvidia Fix Vulnerabilities",
+  "title_pt": "Patch Tuesday corporativo: Adobe, Fortra, Ivanti e Nvidia corrigem vulnerabilidades",
   "url": "https://www.securityweek.com/enterprise-patch-tuesday-adobe-fortra-ivanti-nvidia-fix-vulnerabilities"
  },
  {
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "dbd256ee0b4d3d52",
+  "cluster": "a229405419bf8ee7",
   "cves": [
    "CVE-2026-142748"
   ],
@@ -453,6 +726,9 @@
   "url": "https://www.bleepingcomputer.com/news/security/nemesiis-flaw-exposes-microsoft-iis-servers-to-zero-click-attacks"
  },
  {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "patch",
   "cluster": "186b47e2d58fec69",
   "cves": [],
   "excerpt": "SAP released its December security updates with patches for 24 vulnerabilities, including two maximum-severity issues affecting its Commerce Cloud software and Kyma API Gateway. [...]",
@@ -461,10 +737,15 @@
   "lang": "en",
   "published": "2026-12-09T08:25:38Z",
   "source": "BleepingComputer",
+  "summary_pt": "A SAP divulgou as atualizações de segurança de dezembro, corrigindo 24 vulnerabilidades, entre elas duas críticas de severidade máxima que afetam o Commerce Cloud e o Kyma API Gateway.",
   "title": "SAP patches max severity flaws in Commerce Cloud, API Gateway",
+  "title_pt": "SAP corrige falhas de severidade máxima no Commerce Cloud e API Gateway",
   "url": "https://www.bleepingcomputer.com/news/security/sap-patches-max-severity-flaws-in-commerce-cloud-api-gateway"
  },
  {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "vulnerabilidade",
   "cluster": "3afb3ea310795702",
   "cves": [],
   "excerpt": "A flaw in HTTP.sys, the Windows driver that answers web requests for IIS, can leak a server's memory to anyone who can reach it over the network. Researchers at the security companies HWG Sababa and Equixly demonstrated in a lab that the leak can expose an ASP.NET application's…",
@@ -473,14 +754,16 @@
   "lang": "en",
   "published": "2026-12-09T07:04:21Z",
   "source": "The Hacker News",
+  "summary_pt": "Pesquisadores da HWG Sababa e Equixly demonstraram que uma falha no driver HTTP.sys pode vazar a memória de servidores IIS para qualquer atacante na rede, possibilitando execução remota de código não autenticada.",
   "title": "IIS2Bleed: Researchers Turn 7.5-Rated Windows Flaw Into Unauthenticated RCE on IIS Servers",
+  "title_pt": "IIS2Bleed: pesquisadores transformam falha classificada 7.5 do Windows em RCE não autenticada em servidores IIS",
   "url": "https://thehackernews.com/2026/12/iis2bleed-researchers-turn-75-rated.html"
  },
  {
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "patch",
-  "cluster": "dbd256ee0b4d3d52",
+  "cluster": "a229405419bf8ee7",
   "cves": [
    "CVE-2026-142748"
   ],
@@ -496,6 +779,9 @@
   "url": "https://thehackernews.com/2026/12/critical-microsoft-aspnet-flaw-enables.html"
  },
  {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "patch",
   "cluster": "698cf4be909cc6dc",
   "cves": [],
   "excerpt": "Microsoft closed out 2026 with fixes for a record 1,329 security flaws in its products, including two vulnerabilities that have been flagged as publicly known at the time of the release. Of these vulnerabilities, 811 security flaws have been addressed in Windows, 220 in Office,…",
@@ -504,10 +790,15 @@
   "lang": "en",
   "published": "2026-12-09T06:22:36Z",
   "source": "The Hacker News",
+  "summary_pt": "A Microsoft encerrou 2026 com correções para um recorde de 1.329 falhas de segurança em seus produtos, incluindo duas vulnerabilidades já conhecidas publicamente, distribuídas entre Windows, Office e outros.",
   "title": "Microsoft Patches Record 1,329 Security Flaws as Hackers Actively Exploit Two of Them",
+  "title_pt": "Microsoft corrige recorde de 1.329 falhas de segurança enquanto hackers exploram ativamente duas delas",
   "url": "https://thehackernews.com/2026/12/microsoft-patches-record-1329-security.html"
  },
  {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "patch",
   "cluster": "336e0ce7e8e4586e",
   "cves": [],
   "excerpt": "Ivanti, SAP, and WatchGuard released patches yesterday for critical flaws in their enterprise software and firewalls, including three rated a maximum 10.0 on the CVSS scale that need no login to exploit. The most severe allows a remote attacker to run code on Ivanti IT Service…",
@@ -516,7 +807,9 @@
   "lang": "en",
   "published": "2026-12-09T06:22:09Z",
   "source": "The Hacker News",
+  "summary_pt": "Ivanti, SAP e WatchGuard lançaram patches para falhas críticas em seus softwares corporativos e firewalls, destacando três vulnerabilidades CVSS 10.0 que podem ser exploradas sem necessidade de login, permitindo execução remota de código.",
   "title": "Ivanti, SAP, and WatchGuard Patch Critical Flaws, Including Three CVSS 10.0 Bugs Requiring No Login",
+  "title_pt": "Ivanti, SAP e WatchGuard corrigem falhas críticas, incluindo três bugs CVSS 10.0 que não requerem login",
   "url": "https://thehackernews.com/2026/12/ivanti-sap-and-watchguard-patch.html"
  },
  {
@@ -622,6 +915,9 @@
   "url": "https://www.bleepingcomputer.com/news/security/extendthemes-supply-chain-attack-creates-rogue-wordpress-admins"
  },
  {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "outro",
   "cluster": "dffb78c814c98f33",
   "cves": [],
   "excerpt": "Meet gh secure, a free command line extension that turns on the core security settings for a public repository in one pass. The post Secure your repository in two minutes with gh secure appeared first on The GitHub Blog .",
@@ -630,10 +926,15 @@
   "lang": "en",
   "published": "2026-12-08T20:06:26Z",
   "source": "GitHub Security Lab",
+  "summary_pt": "O gh secure é uma extensão de linha de comando gratuita que habilita, em um único passo, as principais configurações de segurança em repositórios públicos.",
   "title": "Secure your repository in two minutes with gh secure",
+  "title_pt": "Proteja seu repositório em dois minutos com gh secure",
   "url": "https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure"
  },
  {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "patch",
   "cluster": "db45dd52836fbd36",
   "cves": [],
   "excerpt": "Microsoft released the Windows 10 KB5134642 extended security update, which includes this month's December 2026 Patch Tuesday fixes and a few bug fixes and security changes. [...]",
@@ -642,7 +943,9 @@
   "lang": "en",
   "published": "2026-12-08T19:55:16Z",
   "source": "BleepingComputer",
+  "summary_pt": "A Microsoft disponibilizou a atualização estendida de segurança KB5134642 para Windows 10, incorporando as correções do Patch Tuesday de dezembro de 2026, além de correções de bugs e ajustes de segurança.",
   "title": "Microsoft releases Windows 10 KB5134642 extended security update",
+  "title_pt": "Microsoft lança atualização de segurança estendida KB5134642 para Windows 10",
   "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-windows-10-kb5134642-extended-security-update"
  },
  {
@@ -745,7 +1048,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "61e3be14c2b6cad9",
+  "cluster": "a229405419bf8ee7",
   "cves": [
    "CVE-2026-125144"
   ],
@@ -802,7 +1105,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "61e3be14c2b6cad9",
+  "cluster": "a229405419bf8ee7",
   "cves": [
    "CVE-2026-145698"
   ],
@@ -821,7 +1124,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "61e3be14c2b6cad9",
+  "cluster": "a229405419bf8ee7",
   "cves": [
    "CVE-2026-109458"
   ],
@@ -878,7 +1181,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "dbd256ee0b4d3d52",
+  "cluster": "a229405419bf8ee7",
   "cves": [
    "CVE-2026-70061"
   ],
@@ -916,7 +1219,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "61e3be14c2b6cad9",
+  "cluster": "a229405419bf8ee7",
   "cves": [
    "CVE-2026-85937"
   ],
@@ -935,7 +1238,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "61e3be14c2b6cad9",
+  "cluster": "a229405419bf8ee7",
   "cves": [
    "CVE-2026-85944"
   ],
@@ -954,7 +1257,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "61e3be14c2b6cad9",
+  "cluster": "a229405419bf8ee7",
   "cves": [
    "CVE-2026-87703"
   ],
@@ -992,7 +1295,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "dbd256ee0b4d3d52",
+  "cluster": "a229405419bf8ee7",
   "cves": [
    "CVE-2026-145709"
   ],
@@ -1011,7 +1314,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "61e3be14c2b6cad9",
+  "cluster": "a229405419bf8ee7",
   "cves": [
    "CVE-2026-135333"
   ],
@@ -1030,7 +1333,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "dbd256ee0b4d3d52",
+  "cluster": "a229405419bf8ee7",
   "cves": [
    "CVE-2026-144362"
   ],
@@ -1049,7 +1352,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "dbd256ee0b4d3d52",
+  "cluster": "a229405419bf8ee7",
   "cves": [
    "CVE-2026-144363"
   ],
@@ -1068,7 +1371,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "61e3be14c2b6cad9",
+  "cluster": "a229405419bf8ee7",
   "cves": [
    "CVE-2026-134145"
   ],
@@ -1106,7 +1409,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "61e3be14c2b6cad9",
+  "cluster": "a229405419bf8ee7",
   "cves": [
    "CVE-2026-134147"
   ],
@@ -1125,7 +1428,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "61e3be14c2b6cad9",
+  "cluster": "a229405419bf8ee7",
   "cves": [
    "CVE-2026-134149"
   ],
@@ -1258,7 +1561,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "61e3be14c2b6cad9",
+  "cluster": "a229405419bf8ee7",
   "cves": [
    "CVE-2026-134157"
   ],
@@ -1277,7 +1580,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "61e3be14c2b6cad9",
+  "cluster": "a229405419bf8ee7",
   "cves": [
    "CVE-2026-134158"
   ],
@@ -1308,7 +1611,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "61e3be14c2b6cad9",
+  "cluster": "a229405419bf8ee7",
   "cves": [
    "CVE-2026-134160"
   ],
@@ -1786,7 +2089,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "61e3be14c2b6cad9",
+  "cluster": "a229405419bf8ee7",
   "cves": [
    "CVE-2026-145693"
   ],
@@ -2096,7 +2399,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "61e3be14c2b6cad9",
+  "cluster": "a229405419bf8ee7",
   "cves": [
    "CVE-2026-145693"
   ],
@@ -2149,7 +2452,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "61e3be14c2b6cad9",
+  "cluster": "a229405419bf8ee7",
   "cves": [
    "CVE-2026-139934"
   ],
@@ -2202,7 +2505,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "61e3be14c2b6cad9",
+  "cluster": "a229405419bf8ee7",
   "cves": [
    "CVE-2026-139934"
   ],
@@ -2348,7 +2651,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "61e3be14c2b6cad9",
+  "cluster": "a229405419bf8ee7",
   "cves": [
    "CVE-2026-145693"
   ],
@@ -2623,7 +2926,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "dbd256ee0b4d3d52",
+  "cluster": "a229405419bf8ee7",
   "cves": [
    "CVE-2021-24112"
   ],
@@ -3042,7 +3345,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "61e3be14c2b6cad9",
+  "cluster": "a229405419bf8ee7",
   "cves": [
    "CVE-2026-80325"
   ],
@@ -3233,7 +3536,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "61e3be14c2b6cad9",
+  "cluster": "a229405419bf8ee7",
   "cves": [
    "CVE-2026-80325",
    "CVE-2026-80326",
@@ -3511,7 +3814,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "61e3be14c2b6cad9",
+  "cluster": "a229405419bf8ee7",
   "cves": [
    "CVE-2026-87887"
   ],
@@ -3736,7 +4039,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "61e3be14c2b6cad9",
+  "cluster": "a229405419bf8ee7",
   "cves": [
    "CVE-2026-69515"
   ],
@@ -3774,7 +4077,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "61e3be14c2b6cad9",
+  "cluster": "a229405419bf8ee7",
   "cves": [
    "CVE-2026-118743"
   ],
@@ -3793,7 +4096,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "61e3be14c2b6cad9",
+  "cluster": "a229405419bf8ee7",
   "cves": [
    "CVE-2026-139934"
   ],
@@ -3982,7 +4285,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "61e3be14c2b6cad9",
+  "cluster": "a229405419bf8ee7",
   "cves": [
    "CVE-2026-87887"
   ],
@@ -5391,7 +5694,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "61e3be14c2b6cad9",
+  "cluster": "a229405419bf8ee7",
   "cves": [
    "CVE-2026-61500"
   ],

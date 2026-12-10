@@ -1,0 +1,79 @@
+{
+ "affected": [],
+ "aliases": [],
+ "cvss": [
+  {
+   "assigner": "GitHub (GHSA)",
+   "baseScore": 6.8,
+   "severity": null,
+   "type": "Secondary",
+   "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:C/C:H/I:N/A:N",
+   "version": "3.1"
+  }
+ ],
+ "cwe": [],
+ "description_official": "### Impact\n\n> DefaultHttpClient follows redirects and forwards Authorization, Cookie, and Proxy-Authorization headers to redirect targets across domain boundaries. The blocklist only filters Host/Connection/TE/CT/CL.\n> Additionally, no maximum redirect count exists, enabling infinite loop DoS.\n> Affected: DefaultHttpClient.java lines 231-245, 1591, 2071\n\n> Suggested fix: Strip sensitive headers on cross-domain redirects\n\n### Patches\nIt has been patched for versions: \n\nFor Micronaut 5, versions equal or greater than 5.0.1 >=\nFor Micronaut 4, versions equal or greater than 4.10.24 >=\nFor Micronaut 3, versions equal or greater than 3.10.6 >=\n\n### Workarounds\nNo\n\n### References\nMicronaut 5 Patch: https://github.com/micronaut-projects/micronaut-core/commit/9770328999f490bdfbb9e25addd45bf73d4a173a\nMicronaut 4 Patch: https://github.com/micronaut-projects/micronaut-core/commit/70cab4b44fbf985faba2846091f2356b5bd70719\nMicronaut 3 Patch: https://github.com/micronaut-projects/micronaut-core/commit/64e539736b8168f201d868b02ace50fe14f57418",
+ "exploitation": {
+  "publicExploit": false
+ },
+ "ghsa_severity": "MEDIUM",
+ "id": "GHSA-q6gh-6v2r-hjv3",
+ "lastModified": "2026-12-10T08:36:17Z",
+ "packages": [
+  {
+   "ecosystem": "maven",
+   "name": "io.micronaut:micronaut-http-client",
+   "patched": "3.10.6",
+   "vulnerable": ">= 1.2.8, < 3.10.6"
+  },
+  {
+   "ecosystem": "maven",
+   "name": "io.micronaut:micronaut-http-client",
+   "patched": "4.10.24",
+   "vulnerable": ">= 4.0.0-M1, < 4.10.24"
+  },
+  {
+   "ecosystem": "maven",
+   "name": "io.micronaut:micronaut-http-client",
+   "patched": "5.0.1",
+   "vulnerable": ">= 5.0.0-M1, < 5.0.1"
+  }
+ ],
+ "published": "2026-07-09T13:36:56Z",
+ "references": [
+  {
+   "kind": "analysis",
+   "tags": [],
+   "url": "https://github.com/micronaut-projects/micronaut-core/security/advisories/GHSA-q6gh-6v2r-hjv3"
+  },
+  {
+   "kind": "analysis",
+   "tags": [],
+   "url": "https://github.com/micronaut-projects/micronaut-core/commit/64e539736b8168f201d868b02ace50fe14f57418"
+  },
+  {
+   "kind": "analysis",
+   "tags": [],
+   "url": "https://github.com/micronaut-projects/micronaut-core/commit/70cab4b44fbf985faba2846091f2356b5bd70719"
+  },
+  {
+   "kind": "analysis",
+   "tags": [],
+   "url": "https://github.com/micronaut-projects/micronaut-core/commit/9770328999f490bdfbb9e25addd45bf73d4a173a"
+  },
+  {
+   "kind": "analysis",
+   "tags": [],
+   "url": "https://github.com/advisories/GHSA-q6gh-6v2r-hjv3"
+  }
+ ],
+ "sources": [
+  {
+   "kind": "official",
+   "license": "CC-BY-4.0",
+   "name": "GitHub Advisory Database",
+   "url": "https://github.com/advisories/GHSA-q6gh-6v2r-hjv3"
+  }
+ ],
+ "title": "Micronaut: DefaultHttpClient follows redirects, forwarding Authorization, Cookie, and Proxy-Authorization headers"
+}
