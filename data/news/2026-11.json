@@ -328,7 +328,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "a229405419bf8ee7",
+  "cluster": "1a4a41cfd9dea6d0",
   "cves": [
    "CVE-2026-61500",
    "CVE-2026-125160"
@@ -433,7 +433,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vazamento",
-  "cluster": "9e1e908954fec772",
+  "cluster": "3793a98d4e7298c4",
   "cves": [],
   "excerpt": "The data breach was discovered on May 12 and was the result of a voice phishing (vishing) attack. The post Boston Scientific Data Breach Exposes 177,000 People appeared first on SecurityWeek .",
   "id": "3793a98d4e7298c4",
