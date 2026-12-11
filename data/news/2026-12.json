@@ -1,5 +1,908 @@
 [
  {
+  "cluster": "52b9d112bf64b324",
+  "cves": [],
+  "excerpt": "An exposed ransomware staging server has revealed a threat actor's compromise of 238 Fortinet FortiGate firewalls across 27 countries as part of a campaign to steal credentials and breach corporate networks in ransomware attacks. [...]",
+  "id": "52b9d112bf64b324",
+  "kind": "news",
+  "lang": "en",
+  "published": "2026-12-10T23:15:51Z",
+  "source": "BleepingComputer",
+  "title": "Exposed ransomware server reveals 238 compromised FortiGate firewalls",
+  "url": "https://www.bleepingcomputer.com/news/security/exposed-ransomware-server-reveals-238-compromised-fortigate-firewalls"
+ },
+ {
+  "cluster": "0030c62a64b0019a",
+  "cves": [],
+  "excerpt": "Palo Alto Networks is warning that threat actors are trying to exploit a high-severity vulnerability in its PAN-OS software for firewall appliances. [...]",
+  "id": "0030c62a64b0019a",
+  "kind": "news",
+  "lang": "en",
+  "published": "2026-12-10T22:37:40Z",
+  "source": "BleepingComputer",
+  "title": "New Palo Alto Networks PAN-OS flaw actively targeted in attacks",
+  "url": "https://www.bleepingcomputer.com/news/security/new-palo-alto-networks-pan-os-flaw-actively-targeted-in-attacks"
+ },
+ {
+  "cluster": "7be6888ac74d2b88",
+  "cves": [],
+  "excerpt": "We have completed our review of this incident. In this post, we’re sharing the root cause, impact, and what we’re changing. The post Update on the May 2026 GitHub security incident appeared first on The GitHub Blog .",
+  "id": "7be6888ac74d2b88",
+  "kind": "analysis",
+  "lang": "en",
+  "published": "2026-12-10T22:01:44Z",
+  "source": "GitHub Security Lab",
+  "title": "Update on the May 2026 GitHub security incident",
+  "url": "https://blog.github.com/security/update-on-the-may-2026-github-security-incident"
+ },
+ {
+  "cluster": "0eb9eb4e3d341782",
+  "cves": [],
+  "excerpt": "A new industrial control systems (ICS) malware called TurnTag has been used in attacks targeting the U.S. water sector, where it manipulates values in Rockwell Automation CompactLogix and ControlLogix controllers. [...]",
+  "id": "0eb9eb4e3d341782",
+  "kind": "news",
+  "lang": "en",
+  "published": "2026-12-10T21:38:10Z",
+  "source": "BleepingComputer",
+  "title": "New TurnTag ICS malware changed settings in attacks on water utilities",
+  "url": "https://www.bleepingcomputer.com/news/security/new-turntag-ics-malware-changed-settings-in-attacks-on-water-utilities"
+ },
+ {
+  "cluster": "5679975b5eecc5f5",
+  "cves": [],
+  "excerpt": "Microsoft has released emergency out-of-band security updates to patch a new critical Internet Information Services (IIS) vulnerability that attackers exploited in zero-day attacks. [...]",
+  "id": "5679975b5eecc5f5",
+  "kind": "news",
+  "lang": "en",
+  "published": "2026-12-10T20:18:19Z",
+  "source": "BleepingComputer",
+  "title": "Microsoft releases emergency patch for new IIS zero-day exploited in attacks",
+  "url": "https://www.bleepingcomputer.com/news/security/microsoft-releases-emergency-patch-for-new-iis-zero-day-exploited-in-attacks"
+ },
+ {
+  "cluster": "ead427d1e2339865",
+  "cves": [],
+  "excerpt": "The FBI informed Congress that the personal information of at least 100,000 people was compromised in a September cyberattack by the ShinyHunters extortion gang, warning that the total number of affected individuals will likely be significantly higher. [...]",
+  "id": "ead427d1e2339865",
+  "kind": "news",
+  "lang": "en",
+  "published": "2026-12-10T19:39:59Z",
+  "source": "BleepingComputer",
+  "title": "ShinyHunters FBI breach exposed sensitive data of at least 100,000 people",
+  "url": "https://www.bleepingcomputer.com/news/security/shinyhunters-fbi-breach-exposed-sensitive-data-of-at-least-100-000-people"
+ },
+ {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "vulnerabilidade",
+  "cluster": "a229405419bf8ee7",
+  "cves": [
+   "CVE-2026-147577"
+  ],
+  "excerpt": "A critical vulnerability impacting Fortinet FortiManager and FortiAnalyzer has come under active exploitation in the wild, the company has disclosed. Tracked as CVE-2026-147577 (CVSS score: 9.6), the flaw refers to a case of authentication bypass in the administrative interface.…",
+  "id": "9c4e2559dc9615d9",
+  "kind": "news",
+  "lang": "en",
+  "published": "2026-12-10T18:44:25Z",
+  "source": "The Hacker News",
+  "summary_pt": "A vulnerabilidade CVE‑2026‑147577 em FortiManager e FortiAnalyzer permite contornar a autenticação e executar código remotamente, e já está sendo explorada em ataques reais.",
+  "title": "Critical Fortinet Flaw Allowing Unauthenticated Code Execution Under Active Exploitation",
+  "title_pt": "Falha Crítica da Fortinet Permite Execução de Código Não Autenticado sob Exploração Ativa",
+  "url": "https://thehackernews.com/2026/12/critical-fortinet-flaw-allowing.html"
+ },
+ {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "vulnerabilidade",
+  "cluster": "a229405419bf8ee7",
+  "cves": [
+   "CVE-2026-0342"
+  ],
+  "excerpt": "Palo Alto Networks has disclosed details of a critical security flaw in PAN-OS software that has come under active exploitation in the wild. The vulnerability, tracked as CVE-2026-0342 (CVSS score: 8.3), has been described as an improper signature validation flaw. \"An improper…",
+  "id": "7439ef6d511e00b4",
+  "kind": "news",
+  "lang": "en",
+  "published": "2026-12-10T18:18:28Z",
+  "source": "The Hacker News",
+  "summary_pt": "A falha de validação de assinatura em PAN‑OS (CVE‑2026‑0342) está sendo ativamente explorada e pode levar à interrupção ou comprometimento de firewalls da Palo Alto.",
+  "title": "Palo Alto Networks Warns of Exploited PAN-OS SAML Flaw That Can Disrupt Firewalls",
+  "title_pt": "Palo Alto Networks Alerta sobre Falha Explorada no PAN-OS SAML que Pode Comprometer Firewalls",
+  "url": "https://thehackernews.com/2026/12/palo-alto-networks-warns-of-exploited.html"
+ },
+ {
+  "cluster": "308be684dd6a1e69",
+  "cves": [],
+  "excerpt": "How much of a cyber attack can happen without anything looking out of place? Quite a bit, judging by this week's stories. Even a genuine website, a routine software update, or a tool meant to stop malware can end up helping the wrong people. There’s also a strange gap between…",
+  "id": "308be684dd6a1e69",
+  "kind": "news",
+  "lang": "en",
+  "published": "2026-12-10T18:07:02Z",
+  "source": "The Hacker News",
+  "title": "ThreatsDay: NVIDIA Zero-Click RCE, Linux Backdoor Returns, Antivirus-Killing Driver + 18 More Stories",
+  "url": "https://thehackernews.com/2026/12/threatsday-nvidia-zero-click-rce-linux.html"
+ },
+ {
+  "cluster": "7947fd21641ad574",
+  "cves": [],
+  "excerpt": "Unpatched flaws in orjson, a widely used JSON library for Python, can let attackers run their own code and change what applications read from the JSON they parse, the security firm Trail of Bits and OpenAI said today. The attacks work when an application serializes or parses…",
+  "id": "7947fd21641ad574",
+  "kind": "news",
+  "lang": "en",
+  "published": "2026-12-10T17:43:18Z",
+  "source": "The Hacker News",
+  "title": "Python Library With 238 Million Monthly Downloads Has Unpatched Code Execution Flaws",
+  "url": "https://thehackernews.com/2026/12/python-library-with-238-million-monthly.html"
+ },
+ {
+  "cluster": "06176bf5ea91b6e5",
+  "cves": [],
+  "excerpt": "Attackers increasingly use stolen credentials, legitimate system tools, and cloud services to evade automated security detection. Wazuh explains how proactive threat hunting can uncover compromised AWS access keys, eBPF-based Linux attacks, and Windows persistence techniques.…",
+  "id": "06176bf5ea91b6e5",
+  "kind": "news",
+  "lang": "en",
+  "published": "2026-12-10T17:28:06Z",
+  "source": "BleepingComputer",
+  "title": "Threat hunting with Wazuh: Finding threats that evade detection",
+  "url": "https://www.bleepingcomputer.com/news/security/threat-hunting-with-wazuh-finding-threats-that-evade-detection"
+ },
+ {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "vulnerabilidade",
+  "cluster": "a229405419bf8ee7",
+  "cves": [
+   "CVE-2026-147577"
+  ],
+  "excerpt": "Fortinet is warning customers that hackers are exploiting a critical authentication bypass vulnerability (CVE-2026-147577) in FortiManager and FortiAnalyzer. [...]",
+  "id": "478d622510d4f890",
+  "kind": "news",
+  "lang": "en",
+  "published": "2026-12-10T17:14:11Z",
+  "source": "BleepingComputer",
+  "summary_pt": "Hackers estão aproveitando a vulnerabilidade de bypass de autenticação (CVE‑2026‑147577) em FortiManager e FortiAnalyzer para executar código não autorizado.",
+  "title": "Fortinet warns of critical FortiManager flaw exploited in attacks",
+  "title_pt": "Fortinet alerta sobre falha crítica no FortiManager explorada em ataques",
+  "url": "https://www.bleepingcomputer.com/news/security/fortinet-warns-of-critical-fortimanager-flaw-exploited-in-attacks"
+ },
+ {
+  "cluster": "6c191db69bb73537",
+  "cves": [],
+  "excerpt": "Two flaws in the Linux kernel's TCP/IP code can let an ordinary local user gain root on an unpatched machine, security researcher Hyunwoo Kim reported yesterday. His exploits did not need a user namespace, a kernel feature that defenders often restrict to make this kind of…",
+  "id": "6c191db69bb73537",
+  "kind": "news",
+  "lang": "en",
+  "published": "2026-12-10T16:23:21Z",
+  "source": "The Hacker News",
+  "title": "Two New Linux TCP/IP Bugs Give a Low-Privilege Account Root Without a User Namespace",
+  "url": "https://thehackernews.com/2026/12/two-new-linux-tcpip-bugs-give-low.html"
+ },
+ {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "vulnerabilidade",
+  "cluster": "a229405419bf8ee7",
+  "cves": [
+   "CVE-2026-145713"
+  ],
+  "excerpt": "Relative path traversal in Microsoft AutoUpdate (MAU) allows an authorized attacker to elevate privileges locally.",
+  "id": "7b7d53130bac8524",
+  "kind": "vendor",
+  "lang": "en",
+  "published": "2026-12-10T16:00:00Z",
+  "source": "Microsoft Security Response Center",
+  "summary_pt": "Um traversal de caminho relativo no Microsoft AutoUpdate permite que um atacante autorizado eleve privilégios localmente no sistema.",
+  "title": "CVE-2026-145713 Microsoft AutoUpdate (MAU) Elevation of Privilege Vulnerability",
+  "title_pt": "CVE-2026-145713 Vulnerabilidade de Elevação de Privilégio no Microsoft AutoUpdate (MAU)",
+  "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145713"
+ },
+ {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "vulnerabilidade",
+  "cluster": "f2b09865e6d9d4f7",
+  "cves": [
+   "CVE-2026-145712"
+  ],
+  "excerpt": "Out-of-bounds read in Windows Distributed File System (DFS) allows an authorized attacker to elevate privileges locally.",
+  "id": "f2b09865e6d9d4f7",
+  "kind": "vendor",
+  "lang": "en",
+  "published": "2026-12-10T16:00:00Z",
+  "source": "Microsoft Security Response Center",
+  "summary_pt": "Leitura fora dos limites no DFS possibilita que um atacante autorizado obtenha elevação de privilégios no ambiente Windows.",
+  "title": "CVE-2026-145712 Windows Distributed File System (DFS) Elevation of Privilege Vulnerability",
+  "title_pt": "CVE-2026-145712 Vulnerabilidade de Elevação de Privilégio no Windows Distributed File System (DFS)",
+  "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145712"
+ },
+ {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "vulnerabilidade",
+  "cluster": "a229405419bf8ee7",
+  "cves": [
+   "CVE-2026-145711"
+  ],
+  "excerpt": "Relative path traversal in Windows Admin Center allows an authorized attacker to elevate privileges over a network.",
+  "id": "a0ca2a427439ef76",
+  "kind": "vendor",
+  "lang": "en",
+  "published": "2026-12-10T16:00:00Z",
+  "source": "Microsoft Security Response Center",
+  "summary_pt": "Um traversal de caminho relativo no Windows Admin Center permite elevação de privilégios por um atacante autorizado através da rede.",
+  "title": "CVE-2026-145711 Windows Admin Center Elevation of Privilege Vulnerability",
+  "title_pt": "CVE-2026-145711 Vulnerabilidade de Elevação de Privilégio no Windows Admin Center",
+  "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145711"
+ },
+ {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "vulnerabilidade",
+  "cluster": "50539a0dbeb54b71",
+  "cves": [
+   "CVE-2026-139933"
+  ],
+  "excerpt": "Improper verification of cryptographic signature in Microsoft Teams SDK allows an unauthorized attacker to perform spoofing over a network.",
+  "id": "50539a0dbeb54b71",
+  "kind": "vendor",
+  "lang": "en",
+  "published": "2026-12-10T16:00:00Z",
+  "source": "Microsoft Security Response Center",
+  "summary_pt": "A verificação inadequada de assinatura criptográfica no Teams SDK permite que um atacante não autorizado realize spoofing de mensagens na rede.",
+  "title": "CVE-2026-139933 Microsoft Teams SDK Spoofing Vulnerability",
+  "title_pt": "CVE-2026-139933 Vulnerabilidade de Spoofing no Microsoft Teams SDK",
+  "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-139933"
+ },
+ {
+  "cluster": "43bcab9e6436bc20",
+  "cves": [],
+  "excerpt": "Microsoft is aware of a technique, reported through coordinated vulnerability disclosure, that could allow an attacker to send email from an attacker-controlled Microsoft 365 tenant that appears to come from a domain the attacker does not own. Under certain inbound connector…",
+  "id": "43bcab9e6436bc20",
+  "kind": "vendor",
+  "lang": "en",
+  "published": "2026-12-10T16:00:00Z",
+  "source": "Microsoft Security Response Center",
+  "title": "ADV260002 Microsoft guidance on email spoofing through Exchange Online inbound connector configurations",
+  "url": "https://msrc.microsoft.com/update-guide/vulnerability/ADV260002"
+ },
+ {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "vulnerabilidade",
+  "cluster": "a229405419bf8ee7",
+  "cves": [
+   "CVE-2026-105519"
+  ],
+  "excerpt": "Improper resolution of path equivalence in Microsoft Internet Information Services allows an unauthorized attacker to execute code over a network.",
+  "id": "ead278c6881584ec",
+  "kind": "vendor",
+  "lang": "en",
+  "published": "2026-12-10T16:00:00Z",
+  "source": "Microsoft Security Response Center",
+  "summary_pt": "O IIS da Microsoft permite que um atacante não autorizado execute código remotamente devido a resolução inadequada de equivalência de caminhos.",
+  "title": "CVE-2026-105519 Microsoft Internet Information Services Remote Code Execution Vulnerability",
+  "title_pt": "CVE-2026-105519 – Vulnerabilidade de Execução Remota de Código no Microsoft Internet Information Services",
+  "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-105519"
+ },
+ {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "vulnerabilidade",
+  "cluster": "a229405419bf8ee7",
+  "cves": [
+   "CVE-2026-145693"
+  ],
+  "excerpt": "Added an FAQ explaining special circumstances regarding the installation of Exchange Subscription Edition (SE) Cumulative Update 1. Customer running Exchange Server should read this [Exchange Blog…",
+  "id": "358122b13e8074d9",
+  "kind": "vendor",
+  "lang": "en",
+  "published": "2026-12-10T16:00:00Z",
+  "source": "Microsoft Security Response Center",
+  "summary_pt": "O Exchange Server apresenta falha que possibilita falsificação de identidade, conforme descrito no FAQ sobre a atualização cumulativa 1 da edição Subscription.",
+  "title": "CVE-2026-145693 Microsoft Exchange Server Spoofing Vulnerability",
+  "title_pt": "CVE-2026-145693 – Vulnerabilidade de Spoofing no Microsoft Exchange Server",
+  "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145693"
+ },
+ {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "vulnerabilidade",
+  "cluster": "a229405419bf8ee7",
+  "cves": [
+   "CVE-2026-118155"
+  ],
+  "excerpt": "Added an FAQ explaining special circumstances regarding the installation of Exchange Subscription Edition (SE) Cumulative Update 1. Customer running Exchange Server should read this [Exchange Blog…",
+  "id": "4f005f96ebbd1e73",
+  "kind": "vendor",
+  "lang": "en",
+  "published": "2026-12-10T16:00:00Z",
+  "source": "Microsoft Security Response Center",
+  "summary_pt": "Uma falha no Exchange Server pode permitir que usuários obtenham privilégios elevados, detalhada no FAQ da atualização cumulativa 1 da edição Subscription.",
+  "title": "CVE-2026-118155 Microsoft Exchange Server Elevation of Privilege Vulnerability",
+  "title_pt": "CVE-2026-118155 – Vulnerabilidade de Elevação de Privilégio no Microsoft Exchange Server",
+  "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-118155"
+ },
+ {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "vulnerabilidade",
+  "cluster": "a229405419bf8ee7",
+  "cves": [
+   "CVE-2026-118158"
+  ],
+  "excerpt": "Added an FAQ explaining special circumstances regarding the installation of Exchange Subscription Edition (SE) Cumulative Update 1. Customer running Exchange Server should read this [Exchange Blog…",
+  "id": "a0227b8cd6529f4f",
+  "kind": "vendor",
+  "lang": "en",
+  "published": "2026-12-10T16:00:00Z",
+  "source": "Microsoft Security Response Center",
+  "summary_pt": "O Exchange Server contém vulnerabilidade que permite execução remota de código, conforme mencionado no FAQ da atualização cumulativa 1 da edição Subscription.",
+  "title": "CVE-2026-118158 Microsoft Exchange Server Remote Code Execution Vulnerability",
+  "title_pt": "CVE-2026-118158 – Vulnerabilidade de Execução Remota de Código no Microsoft Exchange Server",
+  "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-118158"
+ },
+ {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "vulnerabilidade",
+  "cluster": "a229405419bf8ee7",
+  "cves": [
+   "CVE-2026-132569"
+  ],
+  "excerpt": "Added an FAQ explaining special circumstances regarding the installation of Exchange Subscription Edition (SE) Cumulative Update 1. Customer running Exchange Server should read this [Exchange Blog…",
+  "id": "e71a3e7b494db667",
+  "kind": "vendor",
+  "lang": "en",
+  "published": "2026-12-10T16:00:00Z",
+  "source": "Microsoft Security Response Center",
+  "summary_pt": "O Exchange Server possui falha que possibilita execução remota de código, descrita no FAQ da atualização cumulativa 1 da edição Subscription.",
+  "title": "CVE-2026-132569 Microsoft Exchange Server Remote Code Execution Vulnerability",
+  "title_pt": "CVE-2026-132569 – Vulnerabilidade de Execução Remota de Código no Microsoft Exchange Server",
+  "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-132569"
+ },
+ {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "vulnerabilidade",
+  "cluster": "a229405419bf8ee7",
+  "cves": [
+   "CVE-2026-132570"
+  ],
+  "excerpt": "Added an FAQ explaining special circumstances regarding the installation of Exchange Subscription Edition (SE) Cumulative Update 1. Customer running Exchange Server should read this [Exchange Blog…",
+  "id": "2a3390008c8592f8",
+  "kind": "vendor",
+  "lang": "en",
+  "published": "2026-12-10T16:00:00Z",
+  "source": "Microsoft Security Response Center",
+  "summary_pt": "Esta vulnerabilidade permite que usuários obtenham privilégios elevados no Exchange Server, conforme o FAQ da atualização cumulativa 1 da edição Subscription.",
+  "title": "CVE-2026-132570 Microsoft Exchange Server Elevation of Privilege Vulnerability",
+  "title_pt": "CVE-2026-132570 – Vulnerabilidade de Elevação de Privilégio no Microsoft Exchange Server",
+  "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-132570"
+ },
+ {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "vulnerabilidade",
+  "cluster": "a229405419bf8ee7",
+  "cves": [
+   "CVE-2026-132571"
+  ],
+  "excerpt": "Added an FAQ explaining special circumstances regarding the installation of Exchange Subscription Edition (SE) Cumulative Update 1. Customer running Exchange Server should read this [Exchange Blog…",
+  "id": "ef9b8cbc95269fb3",
+  "kind": "vendor",
+  "lang": "en",
+  "published": "2026-12-10T16:00:00Z",
+  "source": "Microsoft Security Response Center",
+  "summary_pt": "Falha que pode expor informações sensíveis no Exchange Server, descrita no FAQ da atualização cumulativa 1 da edição Subscription.",
+  "title": "CVE-2026-132571 Microsoft Exchange Server Information Disclosure Vulnerability",
+  "title_pt": "CVE-2026-132571 – Vulnerabilidade de Divulgação de Informação no Microsoft Exchange Server",
+  "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-132571"
+ },
+ {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "vulnerabilidade",
+  "cluster": "a229405419bf8ee7",
+  "cves": [
+   "CVE-2026-132572"
+  ],
+  "excerpt": "Added an FAQ explaining special circumstances regarding the installation of Exchange Subscription Edition (SE) Cumulative Update 1. Customer running Exchange Server should read this [Exchange Blog…",
+  "id": "855594ab06e8a11f",
+  "kind": "vendor",
+  "lang": "en",
+  "published": "2026-12-10T16:00:00Z",
+  "source": "Microsoft Security Response Center",
+  "summary_pt": "O Exchange Server apresenta vulnerabilidade que permite execução remota de código, conforme o FAQ da atualização cumulativa 1 da edição Subscription.",
+  "title": "CVE-2026-132572 Microsoft Exchange Server Remote Code Execution Vulnerability",
+  "title_pt": "CVE-2026-132572 – Vulnerabilidade de Execução Remota de Código no Microsoft Exchange Server",
+  "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-132572"
+ },
+ {
+  "cluster": "a229405419bf8ee7",
+  "cves": [
+   "CVE-2026-132573"
+  ],
+  "excerpt": "Added an FAQ explaining special circumstances regarding the installation of Exchange Subscription Edition (SE) Cumulative Update 1. Customer running Exchange Server should read this [Exchange Blog…",
+  "id": "19136b99c7bc8a9f",
+  "kind": "vendor",
+  "lang": "en",
+  "published": "2026-12-10T16:00:00Z",
+  "source": "Microsoft Security Response Center",
+  "title": "CVE-2026-132573 Microsoft Exchange Server Spoofing Vulnerability",
+  "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-132573"
+ },
+ {
+  "cluster": "a229405419bf8ee7",
+  "cves": [
+   "CVE-2026-132575"
+  ],
+  "excerpt": "Added an FAQ explaining special circumstances regarding the installation of Exchange Subscription Edition (SE) Cumulative Update 1. Customer running Exchange Server should read this [Exchange Blog…",
+  "id": "eadfc08df15b83e1",
+  "kind": "vendor",
+  "lang": "en",
+  "published": "2026-12-10T16:00:00Z",
+  "source": "Microsoft Security Response Center",
+  "title": "CVE-2026-132575 Microsoft Exchange Server Remote Code Execution Vulnerability",
+  "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-132575"
+ },
+ {
+  "cluster": "a229405419bf8ee7",
+  "cves": [
+   "CVE-2026-132576"
+  ],
+  "excerpt": "Added an FAQ explaining special circumstances regarding the installation of Exchange Subscription Edition (SE) Cumulative Update 1. Customer running Exchange Server should read this [Exchange Blog…",
+  "id": "051b83163a9a1a42",
+  "kind": "vendor",
+  "lang": "en",
+  "published": "2026-12-10T16:00:00Z",
+  "source": "Microsoft Security Response Center",
+  "title": "CVE-2026-132576 Microsoft Exchange Server Elevation of Privilege Vulnerability",
+  "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-132576"
+ },
+ {
+  "cluster": "a229405419bf8ee7",
+  "cves": [
+   "CVE-2026-132577"
+  ],
+  "excerpt": "Added an FAQ explaining special circumstances regarding the installation of Exchange Subscription Edition (SE) Cumulative Update 1. Customer running Exchange Server should read this [Exchange Blog…",
+  "id": "049359b3447c98a2",
+  "kind": "vendor",
+  "lang": "en",
+  "published": "2026-12-10T16:00:00Z",
+  "source": "Microsoft Security Response Center",
+  "title": "CVE-2026-132577 Microsoft Exchange Server Denial of Service Vulnerability",
+  "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-132577"
+ },
+ {
+  "cluster": "a229405419bf8ee7",
+  "cves": [
+   "CVE-2026-132578"
+  ],
+  "excerpt": "Added an FAQ explaining special circumstances regarding the installation of Exchange Subscription Edition (SE) Cumulative Update 1. Customer running Exchange Server should read this [Exchange Blog…",
+  "id": "00adb88c370cb3d7",
+  "kind": "vendor",
+  "lang": "en",
+  "published": "2026-12-10T16:00:00Z",
+  "source": "Microsoft Security Response Center",
+  "title": "CVE-2026-132578 Microsoft Exchange Server Spoofing Vulnerability",
+  "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-132578"
+ },
+ {
+  "cluster": "a229405419bf8ee7",
+  "cves": [
+   "CVE-2026-139917"
+  ],
+  "excerpt": "Added an FAQ explaining special circumstances regarding the installation of Exchange Subscription Edition (SE) Cumulative Update 1. Customer running Exchange Server should read this [Exchange Blog…",
+  "id": "d1b64ee5812c5e6a",
+  "kind": "vendor",
+  "lang": "en",
+  "published": "2026-12-10T16:00:00Z",
+  "source": "Microsoft Security Response Center",
+  "title": "CVE-2026-139917 Microsoft Exchange Server Elevation of Privilege Vulnerability",
+  "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-139917"
+ },
+ {
+  "cluster": "a229405419bf8ee7",
+  "cves": [
+   "CVE-2026-139921"
+  ],
+  "excerpt": "Added an FAQ explaining special circumstances regarding the installation of Exchange Subscription Edition (SE) Cumulative Update 1. Customer running Exchange Server should read this [Exchange Blog…",
+  "id": "9650dfb387e15f0d",
+  "kind": "vendor",
+  "lang": "en",
+  "published": "2026-12-10T16:00:00Z",
+  "source": "Microsoft Security Response Center",
+  "title": "CVE-2026-139921 Microsoft Exchange Server Elevation of Privilege Vulnerability",
+  "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-139921"
+ },
+ {
+  "cluster": "8ddf9245466f83da",
+  "cves": [],
+  "excerpt": "More than 2,200 servers across over 2,000 organizations have been affected as attackers diversify their payloads. The post Exploitation of NemesIIS .NET Framework Flaw Surges appeared first on SecurityWeek .",
+  "id": "8ddf9245466f83da",
+  "kind": "news",
+  "lang": "en",
+  "published": "2026-12-10T15:31:31Z",
+  "source": "SecurityWeek",
+  "title": "Exploitation of NemesIIS .NET Framework Flaw Surges",
+  "url": "https://www.securityweek.com/exploitation-of-nemesiis-net-framework-flaw-surges"
+ },
+ {
+  "cluster": "a229405419bf8ee7",
+  "cves": [
+   "CVE-2026-52910"
+  ],
+  "excerpt": "The race condition flaw, tracked as CVE-2026-52910, could lead to arbitrary code execution with root privileges. The post Linux Kernel Flaw Targeted in LLM-Assisted Attacks Added to CISA KEV appeared first on SecurityWeek .",
+  "id": "f10df89ae1c656a8",
+  "kind": "news",
+  "lang": "en",
+  "published": "2026-12-10T14:28:05Z",
+  "source": "SecurityWeek",
+  "title": "Linux Kernel Flaw Targeted in LLM-Assisted Attacks Added to CISA KEV",
+  "url": "https://www.securityweek.com/linux-kernel-flaw-targeted-in-llm-assisted-attacks-added-to-cisa-kev"
+ },
+ {
+  "cluster": "efb2d2efe8de3fd3",
+  "cves": [],
+  "excerpt": "Nestlé has confirmed that attackers breached its systems and accessed information belonging to employees, consumers, and business partners. [...]",
+  "id": "efb2d2efe8de3fd3",
+  "kind": "news",
+  "lang": "en",
+  "published": "2026-12-10T14:04:41Z",
+  "source": "BleepingComputer",
+  "title": "Nestlé confirms cyberattack impacting customer, partner data",
+  "url": "https://www.bleepingcomputer.com/news/security/nestl-confirms-cyberattack-impacting-customer-partner-data"
+ },
+ {
+  "cluster": "a229405419bf8ee7",
+  "cves": [
+   "CVE-2026-142748"
+  ],
+  "excerpt": "A newly patched critical ASP.NET vulnerability codenamed NemesIIS is proving to be quite the cyber nemesis as it comes under widespread exploitation following public disclosure. The vulnerability, tracked as CVE-2026-142748 (CVSS score: 9.8), was discovered by Searchlight Cyber…",
+  "id": "07d2bfde15b0670f",
+  "kind": "news",
+  "lang": "en",
+  "published": "2026-12-10T14:00:57Z",
+  "source": "The Hacker News",
+  "title": "Critical ASP.NET NemesIIS Flaw Under Mass Exploitation, Impacting Over 2,200 Hosts",
+  "url": "https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-under.html"
+ },
+ {
+  "cluster": "a0c508e5db5cc630",
+  "cves": [],
+  "excerpt": "The food and beverage giant is notifying affected individuals and authorities after confirming unauthorized access to company data. The post Nestle Confirms Hackers Accessed Employee and Consumer Data appeared first on SecurityWeek .",
+  "id": "a0c508e5db5cc630",
+  "kind": "news",
+  "lang": "en",
+  "published": "2026-12-10T13:25:16Z",
+  "source": "SecurityWeek",
+  "title": "Nestle Confirms Hackers Accessed Employee and Consumer Data",
+  "url": "https://www.securityweek.com/nestle-confirms-hackers-accessed-employee-and-consumer-data"
+ },
+ {
+  "cluster": "6c3bd49c06775970",
+  "cves": [],
+  "excerpt": "The outages follow several high-profile cyberattacks that appeared to involve artificial intelligence tools, which have grown dramatically in capability. The post AI Attacks Hit at Least 17 States’ Unemployment Systems and 7 Take Portals Offline, AP Source Says appeared first on…",
+  "id": "6c3bd49c06775970",
+  "kind": "news",
+  "lang": "en",
+  "published": "2026-12-10T12:29:25Z",
+  "source": "SecurityWeek",
+  "title": "AI Attacks Hit at Least 17 States’ Unemployment Systems and 7 Take Portals Offline, AP Source Says",
+  "url": "https://www.securityweek.com/ai-attacks-hit-at-least-17-states-unemployment-systems-and-7-take-portals-offline-ap-source-says"
+ },
+ {
+  "cluster": "f2e7ee81e8db5870",
+  "cves": [],
+  "excerpt": "ChatGPT is experiencing elevated errors on the web, with users reporting difficulties loading conversations, accessing Projects, GPTs, and other features. OpenAI has also confirmed problems affecting Codex Web. [...]",
+  "id": "f2e7ee81e8db5870",
+  "kind": "news",
+  "lang": "en",
+  "published": "2026-12-10T12:15:11Z",
+  "source": "BleepingComputer",
+  "title": "ChatGPT web and Codex are experiencing outages, OpenAI is rolling out a fix",
+  "url": "https://www.bleepingcomputer.com/news/artificial-intelligence/chatgpt-web-and-codex-are-experiencing-outages-openai-is-rolling-out-a-fix"
+ },
+ {
+  "cluster": "b15d35e1e8e4c226",
+  "cves": [],
+  "excerpt": "The newly documented Turntag malware was used in a campaign that targeted over 2,000 industrial controllers worldwide. The post 10th Known ICS Malware ‘Turntag’ Hit Hundreds of PLCs appeared first on SecurityWeek .",
+  "id": "b15d35e1e8e4c226",
+  "kind": "news",
+  "lang": "en",
+  "published": "2026-12-10T12:14:25Z",
+  "source": "SecurityWeek",
+  "title": "10th Known ICS Malware ‘Turntag’ Hit Hundreds of PLCs",
+  "url": "https://www.securityweek.com/10th-known-ics-malware-turntag-hit-hundreds-of-plcs"
+ },
+ {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "vulnerabilidade",
+  "cluster": "a229405419bf8ee7",
+  "cves": [
+   "CVE-2026-0342",
+   "CVE-2026-105519",
+   "CVE-2026-136858",
+   "CVE-2026-147577"
+  ],
+  "excerpt": "CISA has added four new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-0342 Palo Alto PAN-OS Improper Verification of Cryptographic Signature Vulnerability CVE-2026-105519 Microsoft Windows Improper…",
+  "id": "dc2b27ca8faded0f",
+  "kind": "official",
+  "lang": "en",
+  "published": "2026-12-10T12:00:00Z",
+  "source": "CISA — Cybersecurity Advisories",
+  "summary_pt": "A CISA incluiu quatro novas vulnerabilidades ao catálogo KEV, com evidências de exploração ativa, entre elas CVE-2026-0342 (Palo Alto PAN-OS) e CVE-2026-105519 (Microsoft Windows).",
+  "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
+  "title_pt": "CISA adiciona quatro vulnerabilidades conhecidas exploradas ao catálogo",
+  "url": "https://www.cisa.gov/news-events/alerts/2026/12/10/cisa-adds-four-known-exploited-vulnerabilities-catalog"
+ },
+ {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "vulnerabilidade",
+  "cluster": "f09518ea35ade441",
+  "cves": [
+   "CVE-2026-142466"
+  ],
+  "excerpt": "View CSAF Summary Successful exploitation of this vulnerability may allow an attacker to forge a discovery entry. The following versions of Systerel S2OPC are affected: S2OPC >=1.0.0|<1.7.4 (CVE-2026-142466) CVSS Vendor Equipment v3 6.5 Systerel S2OPC 1 Vulnerability Missing…",
+  "id": "f09518ea35ade441",
+  "kind": "official",
+  "lang": "en",
+  "published": "2026-12-10T12:00:00Z",
+  "source": "CISA — Cybersecurity Advisories",
+  "summary_pt": "Vulnerabilidade que permite a um atacante falsificar uma entrada de descoberta em versões S2OPC entre 1.0.0 e <1.7.4 (CVE-2026-142466).",
+  "title": "Systerel S2OPC",
+  "title_pt": "Systerel S2OPC",
+  "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-06"
+ },
+ {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "vulnerabilidade",
+  "cluster": "396bdfaf7aa1e675",
+  "cves": [
+   "CVE-2026-105819",
+   "CVE-2026-112350",
+   "CVE-2026-112351",
+   "CVE-2026-112352",
+   "CVE-2026-119676",
+   "CVE-2026-91031",
+   "CVE-2021-36380"
+  ],
+  "excerpt": "View CSAF Summary Successful exploitation of these vulnerabilities could result in unauthenticated access, execution of arbitrary commands, and data exfiltration on the target device. The following versions of Sunhillo Sureline are affected: Sureline <9.1.5 (CVE-2026-105819,…",
+  "id": "396bdfaf7aa1e675",
+  "kind": "official",
+  "lang": "en",
+  "published": "2026-12-10T12:00:00Z",
+  "source": "CISA — Cybersecurity Advisories",
+  "summary_pt": "Falhas que podem resultar em acesso não autenticado, execução de comandos arbitrários e exfiltração de dados em versões do Sureline anteriores a 9.1.5 (CVE-2026-105819).",
+  "title": "Sunhillo Sureline",
+  "title_pt": "Sunhillo Sureline",
+  "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-05"
+ },
+ {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "vulnerabilidade",
+  "cluster": "4590908bd142d313",
+  "cves": [
+   "CVE-2026-129747",
+   "CVE-2026-134908"
+  ],
+  "excerpt": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to cause a denial-of-service condition. The following versions of Cirrus Link Solutions, LLC. MQTT Engine module for Inductive Automation Ignition are affected: AWS Injector (Kinesis /…",
+  "id": "4590908bd142d313",
+  "kind": "official",
+  "lang": "en",
+  "published": "2026-12-10T12:00:00Z",
+  "source": "CISA — Cybersecurity Advisories",
+  "summary_pt": "Vulnerabilidades que podem causar negação de serviço em versões afetadas do módulo MQTT Engine, incluindo componentes AWS Injector (Kinesis/…).",
+  "title": "Cirrus Link Solutions, LLC. MQTT Engine module for Inductive Automation Ignition",
+  "title_pt": "Módulo MQTT Engine da Cirrus Link Solutions, LLC. para Inductive Automation Ignition",
+  "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-01"
+ },
+ {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "vulnerabilidade",
+  "cluster": "a90dba7abf93bd26",
+  "cves": [
+   "CVE-2026-126927",
+   "CVE-2026-126928",
+   "CVE-2026-126929",
+   "CVE-2026-126930"
+  ],
+  "excerpt": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to execute unauthorized commands, which would impact the confidentiality, integrity, and availability of the product. The following versions of Dynon SkyView HDX EFIS are affected: SkyView…",
+  "id": "a90dba7abf93bd26",
+  "kind": "official",
+  "lang": "en",
+  "published": "2026-12-10T12:00:00Z",
+  "source": "CISA — Cybersecurity Advisories",
+  "summary_pt": "Falhas que permitem a execução de comandos não autorizados, comprometendo a confidencialidade, integridade e disponibilidade do SkyView HDX EFIS.",
+  "title": "Dynon SkyView HDX EFIS",
+  "title_pt": "Dynon SkyView HDX EFIS",
+  "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-03"
+ },
+ {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "vulnerabilidade",
+  "cluster": "b4b78b6e7bfcee29",
+  "cves": [
+   "CVE-2026-125935",
+   "CVE-2026-125936",
+   "CVE-2026-125937",
+   "CVE-2026-125938"
+  ],
+  "excerpt": "View CSAF Summary Successful exploitation of these vulnerabilities could allow for an attacker to execute arbitrary code, gain unauthorized access to privileged accounts, or access hard-coded credentials. The following versions of Sungrow Logger1000A are affected: Logger1000A…",
+  "id": "b4b78b6e7bfcee29",
+  "kind": "official",
+  "lang": "en",
+  "published": "2026-12-10T12:00:00Z",
+  "source": "CISA — Cybersecurity Advisories",
+  "summary_pt": "Vulnerabilidades que possibilitam execução de código arbitrário, acesso a contas privilegiadas ou uso de credenciais embutidas em versões do Logger1000A.",
+  "title": "Sungrow Logger1000A",
+  "title_pt": "Sungrow Logger1000A",
+  "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-04"
+ },
+ {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "vulnerabilidade",
+  "cluster": "f2ea3937199b6452",
+  "cves": [
+   "CVE-2026-120992",
+   "CVE-2026-123004"
+  ],
+  "excerpt": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to upload and execute arbitrary code. The following versions of CyberPower Systems PowerPanel Business Edition (PPBE) are affected: PowerPanel Business 4.12.4 (CVE-2026-120992,…",
+  "id": "f2ea3937199b6452",
+  "kind": "official",
+  "lang": "en",
+  "published": "2026-12-10T12:00:00Z",
+  "source": "CISA — Cybersecurity Advisories",
+  "summary_pt": "Falhas que permitem upload e execução de código arbitrário no PowerPanel Business 4.12.4 (CVE-2026-120992).",
+  "title": "CyberPower Systems PowerPanel Business Edition (PPBE)",
+  "title_pt": "CyberPower Systems PowerPanel Business Edition (PPBE)",
+  "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-02"
+ },
+ {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "vulnerabilidade",
+  "cluster": "ce1e15cebe787a14",
+  "cves": [
+   "CVE-2026-130827",
+   "CVE-2026-130825",
+   "CVE-2026-130826"
+  ],
+  "excerpt": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to utilize an insecure update mechanism, obtain sensitive information, and use hard-coded credentials. The following versions of Mindray TE5, TE7, TE7 Max Ultrasound Machines are affected:…",
+  "id": "ce1e15cebe787a14",
+  "kind": "official",
+  "lang": "en",
+  "published": "2026-12-10T12:00:00Z",
+  "source": "CISA — Cybersecurity Advisories",
+  "summary_pt": "Vulnerabilidades que exploram um mecanismo de atualização inseguro, obtêm informações sensíveis e utilizam credenciais hard‑coded nos aparelhos de ultrassom Mindray.",
+  "title": "Mindray TE5, TE7, TE7 Max Ultrasound Machines",
+  "title_pt": "Máquinas de ultrassom Mindray TE5, TE7 e TE7 Max",
+  "url": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-344-01"
+ },
+ {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "vulnerabilidade",
+  "cluster": "a229405419bf8ee7",
+  "cves": [
+   "CVE-2026-142748"
+  ],
+  "excerpt": "Purpose CISA strongly urges organizations to patch a critical vulnerability affecting ASP.NET on Microsoft .NET Framework hosted on Internet Information Services (IIS). CVE-2026-142748 , known as “NemesIIS,” is a code-injection vulnerability that can allow unauthenticated remote…",
+  "id": "0578992c795c5f0e",
+  "kind": "official",
+  "lang": "en",
+  "published": "2026-12-10T12:00:00Z",
+  "source": "CISA — Cybersecurity Advisories",
+  "summary_pt": "A CISA recomenda que organizações apliquem imediatamente o patch para a vulnerabilidade de injeção de código “NemesIIS” (CVE‑2026‑142748) que afeta ASP.NET hospedado no IIS.",
+  "title": "Critical Vulnerability Impacting ASP.NET and .NET Framework Requires Immediate Patching",
+  "title_pt": "Vulnerabilidade Crítica que Afeta ASP.NET e .NET Framework Requer Correção Imediata",
+  "url": "https://www.cisa.gov/news-events/alerts/2026/12/10/critical-vulnerability-impacting-aspnet-and-net-framework-requires-immediate-patching"
+ },
+ {
+  "cluster": "a229405419bf8ee7",
+  "cves": [
+   "CVE-2026-147577"
+  ],
+  "excerpt": "Tracked as CVE-2026-147577, the critical-severity improper authentication flaw can be exploited via crafted HTTP or HTTPS requests. The post Fortinet Warns of Exploited FortiManager Vulnerability appeared first on SecurityWeek .",
+  "id": "a7b0480ed6fed58a",
+  "kind": "news",
+  "lang": "en",
+  "published": "2026-12-10T11:32:54Z",
+  "source": "SecurityWeek",
+  "title": "Fortinet Warns of Exploited FortiManager Vulnerability",
+  "url": "https://www.securityweek.com/fortinet-warns-of-exploited-fortimanager-vulnerability"
+ },
+ {
+  "cluster": "7e27685ee0760e88",
+  "cves": [],
+  "excerpt": "Your security team sees PowerShell running on an endpoint. It's a legitimate Windows utility, used every day by IT administrators. But this time, it could be an attacker. How would your team tell the difference? In Bitdefender's 2025 analysis of 700,000 incidents,…",
+  "id": "7e27685ee0760e88",
+  "kind": "news",
+  "lang": "en",
+  "published": "2026-12-10T11:19:29Z",
+  "source": "The Hacker News",
+  "title": "The Hacker's Toolkit Is Already on Your Endpoints — This Webinar Shows How to Spot It",
+  "url": "https://thehackernews.com/2026/12/the-hackers-toolkit-is-already-on-your.html"
+ },
+ {
+  "cluster": "cb7f7201ec26e3c6",
+  "cves": [],
+  "excerpt": "Organizations will increasingly recognize that maximizing autonomy without establishing appropriate safeguards introduces a level of risk that can outweigh the anticipated productivity gains. The post 2027 Prediction: The Agentic AI Pendulum Swings Back Toward Human Control…",
+  "id": "cb7f7201ec26e3c6",
+  "kind": "news",
+  "lang": "en",
+  "published": "2026-12-10T11:00:00Z",
+  "source": "SecurityWeek",
+  "title": "2027 Prediction: The Agentic AI Pendulum Swings Back Toward Human Control",
+  "url": "https://www.securityweek.com/2027-prediction-the-agentic-ai-pendulum-swings-back-toward-human-control"
+ },
+ {
+  "cluster": "40b940b71921c36d",
+  "cves": [],
+  "excerpt": "Microsoft has fixed a known issue that breaks printing for documents with complex formatting after installing the November 2026 Windows security updates. [...]",
+  "id": "40b940b71921c36d",
+  "kind": "news",
+  "lang": "en",
+  "published": "2026-12-10T10:52:26Z",
+  "source": "BleepingComputer",
+  "title": "Microsoft fixes printing issues triggered by security updates",
+  "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-printing-issues-caused-by-november-windows-security-updates"
+ },
+ {
+  "cluster": "e18896258d5986db",
+  "cves": [],
+  "excerpt": "The security defects could lead to remote code execution (RCE) or server-side request forgery (SSRF) attacks. The post F5 Patches Exploited BIG-IP APM, AI Security Vulnerabilities appeared first on SecurityWeek .",
+  "id": "e18896258d5986db",
+  "kind": "news",
+  "lang": "en",
+  "published": "2026-12-10T10:47:11Z",
+  "source": "SecurityWeek",
+  "title": "F5 Patches Exploited BIG-IP APM, AI Security Vulnerabilities",
+  "url": "https://www.securityweek.com/f5-patches-exploited-big-ip-apm-ai-security-vulnerabilities"
+ },
+ {
+  "cluster": "1019b80de5e9edc9",
+  "cves": [],
+  "excerpt": "Microsoft haș disclosed details of a ClickFix campaign targeting cryptocurrency users to install a malicious browser extension and abuse a legitimate artificial intelligence (AI) coding agent. \"The campaign uses a fake CAPTCHA to instruct targets to paste a PowerShell command…",
+  "id": "1019b80de5e9edc9",
+  "kind": "news",
+  "lang": "en",
+  "published": "2026-12-10T10:45:54Z",
+  "source": "The Hacker News",
+  "title": "Hackers Turn OpenCode AI Coding Agent Into an Attack Tool Using Fake CAPTCHAs",
+  "url": "https://thehackernews.com/2026/12/hackers-turn-opencode-ai-coding-agent.html"
+ },
+ {
+  "cluster": "d4b8d2392d5d0a31",
+  "cves": [],
+  "excerpt": "The critical infrastructure security company extends its access controls to enterprise AI agents. The post Xage Security Raises $65 Million to Expand Zero Trust Platform appeared first on SecurityWeek .",
+  "id": "d4b8d2392d5d0a31",
+  "kind": "news",
+  "lang": "en",
+  "published": "2026-12-10T10:00:00Z",
+  "source": "SecurityWeek",
+  "title": "Xage Security Raises $65 Million to Expand Zero Trust Platform",
+  "url": "https://www.securityweek.com/xage-security-raises-65-million-to-expand-zero-trust-platform"
+ },
+ {
+  "cluster": "a229405419bf8ee7",
+  "cves": [],
+  "excerpt": "Cisco warned customers to patch an actively exploited AsyncOS zero-day flaw that lets attackers gain root-level command execution on Secure Email Gateways. [...]",
+  "id": "4f904abc063b0c0d",
+  "kind": "news",
+  "lang": "en",
+  "published": "2026-12-10T09:44:22Z",
+  "source": "BleepingComputer",
+  "title": "Cisco warns of new Secure Email Gateway zero-day exploited in attacks",
+  "url": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-new-secure-email-gateway-zero-day-exploited-in-attacks"
+ },
+ {
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "patch",
@@ -1162,7 +2065,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "4cb11ce00bb42993",
+  "cluster": "a229405419bf8ee7",
   "cves": [
    "CVE-2026-128173"
   ],
@@ -1200,7 +2103,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "b83e3b24a2e7a8b3",
+  "cluster": "a229405419bf8ee7",
   "cves": [
    "CVE-2026-58648"
   ],
@@ -1276,7 +2179,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "b83e3b24a2e7a8b3",
+  "cluster": "a229405419bf8ee7",
   "cves": [
    "CVE-2026-125568"
   ],
@@ -1447,7 +2350,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "8d5d9d2a6d54d91d",
+  "cluster": "a229405419bf8ee7",
   "cves": [
    "CVE-2026-134150"
   ],
@@ -3381,7 +4284,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "8c9e07c24d82057a",
+  "cluster": "a229405419bf8ee7",
   "cves": [
    "CVE-2026-136858"
   ],
@@ -3625,7 +4528,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "8c9e07c24d82057a",
+  "cluster": "a229405419bf8ee7",
   "cves": [
    "CVE-2026-136858"
   ],
@@ -4476,7 +5379,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "8c9e07c24d82057a",
+  "cluster": "a229405419bf8ee7",
   "cves": [
    "CVE-2026-136858"
   ],
@@ -4648,7 +5551,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "4cb11ce00bb42993",
+  "cluster": "a229405419bf8ee7",
   "cves": [
    "CVE-2026-112732"
   ],

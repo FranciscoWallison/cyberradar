@@ -1,0 +1,59 @@
+{
+ "affected": [],
+ "aliases": [],
+ "cvss": [
+  {
+   "assigner": "GitHub (GHSA)",
+   "baseScore": 3.7,
+   "severity": null,
+   "type": "Secondary",
+   "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:L",
+   "version": "3.1"
+  }
+ ],
+ "cwe": [
+  "CWE-400"
+ ],
+ "description_official": "### Duplicate Advisory\nThis advisory has been withdrawn because it is a duplicate of GHSA-c5hg-8685-jpp7. This link is maintained to preserve external references.\n\n### Original Description\nUncontrolled resource consumption in ASP.NET Core allows an unauthorized attacker to deny service over a network.",
+ "exploitation": {
+  "publicExploit": false
+ },
+ "ghsa_severity": "LOW",
+ "id": "GHSA-2c5q-xccf-xpv8",
+ "lastModified": "2026-12-10T19:13:16Z",
+ "packages": [
+  {
+   "ecosystem": "nuget",
+   "name": "Microsoft.AspNetCore.App.Runtime.win-arm64",
+   "patched": "10.0.16",
+   "vulnerable": ">= 10.0.0, <= 10.0.15"
+  }
+ ],
+ "published": "2026-12-08T18:36:58Z",
+ "references": [
+  {
+   "kind": "analysis",
+   "tags": [],
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133296"
+  },
+  {
+   "kind": "analysis",
+   "tags": [],
+   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-133296"
+  },
+  {
+   "kind": "analysis",
+   "tags": [],
+   "url": "https://github.com/advisories/GHSA-2c5q-xccf-xpv8"
+  }
+ ],
+ "sources": [
+  {
+   "kind": "official",
+   "license": "CC-BY-4.0",
+   "name": "GitHub Advisory Database",
+   "url": "https://github.com/advisories/GHSA-2c5q-xccf-xpv8"
+  }
+ ],
+ "title": "Duplicate Advisory: Microsoft Security Advisory CVE-2026-133296 - ASP.NET Core Denial of Service Vulnerability"
+}

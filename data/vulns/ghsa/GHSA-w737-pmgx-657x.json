@@ -1,0 +1,59 @@
+{
+ "affected": [],
+ "aliases": [],
+ "cvss": [
+  {
+   "assigner": "GitHub (GHSA)",
+   "baseScore": 5.9,
+   "severity": null,
+   "type": "Secondary",
+   "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:L/I:H/A:N",
+   "version": "3.1"
+  }
+ ],
+ "cwe": [
+  "CWE-693"
+ ],
+ "description_official": "### Duplicate Advisory\nThis advisory has been withdrawn because it is a duplicate of GHSA-jwwr-vjj5-fwh3. This link is maintained to preserve external references.\n\n### Original Description\nProtection mechanism failure in .NET allows an unauthorized attacker to bypass a security feature over a network.",
+ "exploitation": {
+  "publicExploit": false
+ },
+ "ghsa_severity": "MEDIUM",
+ "id": "GHSA-w737-pmgx-657x",
+ "lastModified": "2026-12-11T00:17:11Z",
+ "packages": [
+  {
+   "ecosystem": "nuget",
+   "name": "Microsoft.NETCore.App.Runtime.linux-arm",
+   "patched": "10.0.16",
+   "vulnerable": ">= 10.0.0, < 10.0.16"
+  }
+ ],
+ "published": "2026-12-08T18:36:58Z",
+ "references": [
+  {
+   "kind": "analysis",
+   "tags": [],
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133301"
+  },
+  {
+   "kind": "analysis",
+   "tags": [],
+   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-133301"
+  },
+  {
+   "kind": "analysis",
+   "tags": [],
+   "url": "https://github.com/advisories/GHSA-w737-pmgx-657x"
+  }
+ ],
+ "sources": [
+  {
+   "kind": "official",
+   "license": "CC-BY-4.0",
+   "name": "GitHub Advisory Database",
+   "url": "https://github.com/advisories/GHSA-w737-pmgx-657x"
+  }
+ ],
+ "title": "Duplicate Advisory: Microsoft Security Advisory CVE-2026-133301 - .NET Security Feature Bypass Vulnerability"
+}
