@@ -1,0 +1,59 @@
+{
+ "affected": [],
+ "aliases": [],
+ "cvss": [
+  {
+   "assigner": "GitHub (GHSA)",
+   "baseScore": 9.8,
+   "severity": null,
+   "type": "Secondary",
+   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+   "version": "3.1"
+  }
+ ],
+ "cwe": [
+  "CWE-416"
+ ],
+ "description_official": "### Duplicate Advisory\nThis advisory has been withdrawn because it is a duplicate of GHSA-4jrm-58g5-fxfv. This link is maintained to preserve external references.\n\n### Original Description\nUse after free in Microsoft QUIC allows an unauthorized attacker to execute code over a network.",
+ "exploitation": {
+  "publicExploit": false
+ },
+ "ghsa_severity": "CRITICAL",
+ "id": "GHSA-g4r6-w5jw-q3j6",
+ "lastModified": "2026-12-11T22:32:14Z",
+ "packages": [
+  {
+   "ecosystem": "nuget",
+   "name": "microsoft.native.quic.msquic.schannel",
+   "patched": "2.5.14",
+   "vulnerable": "< 2.5.14"
+  }
+ ],
+ "published": "2026-12-08T18:37:29Z",
+ "references": [
+  {
+   "kind": "analysis",
+   "tags": [],
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-135352"
+  },
+  {
+   "kind": "analysis",
+   "tags": [],
+   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-135352"
+  },
+  {
+   "kind": "analysis",
+   "tags": [],
+   "url": "https://github.com/advisories/GHSA-g4r6-w5jw-q3j6"
+  }
+ ],
+ "sources": [
+  {
+   "kind": "official",
+   "license": "CC-BY-4.0",
+   "name": "GitHub Advisory Database",
+   "url": "https://github.com/advisories/GHSA-g4r6-w5jw-q3j6"
+  }
+ ],
+ "title": "Duplicate Advisory: Microsoft Security Advisory CVE-2026-135352 - Microsoft QUIC Remote Code Execution Vulnerability"
+}

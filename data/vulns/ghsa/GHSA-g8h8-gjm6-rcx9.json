@@ -1,0 +1,114 @@
+{
+ "affected": [],
+ "aliases": [],
+ "cvss": [
+  {
+   "assigner": "GitHub (GHSA)",
+   "baseScore": 8.1,
+   "severity": null,
+   "type": "Secondary",
+   "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
+   "version": "3.1"
+  }
+ ],
+ "cwe": [
+  "CWE-416"
+ ],
+ "description_official": "## Executive summary\n\nMicrosoft is releasing this security advisory to provide information about a vulnerability in .NET. This advisory provides guidance on updating affected applications and components.\n\nA vulnerability in MsQuic receive-path reference handling during path updates affects .NET QUIC support on Windows.\n\n## Announcement\n\nAnnouncement for this issue can be found at https://github.com/dotnet/announcements/issues/536\n\n## CVSS Details\n\n- **Version:** 3.1\n- **Severity:** High\n- **Score:** 8.1 (base score)\n- **Vector:** `CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C`\n- **Weakness:** CWE-416 (Use After Free)\n\n## Affected Platforms\n\n- **Platforms:** Windows\n- **Architectures:** x86, x64, Arm64\n\n## <a name=\"affected-packages\"></a>Affected Packages\n\nThe tables list affected version ranges and patched versions when available. Runtime packages and the MsQuic package are listed separately.\n\n### .NET 10.0 - affected runtime packages\n\nPackage | Affected version | Patched version\n--- | --- | ---\n[Microsoft.NETCore.App.Runtime.win-arm64](https://www.nuget.org/packages/Microsoft.NETCore.App.Runtime.win-arm64) | >= 10.0.0, <= 10.0.15 | 10.0.16\n[Microsoft.NETCore.App.Runtime.win-x64](https://www.nuget.org/packages/Microsoft.NETCore.App.Runtime.win-x64) | >= 10.0.0, <= 10.0.15 | 10.0.16\n[Microsoft.NETCore.App.Runtime.win-x86](https://www.nuget.org/packages/Microsoft.NETCore.App.Runtime.win-x86) | >= 10.0.0, <= 10.0.15 | 10.0.16\n\n### .NET 11.0 - affected runtime packages\n\nPackage | Affected version | Patched version\n--- | --- | ---\n[Microsoft.NETCore.App.Runtime.win-arm64](https://www.nuget.org/packages/Microsoft.NETCore.App.Runtime.win-arm64) | = 11.0.0 | 11.0.1\n[Microsoft.NETCore.App.Runtime.win-x64](https://www.nuget.org/packages/Microsoft.NETCore.App.Runtime.win-x64) | = 11.0.0 | 11.0.1\n[Microsoft.NETCore.App.Runtime.win-x86](https://www.nuget.org/packages/Microsoft.NETCore.App.Runtime.win-x86) | = 11.0.0 | 11.0.1\n\n### Bundled MsQuic package\n\nPackage | Affected version | Patched version\n--- | --- | ---\n[Microsoft.Native.Quic.MsQuic.Schannel](https://www.nuget.org/packages/Microsoft.Native.Quic.MsQuic.Schannel) | >= 2.5.12-ci.161034681, <= 2.5.12-ci.161034681 | —\n\n## Advisory FAQ\n\n### <a name=\"how-affected\"></a>How do I know if I am affected?\n\nCheck the deployed runtime and application package versions against the affected ranges above. Self-contained applications include their own runtime; updating a machine-wide runtime does not replace it.\n\n### <a name=\"how-fix\"></a>How do I fix the issue?\n\nInstall the applicable .NET runtime version listed above. Restart applications. Rebuild and redeploy self-contained applications; updating a machine-wide runtime does not replace their embedded runtime. No patched version is listed for the bundled MsQuic package.\n\n## Other Information\n\n### Reporting Security Issues\n\nIf you have found a potential security issue in a supported version of .NET, please report it to the Microsoft Security Response Center (MSRC) via the [MSRC Researcher Portal](https://msrc.microsoft.com/report/vulnerability/new). Further information can be found in the MSRC [Report an Issue FAQ](https://www.microsoft.com/msrc/faqs-report-an-issue).\n\nSecurity reports made through MSRC may qualify for the Microsoft .NET Bounty. Details of the Microsoft .NET Bounty Program including terms and conditions are at https://aka.ms/corebounty.\n\n### Support\n\nYou can ask questions about this issue on GitHub in the .NET GitHub organization. The main repos are located at https://github.com/dotnet/runtime. The Announcements repo (https://github.com/dotnet/Announcements) will contain this bulletin as an issue and will include a link to a discussion issue. You can ask questions in the linked discussion issue.\n\n### Disclaimer\n\nThe information provided in this advisory is provided \"as is\" without warranty of any kind. Microsoft disclaims all warranties, either express or implied, including the warranties of merchantability and fitness",
+ "exploitation": {
+  "publicExploit": false
+ },
+ "ghsa_severity": "HIGH",
+ "id": "GHSA-g8h8-gjm6-rcx9",
+ "lastModified": "2026-12-12T00:11:45Z",
+ "packages": [
+  {
+   "ecosystem": "nuget",
+   "name": "Microsoft.NETCore.App.Runtime.win-arm64",
+   "patched": "10.0.16",
+   "vulnerable": ">= 10.0.0, <= 10.0.15"
+  },
+  {
+   "ecosystem": "nuget",
+   "name": "Microsoft.NETCore.App.Runtime.win-x64",
+   "patched": "10.0.16",
+   "vulnerable": ">= 10.0.0, <= 10.0.15"
+  },
+  {
+   "ecosystem": "nuget",
+   "name": "Microsoft.NETCore.App.Runtime.win-x86",
+   "patched": "10.0.16",
+   "vulnerable": ">= 10.0.0, <= 10.0.15"
+  },
+  {
+   "ecosystem": "nuget",
+   "name": "Microsoft.NETCore.App.Runtime.win-arm64",
+   "patched": "11.0.1",
+   "vulnerable": "= 11.0.0"
+  },
+  {
+   "ecosystem": "nuget",
+   "name": "Microsoft.NETCore.App.Runtime.win-x64",
+   "patched": "11.0.1",
+   "vulnerable": "= 11.0.0"
+  },
+  {
+   "ecosystem": "nuget",
+   "name": "Microsoft.NETCore.App.Runtime.win-x86",
+   "patched": "11.0.1",
+   "vulnerable": "= 11.0.0"
+  }
+ ],
+ "published": "2026-12-12T00:11:41Z",
+ "references": [
+  {
+   "kind": "analysis",
+   "tags": [],
+   "url": "https://github.com/dotnet/runtime/security/advisories/GHSA-g8h8-gjm6-rcx9"
+  },
+  {
+   "kind": "analysis",
+   "tags": [],
+   "url": "https://github.com/microsoft/msquic/security/advisories/GHSA-cq3q-3qc2-2cpx"
+  },
+  {
+   "kind": "analysis",
+   "tags": [],
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-139922"
+  },
+  {
+   "kind": "analysis",
+   "tags": [],
+   "url": "https://github.com/dotnet/announcements/issues/536"
+  },
+  {
+   "kind": "analysis",
+   "tags": [],
+   "url": "https://github.com/dotnet/runtime/tree/v10.0.16"
+  },
+  {
+   "kind": "analysis",
+   "tags": [],
+   "url": "https://github.com/dotnet/runtime/tree/v11.0.1"
+  },
+  {
+   "kind": "analysis",
+   "tags": [],
+   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-139922"
+  },
+  {
+   "kind": "analysis",
+   "tags": [],
+   "url": "https://github.com/advisories/GHSA-g8h8-gjm6-rcx9"
+  }
+ ],
+ "sources": [
+  {
+   "kind": "official",
+   "license": "CC-BY-4.0",
+   "name": "GitHub Advisory Database",
+   "url": "https://github.com/advisories/GHSA-g8h8-gjm6-rcx9"
+  }
+ ],
+ "title": "Microsoft Security Advisory CVE-2026-139922 - Microsoft QUIC Remote Code Execution Vulnerability"
+}

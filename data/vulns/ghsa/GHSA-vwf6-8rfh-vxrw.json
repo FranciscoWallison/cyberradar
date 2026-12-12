@@ -1,0 +1,59 @@
+{
+ "affected": [],
+ "aliases": [],
+ "cvss": [
+  {
+   "assigner": "GitHub (GHSA)",
+   "baseScore": 4.7,
+   "severity": null,
+   "type": "Secondary",
+   "vector": "CVSS:3.1/AV:L/AC:H/PR:N/UI:R/S:U/C:H/I:N/A:N",
+   "version": "3.1"
+  }
+ ],
+ "cwe": [
+  "CWE-73"
+ ],
+ "description_official": "### Duplicate Advisory\nThis advisory has been withdrawn because it is a duplicate of GHSA-jfx5-jp5x-pm67. This link is maintained to preserve external references.\n\n### Original Description\nExternal control of file name or path in .NET Core allows an unauthorized attacker to perform spoofing locally.",
+ "exploitation": {
+  "publicExploit": false
+ },
+ "ghsa_severity": "MEDIUM",
+ "id": "GHSA-vwf6-8rfh-vxrw",
+ "lastModified": "2026-12-12T00:09:53Z",
+ "packages": [
+  {
+   "ecosystem": "nuget",
+   "name": "dotnet-debug",
+   "patched": "0.0.745403",
+   "vulnerable": ">= 0.0.710501, < 0.0.745403"
+  }
+ ],
+ "published": "2026-12-08T18:33:24Z",
+ "references": [
+  {
+   "kind": "analysis",
+   "tags": [],
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-118738"
+  },
+  {
+   "kind": "analysis",
+   "tags": [],
+   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-118738"
+  },
+  {
+   "kind": "analysis",
+   "tags": [],
+   "url": "https://github.com/advisories/GHSA-vwf6-8rfh-vxrw"
+  }
+ ],
+ "sources": [
+  {
+   "kind": "official",
+   "license": "CC-BY-4.0",
+   "name": "GitHub Advisory Database",
+   "url": "https://github.com/advisories/GHSA-vwf6-8rfh-vxrw"
+  }
+ ],
+ "title": "Duplicate Advisory: Microsoft Security Advisory CVE-2026-118738 | .NET Spoofing Vulnerability"
+}
