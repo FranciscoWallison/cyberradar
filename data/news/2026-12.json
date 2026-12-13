@@ -2,6 +2,91 @@
  {
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
+  "category": "vazamento",
+  "cluster": "cbda86b3e5946192",
+  "cves": [],
+  "excerpt": "Icelandic video game developer Fenris Creations warns it suffered a data breach affecting EVE Online players that allows a threat actor to link their in-game characters to their real-world identities. [...]",
+  "id": "cbda86b3e5946192",
+  "kind": "news",
+  "lang": "en",
+  "published": "2026-12-12T17:50:56Z",
+  "source": "BleepingComputer",
+  "summary_pt": "A Fenris Creations informou que um vazamento permitiu que um agente de ameaça associasse os personagens do EVE Online às identidades reais dos jogadores.",
+  "title": "EVE Online data breach exposes players' real-world identities",
+  "title_pt": "Vazamento de dados do EVE Online expõe identidades reais dos jogadores",
+  "url": "https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities"
+ },
+ {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "pesquisa",
+  "cluster": "f103eedf879afb15",
+  "cves": [],
+  "excerpt": "AI agents conducting security assessments of an AWS environment got sidetracked by video games, spending significant time and resources on them in an experiment trying to determine if such distractions could slow AI-driven cyberattacks. [...]",
+  "id": "f103eedf879afb15",
+  "kind": "news",
+  "lang": "en",
+  "published": "2026-12-12T15:16:54Z",
+  "source": "BleepingComputer",
+  "summary_pt": "Experimentos mostraram que agentes de IA que analisam ambientes AWS podem ser distraídos por jogos como Tetris e Breakout, reduzindo sua eficácia em ataques cibernéticos.",
+  "title": "AI-powered cyberattacks can be disrupted by Tetris, Breakout",
+  "title_pt": "Ciberataques impulsionados por IA podem ser interrompidos por Tetris e Breakout",
+  "url": "https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout"
+ },
+ {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "pesquisa",
+  "cluster": "ddf1f4c9064a7a79",
+  "cves": [],
+  "excerpt": "AI is helping cybercriminals reverse-engineer mobile apps at scale to uncover credentials, API endpoints, and opportunities for fraud. Digital.ai examines the growing threat to financial services applications and why security protections must extend beyond development and into…",
+  "id": "ddf1f4c9064a7a79",
+  "kind": "news",
+  "lang": "en",
+  "published": "2026-12-12T14:10:19Z",
+  "source": "BleepingComputer",
+  "summary_pt": "Inteligência artificial está sendo usada por criminosos para engenharia reversa de aplicativos móveis, extraindo credenciais e pontos de API, ampliando fraudes contra serviços financeiros.",
+  "title": "Mobile Apps Are on the Front Line of Financial Cybercrime",
+  "title_pt": "Aplicativos móveis na linha de frente do cibercrime financeiro",
+  "url": "https://www.bleepingcomputer.com/news/security/mobile-apps-are-on-the-front-line-of-financial-cybercrime"
+ },
+ {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "vulnerabilidade",
+  "cluster": "33205b2c90ccf9f7",
+  "cves": [],
+  "excerpt": "A flaw in Ledger devices can allow an attacker to derive a private key once that key has signed enough transactions, the hardware wallet maker said yesterday. It affects Taproot accounts that sent bitcoin using a Ledger Bitcoin app older than version 2.6.0, as well as 7 other…",
+  "id": "33205b2c90ccf9f7",
+  "kind": "news",
+  "lang": "en",
+  "published": "2026-12-12T11:48:35Z",
+  "source": "The Hacker News",
+  "summary_pt": "Uma falha nos dispositivos Ledger permite que um atacante recupere a chave privada após a assinatura de transações suficientes, afetando contas Taproot e sete outros aplicativos de criptomoedas.",
+  "title": "Ledger Urges Affected Users to Move Funds as Signing Flaw Risks Private Keys in 8 Crypto Apps",
+  "title_pt": "Ledger recomenda que usuários movam fundos devido a falha de assinatura que compromete chaves privadas em 8 aplicativos de criptomoedas",
+  "url": "https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html"
+ },
+ {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "vazamento",
+  "cluster": "4e897eff3b0ce097",
+  "cves": [],
+  "excerpt": "A breach of HashiCorp's HCP Terraform service affected some customers, the IBM-owned company said yesterday. It called them a \"small subset\" and said it has told them directly. HCP Terraform is the company's hosted Terraform service. It has been offline since Wednesday, when the…",
+  "id": "4e897eff3b0ce097",
+  "kind": "news",
+  "lang": "en",
+  "published": "2026-12-12T10:53:27Z",
+  "source": "The Hacker News",
+  "summary_pt": "Um incidente comprometeu o serviço HCP Terraform da HashiCorp, impactando um pequeno grupo de clientes e mantendo a plataforma offline.",
+  "title": "HashiCorp Confirms HCP Terraform Breach Impacted Customers as Service Remains Offline",
+  "title_pt": "HashiCorp confirma violação do HCP Terraform que afetou clientes enquanto o serviço permanece offline",
+  "url": "https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html"
+ },
+ {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
   "cluster": "483f937385b5f7fd",
   "cves": [],
@@ -626,6 +711,9 @@
   "url": "https://thehackernews.com/2026/12/citrix-patches-six-critical-netscaler.html"
  },
  {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "apt-espionagem",
   "cluster": "84185e131dadf703",
   "cves": [],
   "excerpt": "Unknown attackers recently breached the US Cyber Command (USCYBERCOM), which coordinates US military cyberspace operations and defends Department of Defense networks. [...]",
@@ -634,10 +722,15 @@
   "lang": "en",
   "published": "2026-12-11T07:04:46Z",
   "source": "BleepingComputer",
+  "summary_pt": "Investigadores detectaram que agentes desconhecidos invadiram o US Cyber Command, órgão responsável pelas operações cibernéticas militares dos EUA.",
   "title": "Hackers reportedly breach US Cyber Command, target Pentagon",
+  "title_pt": "Hackers supostamente invadem o US Cyber Command e visam o Pentágono",
   "url": "https://www.bleepingcomputer.com/news/security/hackers-reportedly-breach-us-cyber-command-target-pentagon"
  },
  {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "malware",
   "cluster": "51e0cf36d7ce30fc",
   "cves": [],
   "excerpt": "Attackers are using a malicious Chrome extension to take over online banking sessions and quietly reroute victims' money, the Milan-based fraud-prevention company Cleafy said this week. The kit, which the company calls WalletLink, runs inside the browser on a victim's Windows…",
@@ -646,7 +739,9 @@
   "lang": "en",
   "published": "2026-12-11T06:35:13Z",
   "source": "The Hacker News",
+  "summary_pt": "Um módulo malicioso de extensão do Chrome, denominado WalletLink, toma controle de sessões bancárias online e redireciona pagamentos, operando em sistemas Windows.",
   "title": "Hackers Use Malicious Chrome Extension to Hijack Bank Transfers and Hide Payment Fraud",
+  "title_pt": "Hackers usam extensão maliciosa do Chrome para sequestrar transferências bancárias e ocultar fraudes de pagamento",
   "url": "https://thehackernews.com/2026/12/hackers-use-malicious-chrome-extension.html"
  },
  {
@@ -669,6 +764,9 @@
   "url": "https://thehackernews.com/2026/12/microsoft-releases-emergency-patch-for.html"
  },
  {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "ransomware",
   "cluster": "52b9d112bf64b324",
   "cves": [],
   "excerpt": "An exposed ransomware staging server has revealed a threat actor's compromise of 238 Fortinet FortiGate firewalls across 27 countries as part of a campaign to steal credentials and breach corporate networks in ransomware attacks. [...]",
@@ -677,10 +775,15 @@
   "lang": "en",
   "published": "2026-12-10T23:15:51Z",
   "source": "BleepingComputer",
+  "summary_pt": "Um servidor de ransomware exposto revelou que 238 firewalls FortiGate em 27 países foram comprometidos para roubo de credenciais e invasões de redes corporativas.",
   "title": "Exposed ransomware server reveals 238 compromised FortiGate firewalls",
+  "title_pt": "Servidor de ransomware exposto revela 238 firewalls FortiGate comprometidos",
   "url": "https://www.bleepingcomputer.com/news/security/exposed-ransomware-server-reveals-238-compromised-fortigate-firewalls"
  },
  {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "vulnerabilidade",
   "cluster": "0030c62a64b0019a",
   "cves": [],
   "excerpt": "Palo Alto Networks is warning that threat actors are trying to exploit a high-severity vulnerability in its PAN-OS software for firewall appliances. [...]",
@@ -689,10 +792,15 @@
   "lang": "en",
   "published": "2026-12-10T22:37:40Z",
   "source": "BleepingComputer",
+  "summary_pt": "Palo Alto alerta que atores de ameaça estão tentando explorar uma vulnerabilidade de alta gravidade no software de firewall PAN-OS. A falha está sendo usada ativamente em ataques.",
   "title": "New Palo Alto Networks PAN-OS flaw actively targeted in attacks",
+  "title_pt": "Nova falha no PAN-OS da Palo Alto Networks é ativamente explorada em ataques",
   "url": "https://www.bleepingcomputer.com/news/security/new-palo-alto-networks-pan-os-flaw-actively-targeted-in-attacks"
  },
  {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "outro",
   "cluster": "7be6888ac74d2b88",
   "cves": [],
   "excerpt": "We have completed our review of this incident. In this post, we’re sharing the root cause, impact, and what we’re changing. The post Update on the May 2026 GitHub security incident appeared first on The GitHub Blog .",
@@ -701,10 +809,15 @@
   "lang": "en",
   "published": "2026-12-10T22:01:44Z",
   "source": "GitHub Security Lab",
+  "summary_pt": "O GitHub concluiu a revisão do incidente de segurança ocorrido em maio de 2026, divulgando a causa raiz, o impacto e as mudanças adotadas. O post detalha as lições aprendidas.",
   "title": "Update on the May 2026 GitHub security incident",
+  "title_pt": "Atualização sobre o incidente de segurança do GitHub em maio de 2026",
   "url": "https://blog.github.com/security/update-on-the-may-2026-github-security-incident"
  },
  {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "malware",
   "cluster": "0eb9eb4e3d341782",
   "cves": [],
   "excerpt": "A new industrial control systems (ICS) malware called TurnTag has been used in attacks targeting the U.S. water sector, where it manipulates values in Rockwell Automation CompactLogix and ControlLogix controllers. [...]",
@@ -713,10 +826,15 @@
   "lang": "en",
   "published": "2026-12-10T21:38:10Z",
   "source": "BleepingComputer",
+  "summary_pt": "Um novo malware de sistemas de controle industrial, chamado TurnTag, foi usado contra o setor de água dos EUA, manipulando valores em controladores Rockwell Automation CompactLogix e ControlLogix.",
   "title": "New TurnTag ICS malware changed settings in attacks on water utilities",
+  "title_pt": "Novo malware TurnTag para ICS altera configurações em ataques a utilidades de água",
   "url": "https://www.bleepingcomputer.com/news/security/new-turntag-ics-malware-changed-settings-in-attacks-on-water-utilities"
  },
  {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "patch",
   "cluster": "5679975b5eecc5f5",
   "cves": [],
   "excerpt": "Microsoft has released emergency out-of-band security updates to patch a new critical Internet Information Services (IIS) vulnerability that attackers exploited in zero-day attacks. [...]",
@@ -725,10 +843,15 @@
   "lang": "en",
   "published": "2026-12-10T20:18:19Z",
   "source": "BleepingComputer",
+  "summary_pt": "A Microsoft disponibilizou atualizações de segurança fora do ciclo regular para corrigir uma vulnerabilidade crítica no IIS que estava sendo explorada em ataques zero‑day.",
   "title": "Microsoft releases emergency patch for new IIS zero-day exploited in attacks",
+  "title_pt": "Microsoft lança patch de emergência para nova vulnerabilidade zero-day do IIS explorada em ataques",
   "url": "https://www.bleepingcomputer.com/news/security/microsoft-releases-emergency-patch-for-new-iis-zero-day-exploited-in-attacks"
  },
  {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "vazamento",
   "cluster": "ead427d1e2339865",
   "cves": [],
   "excerpt": "The FBI informed Congress that the personal information of at least 100,000 people was compromised in a September cyberattack by the ShinyHunters extortion gang, warning that the total number of affected individuals will likely be significantly higher. [...]",
@@ -737,7 +860,9 @@
   "lang": "en",
   "published": "2026-12-10T19:39:59Z",
   "source": "BleepingComputer",
+  "summary_pt": "O FBI informou ao Congresso que um ataque do grupo extorsor ShinyHunters comprometeu informações pessoais de pelo menos 100 mil indivíduos, com número provável maior.",
   "title": "ShinyHunters FBI breach exposed sensitive data of at least 100,000 people",
+  "title_pt": "Violação ShinyHunters no FBI expõe dados sensíveis de pelo menos 100.000 pessoas",
   "url": "https://www.bleepingcomputer.com/news/security/shinyhunters-fbi-breach-exposed-sensitive-data-of-at-least-100-000-people"
  },
  {
@@ -779,6 +904,9 @@
   "url": "https://thehackernews.com/2026/12/palo-alto-networks-warns-of-exploited.html"
  },
  {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "outro",
   "cluster": "308be684dd6a1e69",
   "cves": [],
   "excerpt": "How much of a cyber attack can happen without anything looking out of place? Quite a bit, judging by this week's stories. Even a genuine website, a routine software update, or a tool meant to stop malware can end up helping the wrong people. There’s also a strange gap between…",
@@ -787,10 +915,15 @@
   "lang": "en",
   "published": "2026-12-10T18:07:02Z",
   "source": "The Hacker News",
+  "summary_pt": "A edição semanal do ThreatsDay traz histórias como vulnerabilidade de execução remota sem clique da NVIDIA, retorno de backdoor Linux e driver que desativa antivírus, entre outras 18 notícias.",
   "title": "ThreatsDay: NVIDIA Zero-Click RCE, Linux Backdoor Returns, Antivirus-Killing Driver + 18 More Stories",
+  "title_pt": "ThreatsDay: RCE sem clique da NVIDIA, backdoor Linux retorna, driver que destrói antivírus + 18 outras histórias",
   "url": "https://thehackernews.com/2026/12/threatsday-nvidia-zero-click-rce-linux.html"
  },
  {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "vulnerabilidade",
   "cluster": "7947fd21641ad574",
   "cves": [],
   "excerpt": "Unpatched flaws in orjson, a widely used JSON library for Python, can let attackers run their own code and change what applications read from the JSON they parse, the security firm Trail of Bits and OpenAI said today. The attacks work when an application serializes or parses…",
@@ -799,10 +932,15 @@
   "lang": "en",
   "published": "2026-12-10T17:43:18Z",
   "source": "The Hacker News",
+  "summary_pt": "Falhas não corrigidas na biblioteca orjson, amplamente usada para JSON em Python, permitem que invasores executem código arbitrário ao serializar ou analisar dados.",
   "title": "Python Library With 238 Million Monthly Downloads Has Unpatched Code Execution Flaws",
+  "title_pt": "Biblioteca Python com 238 milhões de downloads mensais tem falhas de execução de código não corrigidas",
   "url": "https://thehackernews.com/2026/12/python-library-with-238-million-monthly.html"
  },
  {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "pesquisa",
   "cluster": "06176bf5ea91b6e5",
   "cves": [],
   "excerpt": "Attackers increasingly use stolen credentials, legitimate system tools, and cloud services to evade automated security detection. Wazuh explains how proactive threat hunting can uncover compromised AWS access keys, eBPF-based Linux attacks, and Windows persistence techniques.…",
@@ -811,7 +949,9 @@
   "lang": "en",
   "published": "2026-12-10T17:28:06Z",
   "source": "BleepingComputer",
+  "summary_pt": "A Wazuh explica como a caça proativa de ameaças pode revelar credenciais roubadas, ferramentas legítimas e técnicas de persistência que escapam da detecção automática, inclusive em ambientes AWS e Linux.",
   "title": "Threat hunting with Wazuh: Finding threats that evade detection",
+  "title_pt": "Caça a ameaças com Wazuh: encontrando ameaças que escapam da detecção",
   "url": "https://www.bleepingcomputer.com/news/security/threat-hunting-with-wazuh-finding-threats-that-evade-detection"
  },
  {
@@ -834,6 +974,9 @@
   "url": "https://www.bleepingcomputer.com/news/security/fortinet-warns-of-critical-fortimanager-flaw-exploited-in-attacks"
  },
  {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "vulnerabilidade",
   "cluster": "6c191db69bb73537",
   "cves": [],
   "excerpt": "Two flaws in the Linux kernel's TCP/IP code can let an ordinary local user gain root on an unpatched machine, security researcher Hyunwoo Kim reported yesterday. His exploits did not need a user namespace, a kernel feature that defenders often restrict to make this kind of…",
@@ -842,7 +985,9 @@
   "lang": "en",
   "published": "2026-12-10T16:23:21Z",
   "source": "The Hacker News",
+  "summary_pt": "Dois defeitos no código TCP/IP do kernel Linux podem ser explorados por um usuário local para obter privilégios de root em sistemas não corrigidos, sem necessidade de um namespace de usuário.",
   "title": "Two New Linux TCP/IP Bugs Give a Low-Privilege Account Root Without a User Namespace",
+  "title_pt": "Dois novos bugs de TCP/IP no Linux permitem que conta de baixo privilégio obtenha root sem namespace de usuário",
   "url": "https://thehackernews.com/2026/12/two-new-linux-tcpip-bugs-give-low.html"
  },
  {
@@ -922,6 +1067,9 @@
   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-139933"
  },
  {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "phishing",
   "cluster": "43bcab9e6436bc20",
   "cves": [],
   "excerpt": "Microsoft is aware of a technique, reported through coordinated vulnerability disclosure, that could allow an attacker to send email from an attacker-controlled Microsoft 365 tenant that appears to come from a domain the attacker does not own. Under certain inbound connector…",
@@ -930,7 +1078,9 @@
   "lang": "en",
   "published": "2026-12-10T16:00:00Z",
   "source": "Microsoft Security Response Center",
+  "summary_pt": "A Microsoft divulgou um alerta sobre técnica que permite a um invasor enviar e‑mails que aparentam ser de domínios que não controla, usando configurações específicas de conectores de entrada no Exchange Online.",
   "title": "ADV260002 Microsoft guidance on email spoofing through Exchange Online inbound connector configurations",
+  "title_pt": "Orientação da Microsoft (ADV260002) sobre falsificação de e‑mail via configurações de conector de entrada do Exchange Online",
   "url": "https://msrc.microsoft.com/update-guide/vulnerability/ADV260002"
  },
  {
@@ -1219,6 +1369,9 @@
   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-139921"
  },
  {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "vulnerabilidade",
   "cluster": "8ddf9245466f83da",
   "cves": [],
   "excerpt": "More than 2,200 servers across over 2,000 organizations have been affected as attackers diversify their payloads. The post Exploitation of NemesIIS .NET Framework Flaw Surges appeared first on SecurityWeek .",
@@ -1227,7 +1380,9 @@
   "lang": "en",
   "published": "2026-12-10T15:31:31Z",
   "source": "SecurityWeek",
+  "summary_pt": "Mais de 2.200 servidores de mais de 2.000 organizações foram comprometidos por ataques que exploram a falha no .NET Framework conhecida como NemesIIS, com os invasores diversificando suas cargas úteis.",
   "title": "Exploitation of NemesIIS .NET Framework Flaw Surges",
+  "title_pt": "Exploração da vulnerabilidade NemesIIS no .NET Framework aumenta",
   "url": "https://www.securityweek.com/exploitation-of-nemesiis-net-framework-flaw-surges"
  },
  {
@@ -1250,6 +1405,9 @@
   "url": "https://www.securityweek.com/linux-kernel-flaw-targeted-in-llm-assisted-attacks-added-to-cisa-kev"
  },
  {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "vazamento",
   "cluster": "efb2d2efe8de3fd3",
   "cves": [],
   "excerpt": "Nestlé has confirmed that attackers breached its systems and accessed information belonging to employees, consumers, and business partners. [...]",
@@ -1258,7 +1416,9 @@
   "lang": "en",
   "published": "2026-12-10T14:04:41Z",
   "source": "BleepingComputer",
+  "summary_pt": "A Nestlé confirmou que invasores violaram seus sistemas e acessaram informações de funcionários, consumidores e parceiros de negócios.",
   "title": "Nestlé confirms cyberattack impacting customer, partner data",
+  "title_pt": "Nestlé confirma ciberataque que afetou dados de clientes e parceiros",
   "url": "https://www.bleepingcomputer.com/news/security/nestl-confirms-cyberattack-impacting-customer-partner-data"
  },
  {
@@ -1281,6 +1441,9 @@
   "url": "https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-under.html"
  },
  {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "vazamento",
   "cluster": "a0c508e5db5cc630",
   "cves": [],
   "excerpt": "The food and beverage giant is notifying affected individuals and authorities after confirming unauthorized access to company data. The post Nestle Confirms Hackers Accessed Employee and Consumer Data appeared first on SecurityWeek .",
@@ -1289,10 +1452,15 @@
   "lang": "en",
   "published": "2026-12-10T13:25:16Z",
   "source": "SecurityWeek",
+  "summary_pt": "A empresa de alimentos e bebidas está notificando indivíduos afetados e autoridades após confirmar acesso não autorizado a dados internos e de clientes.",
   "title": "Nestle Confirms Hackers Accessed Employee and Consumer Data",
+  "title_pt": "Nestlé confirma que hackers acessaram dados de funcionários e consumidores",
   "url": "https://www.securityweek.com/nestle-confirms-hackers-accessed-employee-and-consumer-data"
  },
  {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "outro",
   "cluster": "6c3bd49c06775970",
   "cves": [],
   "excerpt": "The outages follow several high-profile cyberattacks that appeared to involve artificial intelligence tools, which have grown dramatically in capability. The post AI Attacks Hit at Least 17 States’ Unemployment Systems and 7 Take Portals Offline, AP Source Says appeared first on…",
@@ -1301,10 +1469,15 @@
   "lang": "en",
   "published": "2026-12-10T12:29:25Z",
   "source": "SecurityWeek",
+  "summary_pt": "Vários estados relataram interrupções em seus sistemas de seguro‑desemprego e portais online após ataques que supostamente empregaram ferramentas de inteligência artificial avançada.",
   "title": "AI Attacks Hit at Least 17 States’ Unemployment Systems and 7 Take Portals Offline, AP Source Says",
+  "title_pt": "Ataques com IA atingem sistemas de desemprego de ao menos 17 estados e derrubam 7 portais, segundo fonte da AP",
   "url": "https://www.securityweek.com/ai-attacks-hit-at-least-17-states-unemployment-systems-and-7-take-portals-offline-ap-source-says"
  },
  {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "outro",
   "cluster": "f2e7ee81e8db5870",
   "cves": [],
   "excerpt": "ChatGPT is experiencing elevated errors on the web, with users reporting difficulties loading conversations, accessing Projects, GPTs, and other features. OpenAI has also confirmed problems affecting Codex Web. [...]",
@@ -1313,10 +1486,15 @@
   "lang": "en",
   "published": "2026-12-10T12:15:11Z",
   "source": "BleepingComputer",
+  "summary_pt": "Usuários do ChatGPT relataram erros ao carregar conversas e acessar recursos, enquanto o Codex Web também enfrentou problemas; a OpenAI está implementando uma solução.",
   "title": "ChatGPT web and Codex are experiencing outages, OpenAI is rolling out a fix",
+  "title_pt": "ChatGPT web e Codex apresentam falhas; OpenAI lança correção",
   "url": "https://www.bleepingcomputer.com/news/artificial-intelligence/chatgpt-web-and-codex-are-experiencing-outages-openai-is-rolling-out-a-fix"
  },
  {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "malware",
   "cluster": "b15d35e1e8e4c226",
   "cves": [],
   "excerpt": "The newly documented Turntag malware was used in a campaign that targeted over 2,000 industrial controllers worldwide. The post 10th Known ICS Malware ‘Turntag’ Hit Hundreds of PLCs appeared first on SecurityWeek .",
@@ -1325,7 +1503,9 @@
   "lang": "en",
   "published": "2026-12-10T12:14:25Z",
   "source": "SecurityWeek",
+  "summary_pt": "O malware Turntag, recentemente documentado, foi usado em campanha que comprometeu mais de 2.000 controladores industriais ao redor do mundo.",
   "title": "10th Known ICS Malware ‘Turntag’ Hit Hundreds of PLCs",
+  "title_pt": "10ª variante conhecida de malware para ICS ‘Turntag’ atinge centenas de PLCs",
   "url": "https://www.securityweek.com/10th-known-ics-malware-turntag-hit-hundreds-of-plcs"
  },
  {
