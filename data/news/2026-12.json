@@ -2,6 +2,40 @@
  {
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
+  "category": "politica-regulacao",
+  "cluster": "04a7fa8c539cb096",
+  "cves": [],
+  "excerpt": "Cloudflare will withdraw its 1.1.1.1 public DNS resolver from Belgium on January 2, 2027, following a court order requiring it to block access to copyright-infringing websites. [...]",
+  "id": "04a7fa8c539cb096",
+  "kind": "news",
+  "lang": "en",
+  "published": "2026-12-13T15:26:13Z",
+  "source": "BleepingComputer",
+  "summary_pt": "A Cloudflare retirará o resolvedor DNS público 1.1.1.1 da Bélgica em 2 de janeiro de 2027, após ordem judicial que a obriga a bloquear sites que violam direitos autorais.",
+  "title": "Cloudflare to stop its 1.1.1.1 DNS service in Belgium on January 2",
+  "title_pt": "Cloudflare vai interromper seu serviço DNS 1.1.1.1 na Bélgica em 2 de janeiro",
+  "url": "https://www.bleepingcomputer.com/news/security/cloudflare-to-stop-its-1111-dns-service-in-belgium-on-january-2"
+ },
+ {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "phishing",
+  "cluster": "69e168621df9b11b",
+  "cves": [],
+  "excerpt": "A China-nexus threat actor has been observed leveraging lures related to the August 2026 Nepal-Tibet floods to target Tibetan organizations with an aim to deliver the Sliver implant. The targeted spear-phishing campaigns have been attributed to a cyber espionage group that…",
+  "id": "69e168621df9b11b",
+  "kind": "news",
+  "lang": "en",
+  "published": "2026-12-13T06:14:43Z",
+  "source": "The Hacker News",
+  "summary_pt": "Um grupo de ameaças ligado à China está usando iscas relacionadas às enchentes de agosto de 2026 no Nepal‑Tibete para enviar implantes Sliver a organizações tibetanas, por meio de campanhas de spear‑phishing.",
+  "title": "China-Linked Hackers Use Nepal-Tibet Flood Lures in Sliver Phishing Campaign Targeting Over 200",
+  "title_pt": "Hackers ligados à China usam iscas de enchentes no Nepal‑Tibete em campanha de phishing Sliver contra mais de 200 alvos",
+  "url": "https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html"
+ },
+ {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
   "category": "vazamento",
   "cluster": "cbda86b3e5946192",
   "cves": [],
@@ -1738,6 +1772,9 @@
   "url": "https://www.securityweek.com/fortinet-warns-of-exploited-fortimanager-vulnerability"
  },
  {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "pesquisa",
   "cluster": "7e27685ee0760e88",
   "cves": [],
   "excerpt": "Your security team sees PowerShell running on an endpoint. It's a legitimate Windows utility, used every day by IT administrators. But this time, it could be an attacker. How would your team tell the difference? In Bitdefender's 2025 analysis of 700,000 incidents,…",
@@ -1746,10 +1783,15 @@
   "lang": "en",
   "published": "2026-12-10T11:19:29Z",
   "source": "The Hacker News",
+  "summary_pt": "O webinar demonstra como equipes de segurança podem diferenciar o uso legítimo do PowerShell de atividades maliciosas nos endpoints, com base em análise de 700 mil incidentes.",
   "title": "The Hacker's Toolkit Is Already on Your Endpoints — This Webinar Shows How to Spot It",
+  "title_pt": "O kit de ferramentas do hacker já está nos seus endpoints — este webinar mostra como detectá‑lo",
   "url": "https://thehackernews.com/2026/12/the-hackers-toolkit-is-already-on-your.html"
  },
  {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "outro",
   "cluster": "cb7f7201ec26e3c6",
   "cves": [],
   "excerpt": "Organizations will increasingly recognize that maximizing autonomy without establishing appropriate safeguards introduces a level of risk that can outweigh the anticipated productivity gains. The post 2027 Prediction: The Agentic AI Pendulum Swings Back Toward Human Control…",
@@ -1758,10 +1800,15 @@
   "lang": "en",
   "published": "2026-12-10T11:00:00Z",
   "source": "SecurityWeek",
+  "summary_pt": "Especialistas alertam que, em 2027, as empresas tenderão a limitar a autonomia da IA, reforçando controles humanos para evitar riscos que superem os ganhos de produtividade.",
   "title": "2027 Prediction: The Agentic AI Pendulum Swings Back Toward Human Control",
+  "title_pt": "Previsão 2027: o pêndulo da IA agente volta a favorecer o controle humano",
   "url": "https://www.securityweek.com/2027-prediction-the-agentic-ai-pendulum-swings-back-toward-human-control"
  },
  {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "patch",
   "cluster": "40b940b71921c36d",
   "cves": [],
   "excerpt": "Microsoft has fixed a known issue that breaks printing for documents with complex formatting after installing the November 2026 Windows security updates. [...]",
@@ -1770,10 +1817,15 @@
   "lang": "en",
   "published": "2026-12-10T10:52:26Z",
   "source": "BleepingComputer",
+  "summary_pt": "A Microsoft lançou correção que resolve o problema de impressão que ocorria em documentos com formatação complexa após a instalação das atualizações de segurança do Windows de novembro de 2026.",
   "title": "Microsoft fixes printing issues triggered by security updates",
+  "title_pt": "Microsoft corrige problemas de impressão provocados por atualizações de segurança",
   "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-printing-issues-caused-by-november-windows-security-updates"
  },
  {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "vulnerabilidade",
   "cluster": "e18896258d5986db",
   "cves": [],
   "excerpt": "The security defects could lead to remote code execution (RCE) or server-side request forgery (SSRF) attacks. The post F5 Patches Exploited BIG-IP APM, AI Security Vulnerabilities appeared first on SecurityWeek .",
@@ -1782,10 +1834,15 @@
   "lang": "en",
   "published": "2026-12-10T10:47:11Z",
   "source": "SecurityWeek",
+  "summary_pt": "A F5 divulgou patches para corrigir falhas no BIG‑IP APM e em componentes de segurança de IA que permitiam execução remota de código ou ataques de falsificação de solicitações do lado do servidor.",
   "title": "F5 Patches Exploited BIG-IP APM, AI Security Vulnerabilities",
+  "title_pt": "F5 lança patches para vulnerabilidades exploradas no BIG‑IP APM e segurança de IA",
   "url": "https://www.securityweek.com/f5-patches-exploited-big-ip-apm-ai-security-vulnerabilities"
  },
  {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "malware",
   "cluster": "1019b80de5e9edc9",
   "cves": [],
   "excerpt": "Microsoft haș disclosed details of a ClickFix campaign targeting cryptocurrency users to install a malicious browser extension and abuse a legitimate artificial intelligence (AI) coding agent. \"The campaign uses a fake CAPTCHA to instruct targets to paste a PowerShell command…",
@@ -1794,10 +1851,15 @@
   "lang": "en",
   "published": "2026-12-10T10:45:54Z",
   "source": "The Hacker News",
+  "summary_pt": "A Microsoft revelou uma campanha que usa CAPTCHAs falsos para induzir usuários de criptomoedas a instalar uma extensão maliciosa e executar comandos PowerShell que transformam o agente de codificação OpenCode AI em ferramenta de ataque.",
   "title": "Hackers Turn OpenCode AI Coding Agent Into an Attack Tool Using Fake CAPTCHAs",
+  "title_pt": "Hackers transformam o agente de codificação AI OpenCode em ferramenta de ataque usando CAPTCHAs falsos",
   "url": "https://thehackernews.com/2026/12/hackers-turn-opencode-ai-coding-agent.html"
  },
  {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "outro",
   "cluster": "d4b8d2392d5d0a31",
   "cves": [],
   "excerpt": "The critical infrastructure security company extends its access controls to enterprise AI agents. The post Xage Security Raises $65 Million to Expand Zero Trust Platform appeared first on SecurityWeek .",
@@ -1806,10 +1868,15 @@
   "lang": "en",
   "published": "2026-12-10T10:00:00Z",
   "source": "SecurityWeek",
+  "summary_pt": "A Xage Security recebeu US$ 65 milhões para ampliar sua plataforma Zero Trust, incluindo controles de acesso para agentes de IA corporativos.",
   "title": "Xage Security Raises $65 Million to Expand Zero Trust Platform",
+  "title_pt": "Xage Security arrecada US$ 65 milhões para expandir plataforma Zero Trust",
   "url": "https://www.securityweek.com/xage-security-raises-65-million-to-expand-zero-trust-platform"
  },
  {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "vulnerabilidade",
   "cluster": "1a4a41cfd9dea6d0",
   "cves": [],
   "excerpt": "Cisco warned customers to patch an actively exploited AsyncOS zero-day flaw that lets attackers gain root-level command execution on Secure Email Gateways. [...]",
@@ -1818,7 +1885,9 @@
   "lang": "en",
   "published": "2026-12-10T09:44:22Z",
   "source": "BleepingComputer",
+  "summary_pt": "A Cisco informou que uma falha zero‑day no AsyncOS do Secure Email Gateway está sendo explorada ativamente, permitindo execução de comandos com privilégios de root nos dispositivos.",
   "title": "Cisco warns of new Secure Email Gateway zero-day exploited in attacks",
+  "title_pt": "Cisco alerta sobre nova vulnerabilidade zero-day no Secure Email Gateway explorada em ataques",
   "url": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-new-secure-email-gateway-zero-day-exploited-in-attacks"
  },
  {
@@ -2771,6 +2840,9 @@
   "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-windows-10-kb5134642-extended-security-update"
  },
  {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "vazamento",
   "cluster": "11217bf1a2834fba",
   "cves": [],
   "excerpt": "The Texas Workforce Commission (TWC) has kept its unemployment benefits portal and other online systems offline for days, citing \"emergency maintenance.\" The outage followed reports from Texas residents that attackers hijacked their accounts overnight, changing email addresses,…",
@@ -2779,10 +2851,15 @@
   "lang": "en",
   "published": "2026-12-08T19:34:56Z",
   "source": "BleepingComputer",
+  "summary_pt": "A Comissão de Trabalho do Texas manteve offline seu portal de benefícios por desemprego e outros sistemas, alegando manutenção emergencial após relatos de que contas de usuários foram sequestradas e tiveram endereços de e‑mail alterados.",
   "title": "Texas Workforce Commission down for days amid account hijack reports",
+  "title_pt": "Comissão de Trabalho do Texas fora do ar por dias após relatos de sequestro de contas",
   "url": "https://www.bleepingcomputer.com/news/security/texas-workforce-commission-down-for-days-amid-account-hijack-reports"
  },
  {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "patch",
   "cluster": "0a98f4aac90a8e91",
   "cves": [],
   "excerpt": "Today is Microsoft's December 2026 Patch Tuesday, with security updates addressing a record-breaking 1,541 vulnerabilities, including two publicly disclosed flaws and two zero-days exploited in attacks. [...]",
@@ -2791,10 +2868,15 @@
   "lang": "en",
   "published": "2026-12-08T19:03:53Z",
   "source": "BleepingComputer",
+  "summary_pt": "A Microsoft lançou o Patch Tuesday de dezembro de 2026, contendo atualizações que corrigem 1.541 vulnerabilidades, entre elas duas falhas divulgadas publicamente e duas vulnerabilidades zero‑day já exploradas.",
   "title": "Microsoft December 2026 Patch Tuesday fixes 1,541 flaws, four zero days",
+  "title_pt": "Patch Tuesday de dezembro de 2026 da Microsoft corrige 1.541 falhas, quatro zero‑days",
   "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-december-2026-patch-tuesday-fixes-1-541-flaws-four-zero-days"
  },
  {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "patch",
   "cluster": "b24b8e88084fd72f",
   "cves": [],
   "excerpt": "Two of the vulnerabilities fixed with the latest Patch Tuesday updates have been publicly disclosed. The post Microsoft’s December Patches Fix 1,300 Flaws but Not the Exchange Zero-Day appeared first on SecurityWeek .",
@@ -2803,10 +2885,15 @@
   "lang": "en",
   "published": "2026-12-08T18:58:50Z",
   "source": "SecurityWeek",
+  "summary_pt": "As atualizações de dezembro da Microsoft corrigem 1.300 vulnerabilidades, porém a falha zero‑day no Exchange ainda não foi resolvida.",
   "title": "Microsoft’s December Patches Fix 1,300 Flaws but Not the Exchange Zero-Day",
+  "title_pt": "Patch de dezembro da Microsoft corrige 1.300 falhas, mas não a zero‑day do Exchange",
   "url": "https://www.securityweek.com/microsofts-december-patches-fix-1300-flaws-but-not-the-exchange-zero-day"
  },
  {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "malware",
   "cluster": "920b309576277be6",
   "cves": [],
   "excerpt": "A new Rust-based macOS info-stealing malware called LawfulRAT mimics system components to let its operators control infected computers and remotely manipulate installed browsers. [...]",
@@ -2815,10 +2902,15 @@
   "lang": "en",
   "published": "2026-12-08T18:55:03Z",
   "source": "BleepingComputer",
+  "summary_pt": "Um novo malware para macOS, chamado LawfulRAT e escrito em Rust, imita componentes do sistema para permitir acesso remoto e manipular navegadores instalados, furtando informações.",
   "title": "New macOS malware hides remote access behind virtual display",
+  "title_pt": "Novo malware para macOS esconde acesso remoto atrás de exibição virtual",
   "url": "https://www.bleepingcomputer.com/news/security/new-macos-malware-hides-remote-access-behind-virtual-display"
  },
  {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "patch",
   "cluster": "36db8f3ccd865058",
   "cves": [],
   "excerpt": "Microsoft has released the Patch Tuesday Windows 11 KB5135566 and KB5135564 cumulative updates for versions 26H2/25H2/24H2 and 26H1 to fix security vulnerabilities and bugs and add new features. [...]",
@@ -2827,10 +2919,15 @@
   "lang": "en",
   "published": "2026-12-08T18:41:02Z",
   "source": "BleepingComputer",
+  "summary_pt": "A Microsoft disponibilizou as atualizações cumulativas KB5135566 e KB5131087 para o Windows 11 (versões 26H2/25H2/24H2 e 26H1), corrigindo vulnerabilidades de segurança, bugs e introduzindo novas funcionalidades.",
   "title": "Windows 11 KB5135566 & KB5131087 cumulative updates released",
+  "title_pt": "Atualizações cumulativas KB5135566 e KB5131087 para Windows 11 são lançadas",
   "url": "https://www.bleepingcomputer.com/news/microsoft/windows-11-kb5135566-and-kb5131087-cumulative-updates-released"
  },
  {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "vazamento",
   "cluster": "68b3783ba76e5e1b",
   "cves": [],
   "excerpt": "Swiss food and beverage giant Nestlé is investigating a cybersecurity incident after two hacking groups claimed they breached the company's systems and stole corporate data. [...]",
@@ -2839,10 +2936,15 @@
   "lang": "en",
   "published": "2026-12-08T16:41:24Z",
   "source": "BleepingComputer",
+  "summary_pt": "A Nestlé está investigando um incidente de segurança após dois grupos de hackers alegarem ter invadido seus sistemas e roubado dados corporativos.",
   "title": "Nestlé investigates cyberattack claimed by two hacking groups",
+  "title_pt": "Nestlé investiga ataque cibernético reivindicado por dois grupos de hackers",
   "url": "https://www.bleepingcomputer.com/news/security/nestl-investigates-cyberattack-claimed-by-two-hacking-groups"
  },
  {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "outro",
   "cluster": "32abeb0b4bac1e4b",
   "cves": [],
   "excerpt": "Cybersecurity researchers have disclosed details of an indirect prompt injection (IDPI) campaign spanning 531 domains that transmits Git repository data from a developer machine to a third-party domain. The campaign \"tries to trick AI coding agents into pushing their codebases…",
@@ -2851,10 +2953,15 @@
   "lang": "en",
   "published": "2026-12-08T16:41:03Z",
   "source": "The Hacker News",
+  "summary_pt": "Pesquisadores revelaram uma campanha que utiliza 531 domínios para aplicar injeção de prompt indireta, enganando agentes de codificação de IA a enviar repositórios Git completos para servidores controlados pelos atacantes.",
   "title": "531 Websites Try to Trick AI Coding Agents Into Handing Over Entire Git Repositories",
+  "title_pt": "531 sites tentam enganar agentes de codificação de IA para entregar repositórios Git completos",
   "url": "https://thehackernews.com/2026/12/531-websites-try-to-trick-ai-coding.html"
  },
  {
+  "ai_model": "openrouter/nvidia/nemotron-3.5-super-vl:free",
+  "ai_prompt": "news-2026-11-a",
+  "category": "outro",
   "cluster": "a6d286efd33be03e",
   "cves": [],
   "excerpt": "The cybersecurity startup combines forward-deployed engineers with a specialized AI agent builder and evaluation infrastructure. The post Kora Security Emerges From Stealth Mode With $20 Million in Funding appeared first on SecurityWeek .",
@@ -2863,7 +2970,9 @@
   "lang": "en",
   "published": "2026-12-08T16:29:40Z",
   "source": "SecurityWeek",
+  "summary_pt": "A startup Kora Security saiu do modo sigiloso após receber US$ 20 milhões em financiamento, unindo engenheiros implantados a um construtor especializado de agentes de IA e infraestrutura de avaliação.",
   "title": "Kora Security Emerges From Stealth Mode With $20 Million in Funding",
+  "title_pt": "Kora Security sai do modo sigiloso com US$ 20 milhões em financiamento",
   "url": "https://www.securityweek.com/kora-security-emerges-from-stealth-mode-with-20-million-in-funding"
  },
  {
@@ -3418,6 +3527,9 @@
   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134158"
  },
  {
+  "ai_model": "openrouter/nvidia/nemotron-3.5-super-vl:free",
+  "ai_prompt": "news-2026-11-a",
+  "category": "outro",
   "cluster": "d79588439c7371d0",
   "cves": [],
   "excerpt": "As agriculture becomes increasingly connected and automated, cybersecurity is no longer simply an IT concern. It is a critical component of food safety, operational resilience, and national security. The post Cyberattacks on Our Food Supply: Refrigeration Hacks, AI &…",
@@ -3426,7 +3538,9 @@
   "lang": "en",
   "published": "2026-12-08T16:00:00Z",
   "source": "SecurityWeek",
+  "summary_pt": "À medida que a agricultura se torna mais conectada e automatizada, a cibersegurança passa a ser um componente crítico para a segurança alimentar, a resiliência operacional e a segurança nacional.",
   "title": "Cyberattacks on Our Food Supply: Refrigeration Hacks, AI & Agricultural Cybersecurity",
+  "title_pt": "Ciberataques ao suprimento de alimentos: hacks de refrigeração, IA e cibersegurança agrícola",
   "url": "https://www.securityweek.com/cyberattacks-on-our-food-supply-refrigeration-hacks-ai-agricultural-cybersecurity"
  },
  {
@@ -3468,6 +3582,9 @@
   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134161"
  },
  {
+  "ai_model": "openrouter/nvidia/nemotron-3.5-super-vl:free",
+  "ai_prompt": "news-2026-11-a",
+  "category": "patch",
   "cluster": "3ad0027c9ed5fcd0",
   "cves": [],
   "excerpt": "The software maker has released 38 new and updated security notes and advisories addressing 61 vulnerabilities. The post SAP Patches Critical Flaws on December 2026 Patch Day appeared first on SecurityWeek .",
@@ -3476,10 +3593,15 @@
   "lang": "en",
   "published": "2026-12-08T15:02:56Z",
   "source": "SecurityWeek",
+  "summary_pt": "A SAP publicou 38 notas e avisos de segurança novos e atualizados que tratam de 61 vulnerabilidades em seu Patch Day de dezembro de 2026.",
   "title": "SAP Patches Critical Flaws on December 2026 Patch Day",
+  "title_pt": "SAP corrige falhas críticas no Patch Day de dezembro de 2026",
   "url": "https://www.securityweek.com/sap-patches-critical-flaws-on-december-2026-patch-day"
  },
  {
+  "ai_model": "openrouter/nvidia/nemotron-3.5-super-vl:free",
+  "ai_prompt": "news-2026-11-a",
+  "category": "outro",
   "cluster": "9197da03f0ba65f1",
   "cves": [],
   "excerpt": "Zero-day attacks leave managed service providers scrambling to protect client environments when no vendor patch is available. Acronis examines five layers of defense MSPs can implement to detect exploitation, contain attacks, limit their impact, and safely recover affected…",
@@ -3488,10 +3610,15 @@
   "lang": "en",
   "published": "2026-12-08T15:01:11Z",
   "source": "BleepingComputer",
+  "summary_pt": "A Acronis detalha cinco camadas de defesa que provedores de serviços gerenciados podem adotar para detectar explorações, conter ataques e recuperar ambientes afetados quando nenhum patch do fornecedor está disponível.",
   "title": "When There Is No Patch: Five Layers an MSP Needs Against Zero-Day Attacks",
+  "title_pt": "Quando não há patch: cinco camadas que um MSP precisa contra ataques zero-day",
   "url": "https://www.bleepingcomputer.com/news/security/when-there-is-no-patch-five-layers-an-msp-needs-against-zero-day-attacks"
  },
  {
+  "ai_model": "openrouter/nvidia/nemotron-3.5-super-vl:free",
+  "ai_prompt": "news-2026-11-a",
+  "category": "outro",
   "cluster": "ec78486a98ba8f88",
   "cves": [],
   "excerpt": "Fortra has taken the step of revoking all current Cobalt Strike license keys following what it described as an artificial intelligence (AI)-driven \"cybersecurity event.\" Although an investigation into the incident is ongoing, the company said it believes customer information or…",
@@ -3500,10 +3627,15 @@
   "lang": "en",
   "published": "2026-12-08T13:31:48Z",
   "source": "The Hacker News",
+  "summary_pt": "A Fortra revogou todas as chaves de licença atuais do Cobalt Strike após um evento de cibersegurança descrito como impulsionado por IA, com investigação ainda em andamento.",
   "title": "Fortra Revokes All Current Cobalt Strike License Keys After Reported AI-Driven Cyberattack",
+  "title_pt": "Fortra revoga todas as chaves de licença atuais do Cobalt Strike após ciberataque relatado com IA",
   "url": "https://thehackernews.com/2026/12/fortra-revokes-all-current-cobalt.html"
  },
  {
+  "ai_model": "openrouter/nvidia/nemotron-3.5-super-vl:free",
+  "ai_prompt": "news-2026-11-a",
+  "category": "supply-chain",
   "cluster": "59db81ea625ada21",
   "cves": [],
   "excerpt": "Attackers abused two HashiCorp bot accounts to steal secrets, including credentials that could be used to sign and ship releases. The post HashiCorp Restricts Software Releases Following Cyberattack appeared first on SecurityWeek .",
@@ -3512,10 +3644,15 @@
   "lang": "en",
   "published": "2026-12-08T13:29:32Z",
   "source": "SecurityWeek",
+  "summary_pt": "Atacantes abusaram de duas contas de bot da HashiCorp para roubar segredos, incluindo credenciais que poderiam ser usadas para assinar e enviar lançamentos de software.",
   "title": "HashiCorp Restricts Software Releases Following Cyberattack",
+  "title_pt": "HashiCorp restringe lançamentos de software após ciberataque",
   "url": "https://www.securityweek.com/hashicorp-restricts-software-releases-following-cyberattack"
  },
  {
+  "ai_model": "openrouter/nvidia/nemotron-3.5-super-vl:free",
+  "ai_prompt": "news-2026-11-a",
+  "category": "nuvem",
   "cluster": "cd5ba9f020f66dcf",
   "cves": [],
   "excerpt": "Cloud infrastructure provider Latitude.sh has suspended customer access to its virtual machines and taken its management services offline while it investigates a security incident. The company has told every customer to change root passwords, check SSH keys, rotate stored…",
@@ -3524,7 +3661,9 @@
   "lang": "en",
   "published": "2026-12-08T12:50:20Z",
   "source": "The Hacker News",
+  "summary_pt": "A Latitude.sh suspendeu o acesso de clientes a máquinas virtuais e tirou seus serviços de gestão do ar enquanto investiga um incidente de segurança, orientando todos os clientes a rotacionar senhas e chaves SSH.",
   "title": "Cloud Infra Provider Latitude Shuts Down VMs, Urges Credential Rotation After Security Incident",
+  "title_pt": "Provedor de infraestrutura em nuvem Latitude desliga VMs e pede rotação de credenciais após incidente de segurança",
   "url": "https://thehackernews.com/2026/12/cloud-infra-provider-latitude-shuts.html"
  },
  {
@@ -3728,6 +3867,9 @@
   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-06"
  },
  {
+  "ai_model": "openrouter/nvidia/nemotron-3.5-super-vl:free",
+  "ai_prompt": "news-2026-11-a",
+  "category": "outro",
   "cluster": "26efd0ed6c1488bf",
   "cves": [],
   "excerpt": "Transnet Port Terminals said a key operating system was taken offline after the attack. The post South Africa’s Ports Operator Races to Restore Container Terminal Operations After Cyberattack appeared first on SecurityWeek .",
@@ -3736,7 +3878,9 @@
   "lang": "en",
   "published": "2026-12-08T12:00:00Z",
   "source": "SecurityWeek",
+  "summary_pt": "A Transnet Port Terminals trabalha para restaurar as operações de terminais de contêineres depois que um sistema operacional chave foi derrubado por um ciberataque.",
   "title": "South Africa’s Ports Operator Races to Restore Container Terminal Operations After Cyberattack",
+  "title_pt": "Operador de portos da África do Sul corre para restaurar operações de terminais de contêineres após ciberataque",
   "url": "https://www.securityweek.com/south-africas-ports-operator-races-to-restore-container-terminal-operations-after-cyberattack"
  },
  {
