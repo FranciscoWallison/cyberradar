@@ -3884,6 +3884,9 @@
   "url": "https://www.securityweek.com/south-africas-ports-operator-races-to-restore-container-terminal-operations-after-cyberattack"
  },
  {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "outro",
   "cluster": "ef0da5171b845d03",
   "cves": [],
   "excerpt": "CrowdStrike, Palo Alto Networks, IBM, Cogent and Cohere announced significant cybersecurity deals. The post Cybersecurity M&A Roundup: 31 Deals Announced in November 2026 appeared first on SecurityWeek .",
@@ -3892,10 +3895,15 @@
   "lang": "en",
   "published": "2026-12-08T11:53:13Z",
   "source": "SecurityWeek",
+  "summary_pt": "A SecurityWeek listou 31 acordos de fusões e aquisições envolvendo empresas como CrowdStrike, Palo Alto Networks, IBM, Cogent e Cohere anunciados em novembro de 2026.",
   "title": "Cybersecurity M&A Roundup: 31 Deals Announced in November 2026",
+  "title_pt": "Resumo de Fusões e Aquisições em Cibersegurança: 31 Negócios Anunciados em Novembro de 2026",
   "url": "https://www.securityweek.com/cybersecurity-ma-roundup-31-deals-announced-in-november-2026"
  },
  {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "vulnerabilidade",
   "cluster": "b0cc228482dbf093",
   "cves": [],
   "excerpt": "TL;DR AI agents did real operational work in 2026. They scanned applications, exploited weaknesses, and helped steal data. Human involvement varied across campaigns. Several campaigns repurposed open-source pentesting tools built for defenders and pointed them at real…",
@@ -3904,10 +3912,15 @@
   "lang": "en",
   "published": "2026-12-08T11:39:46Z",
   "source": "The Hacker News",
+  "summary_pt": "A The Hacker News destaca cinco incidentes de ataques baseados em IA em 2026, nos quais agentes automatizados escanearam aplicações, exploraram vulnerabilidades e auxiliaram no roubo de dados.",
   "title": "5 AI Attacks of 2026: What to Test on Your Website Now",
+  "title_pt": "5 Ataques de IA em 2026: O que Testar em Seu Site Agora",
   "url": "https://thehackernews.com/2026/12/5-ai-attacks-of-2026-what-to-test-on.html"
  },
  {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "patch",
   "cluster": "56e86a91b08b2654",
   "cves": [],
   "excerpt": "The US Cybersecurity and Infrastructure Security Agency (CISA) ordered government agencies on Monday to mitigate an actively exploited Exchange Server flaw. [...]",
@@ -3916,7 +3929,9 @@
   "lang": "en",
   "published": "2026-12-08T11:35:20Z",
   "source": "BleepingComputer",
+  "summary_pt": "A CISA exigiu que todas as agências governamentais dos EUA corrijam até quinta‑feira a vulnerabilidade do Microsoft Exchange Server que já está sendo explorada ativamente.",
   "title": "CISA orders feds to mitigate exploited Exchange flaw by Thursday",
+  "title_pt": "CISA ordena que agências federais mitiguem falha do Exchange explorada até quinta-feira",
   "url": "https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-mitigate-exploited-exchange-flaw-by-thursday"
  },
  {
@@ -3939,6 +3954,9 @@
   "url": "https://thehackernews.com/2026/12/linux-issues-2300-cve-notices-in-2.html"
  },
  {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "outro",
   "cluster": "439a51da5f28dadd",
   "cves": [],
   "excerpt": "LG Energy Solution, which supplies major automakers such as Tesla and General Motors, said in proactively took systems offline after detecting an “external cyberattack”. The post South Korean Battery Maker LG Energy Solution Resumes Production Following Cyberattack appeared…",
@@ -3947,10 +3965,15 @@
   "lang": "en",
   "published": "2026-12-08T10:50:20Z",
   "source": "SecurityWeek",
+  "summary_pt": "A LG Energy Solution, fornecedora de baterias para montadoras como Tesla e GM, interrompeu seus sistemas após detectar um ataque externo e agora retomou a produção.",
   "title": "South Korean Battery Maker LG Energy Solution Resumes Production Following Cyberattack",
+  "title_pt": "Fabricante Sul-Coreano de Baterias LG Energy Solution Retoma Produção Após Ciberataque",
   "url": "https://www.securityweek.com/south-korean-battery-maker-lg-energy-solution-resumes-production-following-cyberattack"
  },
  {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "patch",
   "cluster": "7fdfd15714b31317",
   "cves": [],
   "excerpt": "Google has previewed the next major iteration of Android, outlining changes for contactless payments and a Rust-based PNG codec in its Skia 2D graphics library. One of the most significant upgrades coming to Android 18 is the introduction of protections against near-field…",
@@ -3959,10 +3982,15 @@
   "lang": "en",
   "published": "2026-12-08T10:49:13Z",
   "source": "The Hacker News",
+  "summary_pt": "O Google apresentou a versão beta do Android 18, incluindo defesa contra ataques de relé NFC e um novo codec PNG escrito em Rust na biblioteca Skia.",
   "title": "Google Releases Android 18 Beta 1 With NFC Relay Attack Protections and Rust PNG Codec",
+  "title_pt": "Google lança Android 18 Beta 1 com proteções contra ataques de relé NFC e codec PNG em Rust",
   "url": "https://thehackernews.com/2026/12/google-releases-android-18-beta-1-with.html"
  },
  {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "vulnerabilidade",
   "cluster": "63a1306f02510b3a",
   "cves": [],
   "excerpt": "A server-side template injection bug allowed the researcher to execute code and potentially access internal Google services. The post Researcher Earns $75,000 for Google.com Vulnerability appeared first on SecurityWeek .",
@@ -3971,10 +3999,15 @@
   "lang": "en",
   "published": "2026-12-08T10:40:24Z",
   "source": "SecurityWeek",
+  "summary_pt": "Um pesquisador descobriu uma falha de injeção de modelo de servidor que permitia execução de código e acesso a serviços internos do Google, recebendo US$ 75 mil como recompensa.",
   "title": "Researcher Earns $75,000 for Google.com Vulnerability",
+  "title_pt": "Pesquisador ganha US$ 75.000 por vulnerabilidade no Google.com",
   "url": "https://www.securityweek.com/researcher-earns-75000-for-google-com-vulnerability"
  },
  {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "vazamento",
   "cluster": "fa9790d8472128eb",
   "cves": [],
   "excerpt": "Two hacking groups have claimed the theft of more than 987,000 employee and partner records from the company. The post Nestle Investigating Potential Cyberattack as Hackers Claim Data Theft appeared first on SecurityWeek .",
@@ -3983,10 +4016,15 @@
   "lang": "en",
   "published": "2026-12-08T10:30:19Z",
   "source": "SecurityWeek",
+  "summary_pt": "Dois grupos de hackers afirmam ter roubado mais de 987 mil registros de funcionários e parceiros da Nestlé, que está investigando se houve um ciberataque.",
   "title": "Nestle Investigating Potential Cyberattack as Hackers Claim Data Theft",
+  "title_pt": "Nestlé investiga possível ciberataque após grupos de hackers alegarem roubo de dados",
   "url": "https://www.securityweek.com/nestle-investigating-potential-cyberattack-as-hackers-claim-data-theft"
  },
  {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "vazamento",
   "cluster": "092250344a31ec18",
   "cves": [],
   "excerpt": "Australia Post has disclosed a data breach after attackers stole the data of 5 million customers and 335,000 current and former employees. [...]",
@@ -3995,10 +4033,15 @@
   "lang": "en",
   "published": "2026-12-08T09:57:06Z",
   "source": "BleepingComputer",
+  "summary_pt": "A Australia Post confirmou que invasores obtiveram dados de 5 milhões de clientes e 335 mil atuais ou ex‑funcionários, configurando um grande vazamento de informações.",
   "title": "Australia Post discloses data breach affecting 5 million customers",
+  "title_pt": "Australia Post divulga violação de dados que afetou 5 milhões de clientes",
   "url": "https://www.bleepingcomputer.com/news/security/australia-post-discloses-data-breach-affecting-5-million-customers"
  },
  {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "vulnerabilidade",
   "cluster": "70d03caf778b3247",
   "cves": [],
   "excerpt": "HashiCorp has restricted new software releases and advised users to temporarily avoid automated upgrades of Terraform, Vault, and its other products. The move follows an attack late last week in which the infrastructure software maker's own automation accounts were used to run…",
@@ -4007,10 +4050,15 @@
   "lang": "en",
   "published": "2026-12-08T08:48:17Z",
   "source": "The Hacker News",
+  "summary_pt": "A HashiCorp limitou novos lançamentos e recomendou que os usuários evitem atualizações automáticas do Terraform, Vault e demais produtos depois que contas de automação foram comprometidas em um ataque de CI.",
   "title": "HashiCorp Urges Users to Pause Automated Terraform and Vault Upgrades After CI Attack",
+  "title_pt": "HashiCorp pede que usuários pausem atualizações automáticas do Terraform e Vault após ataque em CI",
   "url": "https://thehackernews.com/2026/12/hashicorp-urges-users-to-pause.html"
  },
  {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "vazamento",
   "cluster": "17a3ddf2e4a3df68",
   "cves": [],
   "excerpt": "Retail giant Woolworths, which operates Australia's largest supermarket chain, has shut down its website and online shopping after a new security breach. [...]",
@@ -4019,10 +4067,15 @@
   "lang": "en",
   "published": "2026-12-08T08:38:40Z",
   "source": "BleepingComputer",
+  "summary_pt": "A rede de supermercados Woolworths, da Austrália, desativou seu site e a plataforma de compras online em resposta a um novo incidente de segurança.",
   "title": "Woolworths shuts down website, online shopping after new breach",
+  "title_pt": "Woolworths fecha site e compras online após novo vazamento",
   "url": "https://www.bleepingcomputer.com/news/security/woolworths-shuts-down-website-online-shopping-after-new-breach"
  },
  {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "phishing",
   "cluster": "63908ac8f9c0d2af",
   "cves": [],
   "excerpt": "Meta-owned WhatsApp has begun to roll out Scam Alert, an optional feature that warns users when they receive a message from someone that's likely a scam. Scam Alert \"warns you when a message from someone you don't know might be a scam,\" WhatsApp said in a blog post. \"Scam Alert…",
@@ -4031,7 +4084,9 @@
   "lang": "en",
   "published": "2026-12-08T07:44:42Z",
   "source": "The Hacker News",
+  "summary_pt": "O WhatsApp introduziu o recurso opcional Scam Alert, que avisa usuários sobre mensagens suspeitas de golpe sem comprometer a criptografia de ponta a ponta.",
   "title": "WhatsApp Rolls Out On-Device Scam Detection With End-to-End Encryption Preserved",
+  "title_pt": "WhatsApp lança detecção de golpes no dispositivo mantendo criptografia de ponta a ponta",
   "url": "https://thehackernews.com/2026/12/whatsapp-rolls-out-on-device-scam.html"
  },
  {
