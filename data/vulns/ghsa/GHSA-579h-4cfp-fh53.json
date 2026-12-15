@@ -1,0 +1,69 @@
+{
+ "affected": [],
+ "aliases": [],
+ "cvss": [
+  {
+   "assigner": "GitHub (GHSA)",
+   "baseScore": 7.5,
+   "severity": null,
+   "type": "Secondary",
+   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:N",
+   "version": "3.1"
+  }
+ ],
+ "cwe": [
+  "CWE-639"
+ ],
+ "description_official": "### Impact\nAn unauthenticated caller could delete or modify a document in any table by ID. Convex IDs can't be guessed, but are often available within apps that query data.\n\n### Patches\nUpgrading to v0.0.96 closes the attack vector with no further changes required.\n\n### Workarounds\nIf unable to upgrade, replace the `store` export in `convex/auth.ts` with a wrapper that checks IDs before calling the library. This requires `convex` 1.17 or later.\n\n```ts\n// convex/auth.ts\nimport { convexAuth } from \"@convex-dev/auth/server\";\nimport { v } from \"convex/values\";\nimport { internal } from \"./_generated/api\";\nimport { internalMutation } from \"./_generated/server\";\n\nexport const { auth, signIn, signOut, store: authStore, isAuthenticated } =\n  convexAuth({\n    // your existing config\n  });\n\nexport const store = internalMutation({\n  args: { args: v.any() },\n  handler: async (ctx, { args }): Promise<any> => {\n    if (args.type === \"refreshSession\") {\n      const [refreshTokenId, sessionId] = args.refreshToken.split(\"|\");\n      if (\n        ctx.db.normalizeId(\"authRefreshTokens\", refreshTokenId) === null ||\n        ctx.db.normalizeId(\"authSessions\", sessionId) === null\n      ) {\n        return null;\n      }\n    }\n    if (\n      args.type === \"verifierSignature\" &&\n      ctx.db.normalizeId(\"authVerifiers\", args.verifier) === null\n    ) {\n      throw new Error(\"Invalid verifier\");\n    }\n    return await ctx.runMutation(internal.auth.authStore, { args });\n  },\n});\n```\n\nAfter upgrading to v0.0.96, delete the wrapper and export the library's `store` under the name `store`.",
+ "exploitation": {
+  "publicExploit": false
+ },
+ "ghsa_severity": "HIGH",
+ "id": "GHSA-579h-4cfp-fh53",
+ "lastModified": "2026-12-14T16:11:22Z",
+ "packages": [
+  {
+   "ecosystem": "npm",
+   "name": "@convex-dev/auth",
+   "patched": "0.0.96",
+   "vulnerable": "< 0.0.96"
+  }
+ ],
+ "published": "2026-12-14T16:11:20Z",
+ "references": [
+  {
+   "kind": "analysis",
+   "tags": [],
+   "url": "https://github.com/get-convex/convex-auth/security/advisories/GHSA-579h-4cfp-fh53"
+  },
+  {
+   "kind": "analysis",
+   "tags": [],
+   "url": "https://github.com/convex/convex-auth/pull/665"
+  },
+  {
+   "kind": "analysis",
+   "tags": [],
+   "url": "https://github.com/convex/convex-auth/commit/d2c2b827064405be7fadd7cba4245cdc1cfca4f2"
+  },
+  {
+   "kind": "analysis",
+   "tags": [],
+   "url": "https://github.com/convex/convex-auth/releases/tag/v0.0.96"
+  },
+  {
+   "kind": "analysis",
+   "tags": [],
+   "url": "https://github.com/advisories/GHSA-579h-4cfp-fh53"
+  }
+ ],
+ "sources": [
+  {
+   "kind": "official",
+   "license": "CC-BY-4.0",
+   "name": "GitHub Advisory Database",
+   "url": "https://github.com/advisories/GHSA-579h-4cfp-fh53"
+  }
+ ],
+ "title": "convex-dev/auth: Unauthorized cross-table document modification via caller-controlled IDs"
+}

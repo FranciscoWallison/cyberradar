@@ -20,7 +20,7 @@
  },
  "ghsa_severity": "MEDIUM",
  "id": "GHSA-x8xr-mj9x-6h7w",
- "lastModified": "2026-11-25T15:32:18Z",
+ "lastModified": "2026-12-15T00:32:00Z",
  "packages": [
   {
    "ecosystem": "pip",
@@ -60,6 +60,11 @@
    "kind": "analysis",
    "tags": [],
    "url": "https://access.redhat.com/errata/RHSA-2026:103423"
+  },
+  {
+   "kind": "analysis",
+   "tags": [],
+   "url": "https://access.redhat.com/errata/RHSA-2026:114368"
   },
   {
    "kind": "analysis",
