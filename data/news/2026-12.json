@@ -2,6 +2,57 @@
  {
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
+  "category": "patch",
+  "cluster": "c0dbc5fe73d050b9",
+  "cves": [],
+  "excerpt": "Microsoft is rolling out emergency hotpatch updates to address Windows startup failures on devices with KB5135659, KB5143587, or KB5143900 December 2026 hotpatch updates installed. [...]",
+  "id": "c0dbc5fe73d050b9",
+  "kind": "news",
+  "lang": "en",
+  "published": "2026-12-15T08:47:51Z",
+  "source": "BleepingComputer",
+  "summary_pt": "Microsoft está distribuindo atualizações de hotpatch de emergência para corrigir falhas de inicialização em dispositivos Windows que instalaram as atualizações KB5135659, KB5143587 ou KB5143900 em dezembro de 2026.",
+  "title": "Microsoft pushes emergency hotpatch for Windows startup issues",
+  "title_pt": "Microsoft lança hotpatch de emergência para problemas de inicialização do Windows",
+  "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-out-of-band-hotpatch-to-fix-windows-startup-issues"
+ },
+ {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "outro",
+  "cluster": "a2a94a64afb2ca3a",
+  "cves": [],
+  "excerpt": "Israeli youngsters are conscripted into the Israel Defense Forces for a period of 32 months. Alon Noy stayed for around 150 months. The post Hacker Conversations: Alon Noy – Growing Generations of Hackers for Israel appeared first on SecurityWeek .",
+  "id": "a2a94a64afb2ca3a",
+  "kind": "news",
+  "lang": "en",
+  "published": "2026-12-15T07:56:38Z",
+  "source": "SecurityWeek",
+  "summary_pt": "O artigo apresenta Alon Noy discutindo como jovens israelenses são recrutados e treinados para atuar como hackers em apoio às forças de defesa do país.",
+  "title": "Hacker Conversations: Alon Noy – Growing Generations of Hackers for Israel",
+  "title_pt": "Conversas com Hackers: Alon Noy – Formando Gerações de Hackers para Israel",
+  "url": "https://www.securityweek.com/hacker-conversations-alon-noy-growing-generations-of-hackers-for-israel"
+ },
+ {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "vazamento",
+  "cluster": "e3895e5aba4edb7e",
+  "cves": [],
+  "excerpt": "US retail bookstore chain giant Barnes & Noble has warned customers that their data was exposed after hackers breached one of its service providers. [...]",
+  "id": "10191d5734cea8cb",
+  "kind": "news",
+  "lang": "en",
+  "published": "2026-12-15T07:29:12Z",
+  "source": "BleepingComputer",
+  "summary_pt": "Barnes & Noble informou que hackers invadiram um de seus provedores de serviços, expondo dados pessoais de clientes.",
+  "title": "Barnes & Noble discloses data breach exposing customer info",
+  "title_pt": "Barnes & Noble divulga violação de dados expondo informações de clientes",
+  "url": "https://www.bleepingcomputer.com/news/security/barnes-and-noble-discloses-data-breach-exposing-customer-info"
+ },
+ {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
   "category": "supply-chain",
   "cluster": "476bc72df5865c96",
   "cves": [],
@@ -378,6 +429,9 @@
   "url": "https://thehackernews.com/2026/12/your-cicd-pipeline-has-production.html"
  },
  {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "vulnerabilidade",
   "cluster": "edbbfffb654d799a",
   "cves": [],
   "excerpt": "A Chinese-speaking actor likely leveraged Artex to plant webshells as ransomware groups started exploiting NemesIIS. The post US Government Servers Hacked via NemesIIS Flaw in AI-Driven Attacks appeared first on SecurityWeek .",
@@ -386,10 +440,15 @@
   "lang": "en",
   "published": "2026-12-14T11:03:06Z",
   "source": "SecurityWeek",
+  "summary_pt": "Um ator de língua chinesa teria usado a ferramenta Artex para inserir webshells, aproveitando a vulnerabilidade NemesIIS que está sendo explorada por grupos de ransomware.",
   "title": "US Government Servers Hacked via NemesIIS Flaw in AI-Driven Attacks",
+  "title_pt": "Servidores do Governo dos EUA hackeados via falha NemesIIS em ataques impulsionados por IA",
   "url": "https://www.securityweek.com/us-government-servers-hacked-via-nemesiis-flaw-in-ai-driven-attacks"
  },
  {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "apt-espionagem",
   "cluster": "2c45fb349bf91aba",
   "cves": [],
   "excerpt": "The British government did not give details of the attack but said it had only a limited impact and did not threaten the energy supply. The post British Leader Says Russia was Behind a Cyberattack on the UK Energy Sector in June appeared first on SecurityWeek .",
@@ -398,10 +457,15 @@
   "lang": "en",
   "published": "2026-12-14T11:00:00Z",
   "source": "SecurityWeek",
+  "summary_pt": "O governo britânico declarou que a Rússia foi responsável por um ataque cibernético ao setor energético do Reino Unido em junho, embora o impacto tenha sido limitado e não tenha ameaçado o fornecimento de energia.",
   "title": "British Leader Says Russia was Behind a Cyberattack on the UK Energy Sector in June",
+  "title_pt": "Líder britânico afirma que a Rússia esteve por trás de ciberataque ao setor de energia do Reino Unido em junho",
   "url": "https://www.securityweek.com/british-leader-says-russia-was-behind-a-cyberattack-on-the-uk-energy-sector-in-june"
  },
  {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "malware",
   "cluster": "d9c9bfbd9f1d3bdd",
   "cves": [],
   "excerpt": "Some official Windows installers and in-app updates for Mailbird Next, the rebuilt version of the Mailbird email client, were modified to include malware, the company said over the weekend. The malware gave a potential attacker a way into an affected computer, and the company…",
@@ -410,10 +474,15 @@
   "lang": "en",
   "published": "2026-12-14T10:59:08Z",
   "source": "The Hacker News",
+  "summary_pt": "Instaladores oficiais e atualizações dentro do aplicativo Mailbird Next para Windows foram modificados para incluir malware que permite acesso remoto ao computador afetado.",
   "title": "Malware Found in Official Mailbird Email Client Installers and In-App Updates for Windows",
+  "title_pt": "Malware encontrado em instaladores oficiais do cliente de e‑mail Mailbird e atualizações dentro do aplicativo para Windows",
   "url": "https://thehackernews.com/2026/12/malware-found-in-official-mailbird.html"
  },
  {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "vazamento",
   "cluster": "02681837f8b1459b",
   "cves": [],
   "excerpt": "Accounting and consulting giant Deloitte is notifying employees that attackers accessed their payroll records and personal information in September. [...]",
@@ -422,7 +491,9 @@
   "lang": "en",
   "published": "2026-12-14T10:40:07Z",
   "source": "BleepingComputer",
+  "summary_pt": "Deloitte notificou seus funcionários de que invasores acessaram registros de folha de pagamento e informações pessoais em setembro.",
   "title": "Deloitte discloses data breach affecting employee payroll info",
+  "title_pt": "Deloitte divulga violação de dados que afeta informações de folha de pagamento de funcionários",
   "url": "https://www.bleepingcomputer.com/news/security/deloitte-discloses-data-breach-affecting-employee-payroll-info"
  },
  {
@@ -446,6 +517,9 @@
   "url": "https://thehackernews.com/2026/12/etherscan-says-attackers-exploited.html"
  },
  {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "politica-regulacao",
   "cluster": "7adcdbc751aa4494",
   "cves": [],
   "excerpt": "The Indian government has ordered major instant messaging apps like WhatsApp, Telegram, and Signal to allow new accounts to be created only with SIM binding starting January 1, 2027. \"Effective 1 January 2027, the app providers are required to create new user accounts only with…",
@@ -454,10 +528,15 @@
   "lang": "en",
   "published": "2026-12-14T09:28:23Z",
   "source": "The Hacker News",
+  "summary_pt": "O governo indiano exigiu que novos usuários de WhatsApp, Telegram e Signal criem contas vinculadas ao número de telefone da SIM a partir de 1º de janeiro de 2027.",
   "title": "India Orders WhatsApp, Telegram, and Signal to Bind Accounts to SIMs From January 2027",
+  "title_pt": "Índia ordena que WhatsApp, Telegram e Signal vinculem contas a SIMs a partir de janeiro de 2027",
   "url": "https://thehackernews.com/2026/12/india-orders-whatsapp-telegram-and.html"
  },
  {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "politica-regulacao",
   "cluster": "4ff1d91e066e6ce4",
   "cves": [],
   "excerpt": "Trump’s memo directs his administration to use advanced AI tools to shore up their own cybersecurity. The post Trump Orders Federal Cybersecurity Review as AI-Fueled Attacks Hit States appeared first on SecurityWeek .",
@@ -466,10 +545,15 @@
   "lang": "en",
   "published": "2026-12-14T09:26:25Z",
   "source": "SecurityWeek",
+  "summary_pt": "O memorando de Trump instrui a administração a usar ferramentas avançadas de IA para reforçar a cibersegurança, em resposta ao aumento de ataques baseados em IA contra estados.",
   "title": "Trump Orders Federal Cybersecurity Review as AI-Fueled Attacks Hit States",
+  "title_pt": "Trump ordena revisão de cibersegurança federal enquanto ataques alimentados por IA atingem estados",
   "url": "https://www.securityweek.com/trump-orders-federal-cybersecurity-review-as-ai-fueled-attacks-hit-states"
  },
  {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "vazamento",
   "cluster": "398a52abb88e0fc2",
   "cves": [],
   "excerpt": "A breach at payment provider APEXX Global alone has impacted more than 575,000 customers of three European airlines. The post Five European Airlines Disclose Customer Data Breaches appeared first on SecurityWeek .",
@@ -478,10 +562,15 @@
   "lang": "en",
   "published": "2026-12-14T09:02:47Z",
   "source": "SecurityWeek",
+  "summary_pt": "Um vazamento no provedor de pagamentos APEXX Global afetou mais de 575 mil clientes de três companhias aéreas, levando cinco empresas a anunciar incidentes de exposição de dados.",
   "title": "Five European Airlines Disclose Customer Data Breaches",
+  "title_pt": "Cinco companhias aéreas europeias divulgam vazamentos de dados de clientes",
   "url": "https://www.securityweek.com/five-european-airlines-disclose-customer-data-breaches"
  },
  {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "patch",
   "cluster": "bbb5f9d765aee032",
   "cves": [],
   "excerpt": "Microsoft has released emergency updates to resolve a known issue that causes Bluetooth hands-free calling issues after installing this month's Windows 11 KB5135566 security update. [...]",
@@ -490,7 +579,9 @@
   "lang": "en",
   "published": "2026-12-14T08:44:29Z",
   "source": "BleepingComputer",
+  "summary_pt": "A Microsoft disponibilizou atualizações de emergência para corrigir falhas de chamadas em modo viva‑fonte Bluetooth introduzidas pela atualização de segurança KB5135566 do Windows 11.",
   "title": "Microsoft releases emergency fix for Windows Bluetooth issues",
+  "title_pt": "Microsoft lança correção emergencial para problemas de Bluetooth no Windows",
   "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-emergency-fix-for-windows-bluetooth-issues"
  },
  {
@@ -513,6 +604,9 @@
   "url": "https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html"
  },
  {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "vulnerabilidade",
   "cluster": "61c2d53483995818",
   "cves": [],
   "excerpt": "Mitel has released an updated version of a hardening script to assist customers with reducing their exposure following the disclosure of security flaws in MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI) that it said are being actively exploited. \"Partners and…",
@@ -521,7 +615,9 @@
   "lang": "en",
   "published": "2026-12-14T07:48:35Z",
   "source": "The Hacker News",
+  "summary_pt": "A Mitel lançou uma versão atualizada de script de hardening para ajudar clientes a reduzir a exposição a vulnerabilidades em MiCollab e MiVoice Business Solution Virtual Instance que já estão sendo exploradas, enquanto aguarda os patches oficiais.",
   "title": "Mitel Issues Revised MiCollab Hardening Script for Actively Exploited Flaws Ahead of Patches",
+  "title_pt": "Mitel publica script de endurecimento revisado para MiCollab diante de falhas ativamente exploradas antes dos patches",
   "url": "https://thehackernews.com/2026/12/mitel-issues-revised-micollab-hardening.html"
  },
  {
@@ -7642,7 +7738,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "32213a0307af4ca8",
+  "cluster": "c68839ac8168621a",
   "cves": [],
   "excerpt": "Canada's federal government took its New Export Controls Online (NEXCOL) system offline after hackers breached it using AI-powered tools. [...]",
   "id": "c68839ac8168621a",
