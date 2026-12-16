@@ -1,5 +1,213 @@
 [
  {
+  "cluster": "1d7447936065563e",
+  "cves": [],
+  "excerpt": "For the last twelve months, I’ve worried that I was overestimating how fast this would change. Every time I looked back, I’d underestimated it. I hope I’m not making that mistake again right now. Every single person and company I’ve talked to with frontier access is staring at a…",
+  "id": "1d7447936065563e",
+  "kind": "news",
+  "lang": "en",
+  "published": "2026-12-16T11:46:04Z",
+  "source": "The Hacker News",
+  "title": "Rebuild the planet",
+  "url": "https://thehackernews.com/2026/12/rebuild-planet.html"
+ },
+ {
+  "cluster": "fe58e5470bc03202",
+  "cves": [],
+  "excerpt": "Three major US insurers revealed intrusions this week, with MetLife and Athene reporting data exposure and Allstate blaming AI. The post Cyberattack Wave Hits US Insurers as MetLife, Athene, Allstate Disclose Incidents appeared first on SecurityWeek .",
+  "id": "fe58e5470bc03202",
+  "kind": "news",
+  "lang": "en",
+  "published": "2026-12-16T11:31:30Z",
+  "source": "SecurityWeek",
+  "title": "Cyberattack Wave Hits US Insurers as MetLife, Athene, Allstate Disclose Incidents",
+  "url": "https://www.securityweek.com/cyberattack-wave-hits-us-insurers-as-metlife-athene-allstate-come-forward"
+ },
+ {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "patch",
+  "cluster": "060ccb7239dabcea",
+  "cves": [
+   "CVE-2026-151084"
+  ],
+  "excerpt": "GitLab has released security updates for Community Edition (CE) and Enterprise Edition (EE) to address a critical flaw in the Image::ExifTool library that could be exploited to execute arbitrary Perl code. The vulnerability, tracked as CVE-2026-151084, affects Image::ExifTool…",
+  "id": "060ccb7239dabcea",
+  "kind": "news",
+  "lang": "en",
+  "published": "2026-12-16T11:24:34Z",
+  "source": "The Hacker News",
+  "summary_pt": "A GitLab lançou atualizações de segurança para as edições Community e Enterprise que corrigem uma falha crítica na biblioteca Image::ExifTool, a qual permitia a execução arbitrária de código Perl via imagens manipuladas.",
+  "title": "GitLab Patches Critical ExifTool Flaw That Could Enable Code Execution via Crafted Images",
+  "title_pt": "GitLab corrige falha crítica no ExifTool que poderia permitir execução de código por meio de imagens manipuladas",
+  "url": "https://thehackernews.com/2026/12/gitlab-patches-critical-exiftool-flaw.html"
+ },
+ {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "vulnerabilidade",
+  "cluster": "f6332e48a957833f",
+  "cves": [
+   "CVE-2026-120017"
+  ],
+  "excerpt": "CVE-2026-120017 is a missing authentication bug that could allow unauthenticated attackers to fully compromise vulnerable systems. The post Max-Severity SAP NetWeaver Vulnerability Exploited in Attacks appeared first on SecurityWeek .",
+  "id": "b990871493d30b90",
+  "kind": "news",
+  "lang": "en",
+  "published": "2026-12-16T11:18:31Z",
+  "source": "SecurityWeek",
+  "summary_pt": "A vulnerabilidade CVE‑2026‑120017, que omite autenticação, permite que atacantes não autenticados comprometam totalmente sistemas SAP NetWeaver vulneráveis, sendo já explorada em ataques.",
+  "title": "Max-Severity SAP NetWeaver Vulnerability Exploited in Attacks",
+  "title_pt": "Vulnerabilidade de máxima gravidade no SAP NetWeaver explorada em ataques",
+  "url": "https://www.securityweek.com/max-severity-sap-netweaver-vulnerability-exploited-in-attacks"
+ },
+ {
+  "cluster": "5850cdd72a581f80",
+  "cves": [],
+  "excerpt": "The cyberattacks across the country hit several states’ unemployment insurance portals. The post Governors of Missouri and Virginia Announce Actions Over Cyberattacks on Unemployment Systems appeared first on SecurityWeek .",
+  "id": "5850cdd72a581f80",
+  "kind": "news",
+  "lang": "en",
+  "published": "2026-12-16T11:08:31Z",
+  "source": "SecurityWeek",
+  "title": "Governors of Missouri and Virginia Announce Actions Over Cyberattacks on Unemployment Systems",
+  "url": "https://www.securityweek.com/governors-of-missouri-and-virginia-announce-actions-over-cyberattacks-on-unemployment-systems"
+ },
+ {
+  "cluster": "c3b7aac3aa796e20",
+  "cves": [],
+  "excerpt": "Microsoft has resolved a known issue that caused Windows Hello sign-in problems after installing the December 2026 Windows security updates. [...]",
+  "id": "afd732399c1ceb74",
+  "kind": "news",
+  "lang": "en",
+  "published": "2026-12-16T10:54:04Z",
+  "source": "BleepingComputer",
+  "title": "Microsoft fixes Windows Hello issues caused by December updates",
+  "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-windows-hello-issues-caused-by-december-updates"
+ },
+ {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "vulnerabilidade",
+  "cluster": "f6332e48a957833f",
+  "cves": [
+   "CVE-2026-120017"
+  ],
+  "excerpt": "Threat actors are actively exploiting a now-patched, maximum-severity security flaw impacting the SAP NetWeaver AS ABAP and ABAP Platform, according to Onapsis. The vulnerability in question is CVE-2026-120017 (CVSS score: 10.0), which relates to a case of missing authentication…",
+  "id": "f6332e48a957833f",
+  "kind": "news",
+  "lang": "en",
+  "published": "2026-12-16T10:24:02Z",
+  "source": "The Hacker News",
+  "summary_pt": "Hackers estão explorando ativamente a falha corrigida CVE‑2026‑120017, classificada com CVSS 10.0, no SAP NetWeaver AS ABAP e na plataforma ABAP, visando contas privilegiadas.",
+  "title": "Hackers Exploit CVSS 10.0 SAP NetWeaver Flaw to Target Privileged Accounts",
+  "title_pt": "Hackers exploram falha no SAP NetWeaver com CVSS 10.0 para atingir contas privilegiadas",
+  "url": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-sap-netweaver.html"
+ },
+ {
+  "cluster": "efd3ada1f234a996",
+  "cves": [],
+  "excerpt": "Allstate Corporation, one of the largest property and casualty insurers in the United States, blamed service disruptions that began in mid-November on \"artificial intelligence-driven cyberattacks.\" [...]",
+  "id": "efd3ada1f234a996",
+  "kind": "news",
+  "lang": "en",
+  "published": "2026-12-16T09:34:00Z",
+  "source": "BleepingComputer",
+  "title": "Allstate blames service disruptions on AI-driven cyberattacks",
+  "url": "https://www.bleepingcomputer.com/news/security/allstate-blames-service-disruptions-on-ai-driven-cyberattacks"
+ },
+ {
+  "cluster": "ae296b3534318fac",
+  "cves": [],
+  "excerpt": "The critical vulnerability allows remote, unauthenticated attackers to execute arbitrary commands. The post CISA Urges Immediate Patching of OnlyOffice Flaw Exploited as Zero-Day appeared first on SecurityWeek .",
+  "id": "ae296b3534318fac",
+  "kind": "news",
+  "lang": "en",
+  "published": "2026-12-16T09:30:43Z",
+  "source": "SecurityWeek",
+  "title": "CISA Urges Immediate Patching of OnlyOffice Flaw Exploited as Zero-Day",
+  "url": "https://www.securityweek.com/cisa-urges-immediate-patching-of-onlyoffice-flaw-exploited-as-zero-day"
+ },
+ {
+  "cluster": "cb1f02828cd5bd75",
+  "cves": [],
+  "excerpt": "Ransomware gangs are now actively exploiting a VMware Tools authentication bypass flaw, the US Cybersecurity and Infrastructure Security Agency (CISA) warned on Tuesday. [...]",
+  "id": "cb1f02828cd5bd75",
+  "kind": "news",
+  "lang": "en",
+  "published": "2026-12-16T08:29:14Z",
+  "source": "BleepingComputer",
+  "title": "CISA: Ransomware gangs now exploiting VMware auth bypass flaw",
+  "url": "https://www.bleepingcomputer.com/news/security/cisa-vmware-auth-bypass-flaw-now-exploited-in-ransomware-attacks"
+ },
+ {
+  "cluster": "4cb11ce00bb42993",
+  "cves": [],
+  "excerpt": "A threat actor cloned public PoC code and started exploiting the bug on November 29, five days after public disclosure. The post Critical VMware vCenter Flaw Exploited in AI-Assisted Attack appeared first on SecurityWeek .",
+  "id": "cc99bdc33a0989be",
+  "kind": "news",
+  "lang": "en",
+  "published": "2026-12-16T08:18:44Z",
+  "source": "SecurityWeek",
+  "title": "Critical VMware vCenter Flaw Exploited in AI-Assisted Attack",
+  "url": "https://www.securityweek.com/critical-vmware-vcenter-flaw-exploited-in-ai-assisted-attack"
+ },
+ {
+  "cluster": "9c67d80e58381750",
+  "cves": [],
+  "excerpt": "MetLife, one of the world's largest financial services companies, confirmed Tuesday that it was forced to take some of its systems offline after a breach of its US group benefits portals. [...]",
+  "id": "9c67d80e58381750",
+  "kind": "news",
+  "lang": "en",
+  "published": "2026-12-16T07:19:18Z",
+  "source": "BleepingComputer",
+  "title": "Insurance giant MetLife discloses breach of groups benefits portals",
+  "url": "https://www.bleepingcomputer.com/news/security/insurance-giant-metlife-discloses-breach-of-groups-benefits-portals"
+ },
+ {
+  "cluster": "a2a123c48734bd40",
+  "cves": [],
+  "excerpt": "A newly identified Iran-aligned threat group has been observed targeting an Israeli company with military ties using a Rust-based Unified Extensible Firmware Interface (UEFI) wiper called RandReaper with an aim to render systems inoperable. According to ESET, the target of the…",
+  "id": "a2a123c48734bd40",
+  "kind": "news",
+  "lang": "en",
+  "published": "2026-12-16T07:14:09Z",
+  "source": "The Hacker News",
+  "title": "New RandReaper UEFI Wiper Targets Israeli Defense-Linked Firm to Destroy Disk Data",
+  "url": "https://thehackernews.com/2026/12/new-randreaper-uefi-wiper-targets.html"
+ },
+ {
+  "cluster": "c4289faf79d08915",
+  "cves": [],
+  "excerpt": "A flaw in Oracle Database allows an attacker to run operating-system commands on the server that hosts it, with network access to the database but no account on the database. Oracle fixed the flaw yesterday in its monthly security update, and Xint, the security firm that…",
+  "id": "c4289faf79d08915",
+  "kind": "news",
+  "lang": "en",
+  "published": "2026-12-16T06:26:32Z",
+  "source": "The Hacker News",
+  "title": "24-Year-Old Oracle24Shell Database Flaw Lets Attackers Run Server Commands Without a Login",
+  "url": "https://thehackernews.com/2026/12/24-year-old-oracle24shell-database-flaw.html"
+ },
+ {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "vulnerabilidade",
+  "cluster": "4cb11ce00bb42993",
+  "cves": [
+   "CVE-2026-123903"
+  ],
+  "excerpt": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Tuesday added two critical security flaws impacting VMware vCenter and ONLYOFFICE Workspace to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The vulnerabilities are…",
+  "id": "60487b18e1191178",
+  "kind": "news",
+  "lang": "en",
+  "published": "2026-12-16T05:46:48Z",
+  "source": "The Hacker News",
+  "summary_pt": "A CISA incluiu no catálogo KEV duas falhas críticas que afetam o VMware vCenter e o ONLYOFFICE Workspace, confirmando que já estão sendo exploradas em ataques reais.",
+  "title": "CISA Flags Critical VMware vCenter and ONLYOFFICE Flaws Exploited in Real-World Attacks",
+  "title_pt": "CISA sinaliza falhas críticas no VMware vCenter e ONLYOFFICE exploradas em ataques reais",
+  "url": "https://thehackernews.com/2026/12/cisa-flags-critical-vmware-vcenter-and.html"
+ },
+ {
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
@@ -76,6 +284,9 @@
   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141770"
  },
  {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "vulnerabilidade",
   "cluster": "cc0e8ba3fbf777d5",
   "cves": [
    "CVE-2026-141765"
@@ -86,10 +297,15 @@
   "lang": "en",
   "published": "2026-12-16T05:35:15Z",
   "source": "Microsoft Security Response Center",
+  "summary_pt": "Foi divulgada a existência da vulnerabilidade de uso após liberação de memória identificada como CVE‑2026‑141765 no Chromium.",
   "title": "Chromium CVE-2026-141765: Use after free",
+  "title_pt": "Chromium CVE-2026-141765: uso após liberação de memória",
   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141765"
  },
  {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "vulnerabilidade",
   "cluster": "cc0e8ba3fbf777d5",
   "cves": [
    "CVE-2026-141752"
@@ -100,10 +316,15 @@
   "lang": "en",
   "published": "2026-12-16T05:35:09Z",
   "source": "Microsoft Security Response Center",
+  "summary_pt": "Foi divulgada a existência da vulnerabilidade de uso após liberação de memória identificada como CVE‑2026‑141752 no Chromium.",
   "title": "Chromium CVE-2026-141752: Use after free",
+  "title_pt": "Chromium CVE-2026-141752: uso após liberação de memória",
   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141752"
  },
  {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "vulnerabilidade",
   "cluster": "cc0e8ba3fbf777d5",
   "cves": [
    "CVE-2026-141724"
@@ -114,10 +335,15 @@
   "lang": "en",
   "published": "2026-12-16T05:35:02Z",
   "source": "Microsoft Security Response Center",
+  "summary_pt": "Foi divulgada a existência da vulnerabilidade de uso após liberação de memória identificada como CVE‑2026‑141724 no Chromium.",
   "title": "Chromium CVE-2026-141724: Use after free",
+  "title_pt": "Chromium CVE-2026-141724: uso após liberação de memória",
   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141724"
  },
  {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "vulnerabilidade",
   "cluster": "cc0e8ba3fbf777d5",
   "cves": [
    "CVE-2026-141717"
@@ -128,10 +354,15 @@
   "lang": "en",
   "published": "2026-12-16T05:34:54Z",
   "source": "Microsoft Security Response Center",
+  "summary_pt": "Foi divulgada a existência da vulnerabilidade de uso após liberação de memória identificada como CVE‑2026‑141717 no Chromium.",
   "title": "Chromium CVE-2026-141717: Use after free",
+  "title_pt": "Chromium CVE-2026-141717: uso após liberação de memória",
   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141717"
  },
  {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "vulnerabilidade",
   "cluster": "cc0e8ba3fbf777d5",
   "cves": [
    "CVE-2026-141685"
@@ -142,10 +373,15 @@
   "lang": "en",
   "published": "2026-12-16T05:34:48Z",
   "source": "Microsoft Security Response Center",
+  "summary_pt": "Foi publicada informação sobre a vulnerabilidade de uso após liberação (use‑after‑free) no Chromium, identificada como CVE‑2026‑141685.",
   "title": "Chromium CVE-2026-141685: Use after free",
+  "title_pt": "Chromium CVE-2026-141685: Uso após liberação",
   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141685"
  },
  {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "vulnerabilidade",
   "cluster": "cc0e8ba3fbf777d5",
   "cves": [
    "CVE-2026-141683"
@@ -156,8 +392,22 @@
   "lang": "en",
   "published": "2026-12-16T05:34:43Z",
   "source": "Microsoft Security Response Center",
+  "summary_pt": "Foi publicada informação sobre a vulnerabilidade de uso após liberação (use‑after‑free) no Chromium, identificada como CVE‑2026‑141683.",
   "title": "Chromium CVE-2026-141683: Use after free",
+  "title_pt": "Chromium CVE-2026-141683: Uso após liberação",
   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141683"
+ },
+ {
+  "cluster": "54c34293906ccea5",
+  "cves": [],
+  "excerpt": "The recent proliferation of easy to use AI-based cyberattack platforms has unleashed a torrent of data breaches and tech outages across corporate America and the U.S. government in recent weeks. Security experts warn these attack platforms help to streamline and speed up…",
+  "id": "54c34293906ccea5",
+  "kind": "news",
+  "lang": "en",
+  "published": "2026-12-16T03:00:29Z",
+  "source": "Krebs on Security",
+  "title": "AI Attack Tools are Making Margin Calls on Tech Debt",
+  "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt"
  },
  {
   "cluster": "73a16a05118eaec8",
@@ -232,6 +482,18 @@
   "url": "https://www.bleepingcomputer.com/news/security/hostile-harbor-phishing-kit-hijacks-microsoft-365-accounts-in-seconds"
  },
  {
+  "cluster": "0d6e65a4141c6e60",
+  "cves": [],
+  "excerpt": "A phishing kit called Hostile Harbor has been used to automate more than 2,800 Microsoft 365 account takeovers across 265 organizations, establishing persistent access in just 18 seconds. [...]",
+  "id": "2ee7f48a6c110bba",
+  "kind": "news",
+  "lang": "en",
+  "published": "2026-12-15T16:18:25Z",
+  "source": "BleepingComputer",
+  "title": "Phishing kit hijacks 2,800 Microsoft 365 accounts in automated attacks",
+  "url": "https://www.bleepingcomputer.com/news/security/phishing-kit-hijacks-2-800-microsoft-365-accounts-in-automated-attacks"
+ },
+ {
   "cluster": "53894a3d6465ef29",
   "cves": [],
   "excerpt": "Signatures generated by unidentified signing software carried a hidden pattern that allowed researchers to work out 678 Bitcoin Taproot private keys, according to a study dated late last week. Those keys held about 102.83 BTC in August, and each key alone is sufficient to move…",
@@ -256,6 +518,9 @@
   "url": "https://www.bleepingcomputer.com/news/security/trend-micro-discloses-data-breach-after-nemesiis-attacks"
  },
  {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "vulnerabilidade",
   "cluster": "527cac592748a889",
   "cves": [
    "CVE-2026-142720"
@@ -266,10 +531,15 @@
   "lang": "en",
   "published": "2026-12-15T16:00:00Z",
   "source": "Microsoft Security Response Center",
+  "summary_pt": "Foi atualizada uma confirmação de que há uma vulnerabilidade de bypass de recurso de segurança no serviço Windows Workstation, catalogada como CVE‑2026‑142720; a mudança é apenas informativa.",
   "title": "CVE-2026-142720 Windows Workstation Service Security Feature Bypass Vulnerability",
+  "title_pt": "CVE-2026-142720: Bypass de recurso de segurança no serviço Windows Workstation",
   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142720"
  },
  {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "vulnerabilidade",
   "cluster": "8863a98ba0098325",
   "cves": [
    "CVE-2026-147965"
@@ -280,10 +550,15 @@
   "lang": "en",
   "published": "2026-12-15T16:00:00Z",
   "source": "Microsoft Security Response Center",
+  "summary_pt": "Foi relatado que o Chromium possui uma escrita fora dos limites em Tint no Google Chrome para Windows (CVE‑2026‑147965) e que o Microsoft Edge, baseado em Chromium, já incorpora a correção.",
   "title": "Chromium CVE-2026-147965: Out of bounds write in Tint in Google Chrome on on Windows",
+  "title_pt": "Chromium CVE-2026-147965: Escrita fora dos limites em Tint no Google Chrome para Windows",
   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147965"
  },
  {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "vulnerabilidade",
   "cluster": "3c81ec9b2c748e20",
   "cves": [
    "CVE-2026-147917"
@@ -294,10 +569,15 @@
   "lang": "en",
   "published": "2026-12-15T16:00:00Z",
   "source": "Microsoft Security Response Center",
+  "summary_pt": "Foi divulgado que o Chromium tem uma vulnerabilidade de delegado confuso na rede (CVE‑2026‑147917) e que o Microsoft Edge, que usa Chromium, já inclui a correção correspondente.",
   "title": "Chromium CVE-2026-147917: Confused deputy in Network in Google Chrome",
+  "title_pt": "Chromium CVE-2026-147917: Deputado confuso na rede no Google Chrome",
   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147917"
  },
  {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "vulnerabilidade",
   "cluster": "7c84e943338eae41",
   "cves": [
    "CVE-2026-147852"
@@ -308,10 +588,15 @@
   "lang": "en",
   "published": "2026-12-15T16:00:00Z",
   "source": "Microsoft Security Response Center",
+  "summary_pt": "Foi anunciada uma vulnerabilidade de validação inadequada de entrada no FileSystem do Google Chrome (CVE‑2026‑147852), já corrigida nas versões do Chromium usadas pelo Microsoft Edge.",
   "title": "Chromium CVE-2026-147852: Improper input validation in FileSystem in Google Chrome",
+  "title_pt": "Chromium CVE-2026-147852: Validação inadequada de entrada no FileSystem no Google Chrome",
   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147852"
  },
  {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "vulnerabilidade",
   "cluster": "6928464c0054a19f",
   "cves": [
    "CVE-2026-147988"
@@ -322,10 +607,15 @@
   "lang": "en",
   "published": "2026-12-15T16:00:00Z",
   "source": "Microsoft Security Response Center",
+  "summary_pt": "Foi publicada a existência de um problema de segurança na área de trabalho do Google Chrome (CVE‑2026‑147988), com o Microsoft Edge incorporando a correção ao usar o Chromium.",
   "title": "Chromium CVE-2026-147988: Security issue in Desktop in Google Chrome",
+  "title_pt": "Chromium CVE-2026-147988: Problema de segurança na área de trabalho no Google Chrome",
   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147988"
  },
  {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "vulnerabilidade",
   "cluster": "cf88aa79e1b52269",
   "cves": [
    "CVE-2026-147918"
@@ -336,10 +626,15 @@
   "lang": "en",
   "published": "2026-12-15T16:00:00Z",
   "source": "Microsoft Security Response Center",
+  "summary_pt": "Foi divulgada uma vulnerabilidade de representação incorreta da interface de usuário no navegador do Google Chrome (CVE‑2026‑147918), já mitigada nas versões do Chromium adotadas pelo Microsoft Edge.",
   "title": "Chromium CVE-2026-147918: UI misrepresentation in Browser in Google Chrome",
+  "title_pt": "Chromium CVE-2026-147918: Representação incorreta da UI no navegador do Google Chrome",
   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147918"
  },
  {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "vulnerabilidade",
   "cluster": "adf092b553b90ee1",
   "cves": [
    "CVE-2026-147990"
@@ -350,10 +645,15 @@
   "lang": "en",
   "published": "2026-12-15T16:00:00Z",
   "source": "Microsoft Security Response Center",
+  "summary_pt": "A CVE‑2026‑147990 permite que funcionalidades Enterprise do Chrome sejam executadas sem a devida autorização; o Microsoft Edge, baseado em Chromium, já inclui a correção.",
   "title": "Chromium CVE-2026-147990: Missing authorization in Enterprise in Google Chrome",
+  "title_pt": "Chromium CVE-2026-147990: Falta de autorização no Enterprise no Google Chrome",
   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147990"
  },
  {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "vulnerabilidade",
   "cluster": "adf092b553b90ee1",
   "cves": [
    "CVE-2026-147853"
@@ -364,10 +664,15 @@
   "lang": "en",
   "published": "2026-12-15T16:00:00Z",
   "source": "Microsoft Security Response Center",
+  "summary_pt": "A CVE‑2026‑147853 trata de uma autorização incorreta no recurso Paint do Chrome, vulnerabilidade já mitigada nas versões do Edge que utilizam Chromium.",
   "title": "Chromium CVE-2026-147853: Incorrect authorization in Paint in Google Chrome",
+  "title_pt": "Chromium CVE-2026-147853: Autorização incorreta no Paint no Google Chrome",
   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147853"
  },
  {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "vulnerabilidade",
   "cluster": "a79cbb2d21c2906c",
   "cves": [
    "CVE-2026-148060"
@@ -378,10 +683,15 @@
   "lang": "en",
   "published": "2026-12-15T16:00:00Z",
   "source": "Microsoft Security Response Center",
+  "summary_pt": "A CVE‑2026‑148060 descreve uma falha de confusão de tipos no motor V8 do Chrome, corrigida nas atualizações do Chromium adotadas pelo Edge.",
   "title": "Chromium CVE-2026-148060: Type confusion in V8 in Google Chrome",
+  "title_pt": "Chromium CVE-2026-148060: Confusão de tipos no V8 no Google Chrome",
   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-148060"
  },
  {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "vulnerabilidade",
   "cluster": "7c84e943338eae41",
   "cves": [
    "CVE-2026-147991"
@@ -392,10 +702,15 @@
   "lang": "en",
   "published": "2026-12-15T16:00:00Z",
   "source": "Microsoft Security Response Center",
+  "summary_pt": "A CVE‑2026‑147991 aponta falhas na validação de dados no módulo Sync do Chrome, vulnerabilidade que já foi sanada nas versões do Edge baseadas em Chromium.",
   "title": "Chromium CVE-2026-147991: Improper input validation in Sync in Google Chrome",
+  "title_pt": "Chromium CVE-2026-147991: Validação de entrada inadequada no Sync no Google Chrome",
   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147991"
  },
  {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "vulnerabilidade",
   "cluster": "7c84e943338eae41",
   "cves": [
    "CVE-2026-147919"
@@ -406,10 +721,15 @@
   "lang": "en",
   "published": "2026-12-15T16:00:00Z",
   "source": "Microsoft Security Response Center",
+  "summary_pt": "A CVE‑2026‑147919 revela problemas de validação ao salvar arquivos no Drive via Chrome; o Edge incorpora a correção ao atualizar seu Chromium interno.",
   "title": "Chromium CVE-2026-147919: Improper input validation in Save to Drive in Google Chrome",
+  "title_pt": "Chromium CVE-2026-147919: Validação de entrada inadequada no Save to Drive no Google Chrome",
   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147919"
  },
  {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "vulnerabilidade",
   "cluster": "7c84e943338eae41",
   "cves": [
    "CVE-2026-147854"
@@ -420,10 +740,15 @@
   "lang": "en",
   "published": "2026-12-15T16:00:00Z",
   "source": "Microsoft Security Response Center",
+  "summary_pt": "A CVE‑2026‑147854 indica falhas de validação de entrada no componente de navegação do Chrome, já corrigidas nas versões do Edge que utilizam o Chromium atualizado.",
   "title": "Chromium CVE-2026-147854: Improper input validation in Navigation in Google Chrome",
+  "title_pt": "Chromium CVE-2026-147854: Validação de entrada inadequada na Navegação no Google Chrome",
   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147854"
  },
  {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "vulnerabilidade",
   "cluster": "adf092b553b90ee1",
   "cves": [
    "CVE-2026-148061"
@@ -434,10 +759,15 @@
   "lang": "en",
   "published": "2026-12-15T16:00:00Z",
   "source": "Microsoft Security Response Center",
+  "summary_pt": "A CVE‑2026‑148061 permite que Workers do Chrome operem sem a devida autorização; a correção está presente nas builds do Edge baseadas em Chromium.",
   "title": "Chromium CVE-2026-148061: Improper authorization in Workers in Google Chrome",
+  "title_pt": "Chromium CVE-2026-148061: Autorização inadequada em Workers no Google Chrome",
   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-148061"
  },
  {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "vulnerabilidade",
   "cluster": "adf092b553b90ee1",
   "cves": [
    "CVE-2026-147993"
@@ -448,7 +778,9 @@
   "lang": "en",
   "published": "2026-12-15T16:00:00Z",
   "source": "Microsoft Security Response Center",
+  "summary_pt": "A CVE‑2026‑147993 trata da ausência de verificação de autorização em autenticação web (passkeys e chaves de segurança) no Chrome, vulnerabilidade já mitigada no Edge que incorpora o Chromium corrigido.",
   "title": "Chromium CVE-2026-147993: Missing authorization in Web Authentication (Passkeys & Security Keys) in Google Chrome",
+  "title_pt": "Chromium CVE-2026-147993: Falta de autorização em Web Authentication (Passkeys & Security Keys) no Google Chrome",
   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147993"
  },
  {
@@ -2330,7 +2662,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vazamento",
-  "cluster": "092250344a31ec18",
+  "cluster": "fc92308284c5902f",
   "cves": [],
   "excerpt": "With nearly 11 million people affected, the incident ranks among the largest data breaches disclosed in 2026. The post Avant Data Breach Impacts Close to 11 Million People appeared first on SecurityWeek .",
   "id": "bb6442c8551b53fa",
@@ -2451,7 +2783,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "outro",
-  "cluster": "6cf55435c0d0b425",
+  "cluster": "c3b7aac3aa796e20",
   "cves": [],
   "excerpt": "Microsoft is working to resolve a known issue that prevents some customers from signing in to their accounts using Windows Hello after installing the December KB5135566 security update. [...]",
   "id": "8312c799c9d3b160",
@@ -3682,7 +4014,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "patch",
-  "cluster": "6cf55435c0d0b425",
+  "cluster": "c3b7aac3aa796e20",
   "cves": [],
   "excerpt": "Microsoft has confirmed that this month's Windows 11 KB5135566 security update is causing Bluetooth issues that prevent users from making calls using hands-free devices. [...]",
   "id": "6cf55435c0d0b425",
@@ -4106,7 +4438,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vazamento",
-  "cluster": "092250344a31ec18",
+  "cluster": "fc92308284c5902f",
   "cves": [],
   "excerpt": "The hackers accessed personal, contact, and employment information, but no banking or credit card details. The post Australia Post Data Breach Impacts 5.3 Million People appeared first on SecurityWeek .",
   "id": "cf66541f06970e0f",
@@ -5813,7 +6145,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vazamento",
-  "cluster": "092250344a31ec18",
+  "cluster": "fc92308284c5902f",
   "cves": [],
   "excerpt": "Australia Post has disclosed a data breach after attackers stole the data of 5 million customers and 335,000 current and former employees. [...]",
   "id": "66e45b108d3df6ff",
@@ -7538,7 +7870,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vazamento",
-  "cluster": "092250344a31ec18",
+  "cluster": "fc92308284c5902f",
   "cves": [],
   "excerpt": "Woolworths Group, the largest supermarket chain in Australia and New Zealand, said today that attackers accessed a customer database containing the personal information of 14 million Australians. [...]",
   "id": "22d9284f36ddf391",
@@ -8321,7 +8653,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vazamento",
-  "cluster": "092250344a31ec18",
+  "cluster": "fc92308284c5902f",
   "cves": [],
   "excerpt": "Independent broker-dealer and investment adviser Osaic Wealth is notifying customers about a security breach that exposed sensitive personal information. [...]",
   "id": "fc92308284c5902f",
@@ -8355,7 +8687,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "malware",
-  "cluster": "b2659a44053d01c8",
+  "cluster": "fb83346b4abe235d",
   "cves": [],
   "excerpt": "A newly discovered Android remote access trojan (RAT) called TZRat can livestream everything displayed on a device without triggering a sharing prompt or showing an indicator in the status bar. [...]",
   "id": "fb83346b4abe235d",
