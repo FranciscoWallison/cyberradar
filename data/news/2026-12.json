@@ -2,6 +2,1161 @@
  {
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
+  "category": "vulnerabilidade",
+  "cluster": "adf092b553b90ee1",
+  "cves": [
+   "CVE-2026-148062"
+  ],
+  "excerpt": "Information published.",
+  "id": "f8f03401cca2acfe",
+  "kind": "vendor",
+  "lang": "en",
+  "published": "2026-12-16T05:39:30Z",
+  "source": "Microsoft Security Response Center",
+  "summary_pt": "Vulnerabilidade no Chromium (CVE‑2026‑148062) relacionada à falta de autorização, conforme divulgado pelo Microsoft Security Response Center.",
+  "title": "Chromium CVE-2026-148062: Missing authorization",
+  "title_pt": "Chromium CVE-2026-148062: Falta de autorização",
+  "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-148062"
+ },
+ {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "vulnerabilidade",
+  "cluster": "cc0e8ba3fbf777d5",
+  "cves": [
+   "CVE-2026-141875"
+  ],
+  "excerpt": "Information published.",
+  "id": "16d0ebc48081f52a",
+  "kind": "vendor",
+  "lang": "en",
+  "published": "2026-12-16T05:35:34Z",
+  "source": "Microsoft Security Response Center",
+  "summary_pt": "Vulnerabilidade de uso após liberação de memória (use‑after‑free) no Chromium (CVE‑2026‑141875) divulgada pelo Microsoft Security Response Center.",
+  "title": "Chromium CVE-2026-141875: Use after free",
+  "title_pt": "Chromium CVE-2026-141875: Use after free",
+  "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141875"
+ },
+ {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "vulnerabilidade",
+  "cluster": "cc0e8ba3fbf777d5",
+  "cves": [
+   "CVE-2026-141830"
+  ],
+  "excerpt": "Information published.",
+  "id": "ca0e3c43cd22ce6d",
+  "kind": "vendor",
+  "lang": "en",
+  "published": "2026-12-16T05:35:28Z",
+  "source": "Microsoft Security Response Center",
+  "summary_pt": "Vulnerabilidade de uso após liberação de memória (use‑after‑free) no Chromium (CVE‑2026‑141830) divulgada pelo Microsoft Security Response Center.",
+  "title": "Chromium CVE-2026-141830: Use after free",
+  "title_pt": "Chromium CVE-2026-141830: Use after free",
+  "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141830"
+ },
+ {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "vulnerabilidade",
+  "cluster": "a8058394b4e1cbdd",
+  "cves": [
+   "CVE-2026-141770"
+  ],
+  "excerpt": "Information published.",
+  "id": "a8058394b4e1cbdd",
+  "kind": "vendor",
+  "lang": "en",
+  "published": "2026-12-16T05:35:23Z",
+  "source": "Microsoft Security Response Center",
+  "summary_pt": "Vulnerabilidade no Chromium (CVE‑2026‑141770) de execução concorrente com recurso compartilhado e sincronização incorreta, conforme publicação do Microsoft Security Response Center.",
+  "title": "Chromium CVE-2026-141770: Concurrent execution using shared resource with improper synchronization",
+  "title_pt": "Chromium CVE-2026-141770: Execução concorrente usando recurso compartilhado com sincronização inadequada",
+  "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141770"
+ },
+ {
+  "cluster": "cc0e8ba3fbf777d5",
+  "cves": [
+   "CVE-2026-141765"
+  ],
+  "excerpt": "Information published.",
+  "id": "9ead5d5de6c7e73d",
+  "kind": "vendor",
+  "lang": "en",
+  "published": "2026-12-16T05:35:15Z",
+  "source": "Microsoft Security Response Center",
+  "title": "Chromium CVE-2026-141765: Use after free",
+  "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141765"
+ },
+ {
+  "cluster": "cc0e8ba3fbf777d5",
+  "cves": [
+   "CVE-2026-141752"
+  ],
+  "excerpt": "Information published.",
+  "id": "5a87253e9aadf123",
+  "kind": "vendor",
+  "lang": "en",
+  "published": "2026-12-16T05:35:09Z",
+  "source": "Microsoft Security Response Center",
+  "title": "Chromium CVE-2026-141752: Use after free",
+  "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141752"
+ },
+ {
+  "cluster": "cc0e8ba3fbf777d5",
+  "cves": [
+   "CVE-2026-141724"
+  ],
+  "excerpt": "Information published.",
+  "id": "337dab7bef088928",
+  "kind": "vendor",
+  "lang": "en",
+  "published": "2026-12-16T05:35:02Z",
+  "source": "Microsoft Security Response Center",
+  "title": "Chromium CVE-2026-141724: Use after free",
+  "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141724"
+ },
+ {
+  "cluster": "cc0e8ba3fbf777d5",
+  "cves": [
+   "CVE-2026-141717"
+  ],
+  "excerpt": "Information published.",
+  "id": "a0c9fe32a6fbc095",
+  "kind": "vendor",
+  "lang": "en",
+  "published": "2026-12-16T05:34:54Z",
+  "source": "Microsoft Security Response Center",
+  "title": "Chromium CVE-2026-141717: Use after free",
+  "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141717"
+ },
+ {
+  "cluster": "cc0e8ba3fbf777d5",
+  "cves": [
+   "CVE-2026-141685"
+  ],
+  "excerpt": "Information published.",
+  "id": "14ff446da69b5207",
+  "kind": "vendor",
+  "lang": "en",
+  "published": "2026-12-16T05:34:48Z",
+  "source": "Microsoft Security Response Center",
+  "title": "Chromium CVE-2026-141685: Use after free",
+  "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141685"
+ },
+ {
+  "cluster": "cc0e8ba3fbf777d5",
+  "cves": [
+   "CVE-2026-141683"
+  ],
+  "excerpt": "Information published.",
+  "id": "b959fe214c152dce",
+  "kind": "vendor",
+  "lang": "en",
+  "published": "2026-12-16T05:34:43Z",
+  "source": "Microsoft Security Response Center",
+  "title": "Chromium CVE-2026-141683: Use after free",
+  "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141683"
+ },
+ {
+  "cluster": "73a16a05118eaec8",
+  "cves": [],
+  "excerpt": "Spanish payment processor Redsys disclosed that attackers breached part of its e-commerce payment gateway, reportedly exposing data for 500,000 payment cards. [...]",
+  "id": "73a16a05118eaec8",
+  "kind": "news",
+  "lang": "en",
+  "published": "2026-12-15T20:53:52Z",
+  "source": "BleepingComputer",
+  "title": "Hackers breach Redsys payment gateway, 500,000 credit cards exposed",
+  "url": "https://www.bleepingcomputer.com/news/security/hackers-breach-redsys-payment-gateway-500-000-credit-cards-exposed"
+ },
+ {
+  "cluster": "bcf8c83f3ddda0cb",
+  "cves": [],
+  "excerpt": "Hundreds of organizations have been affected by a supply-chain attack that compromised the update infrastructure for SerDia, software used to diagnose DEUTZ engines, and delivered information-stealing malware. [...]",
+  "id": "bcf8c83f3ddda0cb",
+  "kind": "news",
+  "lang": "en",
+  "published": "2026-12-15T20:00:03Z",
+  "source": "BleepingComputer",
+  "title": "AI-powered attack hijacked DEUTZ SerDia updates to push infostealer",
+  "url": "https://www.bleepingcomputer.com/news/security/ai-powered-attack-hijacked-deutz-serdia-updates-to-push-infostealer"
+ },
+ {
+  "cluster": "c6de8a5e9db38b1c",
+  "cves": [],
+  "excerpt": "Doppel’s platform protects companies and individuals from AI impersonation, deception, phishing, and fraud. The post Doppel Hits $1.25 Billion Valuation With $150 Million Series D Round appeared first on SecurityWeek .",
+  "id": "baab140c9e507398",
+  "kind": "news",
+  "lang": "en",
+  "published": "2026-12-15T17:26:33Z",
+  "source": "SecurityWeek",
+  "title": "Doppel Hits $1.25 Billion Valuation With $150 Million Series D Round",
+  "url": "https://www.securityweek.com/doppel-hits-1-25-billion-valuation-with-150-million-series-d-round"
+ },
+ {
+  "cluster": "74423ff2d19d0c5e",
+  "cves": [],
+  "excerpt": "The company plans to expand its sales, channel, and customer success teams and to enter new markets worldwide. The post Aurascape Raises $55 Million in Series B Funding appeared first on SecurityWeek .",
+  "id": "74423ff2d19d0c5e",
+  "kind": "news",
+  "lang": "en",
+  "published": "2026-12-15T16:32:56Z",
+  "source": "SecurityWeek",
+  "title": "Aurascape Raises $55 Million in Series B Funding",
+  "url": "https://www.securityweek.com/aurascape-raises-55-million-in-series-b-funding"
+ },
+ {
+  "cluster": "4697d64897f313be",
+  "cves": [],
+  "excerpt": "Cybersecurity researchers have identified a software supply chain attack targeting the \"bex-co/bex\" repository to exfiltrate secrets through GitHub Actions build logs. The malicious commits made to the repository \"plant credential-harvesting hooks in four continuous integration…",
+  "id": "4697d64897f313be",
+  "kind": "news",
+  "lang": "en",
+  "published": "2026-12-15T16:22:43Z",
+  "source": "The Hacker News",
+  "title": "Bex Supply Chain Attack Dumps Production Secrets Into Public GitHub Actions Logs",
+  "url": "https://thehackernews.com/2026/12/bex-supply-chain-attack-dumps.html"
+ },
+ {
+  "cluster": "0d6e65a4141c6e60",
+  "cves": [],
+  "excerpt": "A phishing kit called Hostile Harbor has been used to automate more than 2,800 Microsoft 365 account takeovers across 265 organizations, establishing persistent access in just 18 seconds. [...]",
+  "id": "0d6e65a4141c6e60",
+  "kind": "news",
+  "lang": "en",
+  "published": "2026-12-15T16:18:25Z",
+  "source": "BleepingComputer",
+  "title": "Phishing kit hijacks 2,800 Microsoft 365 accounts in automated attacks",
+  "url": "https://www.bleepingcomputer.com/news/security/hostile-harbor-phishing-kit-hijacks-microsoft-365-accounts-in-seconds"
+ },
+ {
+  "cluster": "53894a3d6465ef29",
+  "cves": [],
+  "excerpt": "Signatures generated by unidentified signing software carried a hidden pattern that allowed researchers to work out 678 Bitcoin Taproot private keys, according to a study dated late last week. Those keys held about 102.83 BTC in August, and each key alone is sufficient to move…",
+  "id": "53894a3d6465ef29",
+  "kind": "news",
+  "lang": "en",
+  "published": "2026-12-15T16:10:25Z",
+  "source": "The Hacker News",
+  "title": "Flawed Signatures Let Researchers Recover 678 Bitcoin Taproot Private Keys That Held 103 BTC",
+  "url": "https://thehackernews.com/2026/12/flawed-signatures-let-researchers.html"
+ },
+ {
+  "cluster": "655bfc70b96795ee",
+  "cves": [],
+  "excerpt": "Cybersecurity company Trend Micro warns it suffered a data breach after threat actors exploited the widely targeted Microsoft IIS NemesIIS vulnerability to steal customer information, including partner portal credentials. [...]",
+  "id": "655bfc70b96795ee",
+  "kind": "news",
+  "lang": "en",
+  "published": "2026-12-15T16:00:30Z",
+  "source": "BleepingComputer",
+  "title": "Trend Micro discloses data breach after NemesIIS attacks",
+  "url": "https://www.bleepingcomputer.com/news/security/trend-micro-discloses-data-breach-after-nemesiis-attacks"
+ },
+ {
+  "cluster": "527cac592748a889",
+  "cves": [
+   "CVE-2026-142720"
+  ],
+  "excerpt": "Updated an acknowledgement. This is an informational change only.",
+  "id": "527cac592748a889",
+  "kind": "vendor",
+  "lang": "en",
+  "published": "2026-12-15T16:00:00Z",
+  "source": "Microsoft Security Response Center",
+  "title": "CVE-2026-142720 Windows Workstation Service Security Feature Bypass Vulnerability",
+  "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142720"
+ },
+ {
+  "cluster": "8863a98ba0098325",
+  "cves": [
+   "CVE-2026-147965"
+  ],
+  "excerpt": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+  "id": "8863a98ba0098325",
+  "kind": "vendor",
+  "lang": "en",
+  "published": "2026-12-15T16:00:00Z",
+  "source": "Microsoft Security Response Center",
+  "title": "Chromium CVE-2026-147965: Out of bounds write in Tint in Google Chrome on on Windows",
+  "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147965"
+ },
+ {
+  "cluster": "3c81ec9b2c748e20",
+  "cves": [
+   "CVE-2026-147917"
+  ],
+  "excerpt": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+  "id": "3c81ec9b2c748e20",
+  "kind": "vendor",
+  "lang": "en",
+  "published": "2026-12-15T16:00:00Z",
+  "source": "Microsoft Security Response Center",
+  "title": "Chromium CVE-2026-147917: Confused deputy in Network in Google Chrome",
+  "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147917"
+ },
+ {
+  "cluster": "7c84e943338eae41",
+  "cves": [
+   "CVE-2026-147852"
+  ],
+  "excerpt": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+  "id": "7c84e943338eae41",
+  "kind": "vendor",
+  "lang": "en",
+  "published": "2026-12-15T16:00:00Z",
+  "source": "Microsoft Security Response Center",
+  "title": "Chromium CVE-2026-147852: Improper input validation in FileSystem in Google Chrome",
+  "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147852"
+ },
+ {
+  "cluster": "6928464c0054a19f",
+  "cves": [
+   "CVE-2026-147988"
+  ],
+  "excerpt": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+  "id": "6928464c0054a19f",
+  "kind": "vendor",
+  "lang": "en",
+  "published": "2026-12-15T16:00:00Z",
+  "source": "Microsoft Security Response Center",
+  "title": "Chromium CVE-2026-147988: Security issue in Desktop in Google Chrome",
+  "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147988"
+ },
+ {
+  "cluster": "cf88aa79e1b52269",
+  "cves": [
+   "CVE-2026-147918"
+  ],
+  "excerpt": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+  "id": "cf88aa79e1b52269",
+  "kind": "vendor",
+  "lang": "en",
+  "published": "2026-12-15T16:00:00Z",
+  "source": "Microsoft Security Response Center",
+  "title": "Chromium CVE-2026-147918: UI misrepresentation in Browser in Google Chrome",
+  "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147918"
+ },
+ {
+  "cluster": "adf092b553b90ee1",
+  "cves": [
+   "CVE-2026-147990"
+  ],
+  "excerpt": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+  "id": "adf092b553b90ee1",
+  "kind": "vendor",
+  "lang": "en",
+  "published": "2026-12-15T16:00:00Z",
+  "source": "Microsoft Security Response Center",
+  "title": "Chromium CVE-2026-147990: Missing authorization in Enterprise in Google Chrome",
+  "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147990"
+ },
+ {
+  "cluster": "adf092b553b90ee1",
+  "cves": [
+   "CVE-2026-147853"
+  ],
+  "excerpt": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+  "id": "8d16bf83ff43eea0",
+  "kind": "vendor",
+  "lang": "en",
+  "published": "2026-12-15T16:00:00Z",
+  "source": "Microsoft Security Response Center",
+  "title": "Chromium CVE-2026-147853: Incorrect authorization in Paint in Google Chrome",
+  "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147853"
+ },
+ {
+  "cluster": "a79cbb2d21c2906c",
+  "cves": [
+   "CVE-2026-148060"
+  ],
+  "excerpt": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+  "id": "edee48ccee9a1fcc",
+  "kind": "vendor",
+  "lang": "en",
+  "published": "2026-12-15T16:00:00Z",
+  "source": "Microsoft Security Response Center",
+  "title": "Chromium CVE-2026-148060: Type confusion in V8 in Google Chrome",
+  "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-148060"
+ },
+ {
+  "cluster": "7c84e943338eae41",
+  "cves": [
+   "CVE-2026-147991"
+  ],
+  "excerpt": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+  "id": "f3b7ec65f0707d23",
+  "kind": "vendor",
+  "lang": "en",
+  "published": "2026-12-15T16:00:00Z",
+  "source": "Microsoft Security Response Center",
+  "title": "Chromium CVE-2026-147991: Improper input validation in Sync in Google Chrome",
+  "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147991"
+ },
+ {
+  "cluster": "7c84e943338eae41",
+  "cves": [
+   "CVE-2026-147919"
+  ],
+  "excerpt": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+  "id": "009c5969d233848c",
+  "kind": "vendor",
+  "lang": "en",
+  "published": "2026-12-15T16:00:00Z",
+  "source": "Microsoft Security Response Center",
+  "title": "Chromium CVE-2026-147919: Improper input validation in Save to Drive in Google Chrome",
+  "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147919"
+ },
+ {
+  "cluster": "7c84e943338eae41",
+  "cves": [
+   "CVE-2026-147854"
+  ],
+  "excerpt": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+  "id": "904586c093417194",
+  "kind": "vendor",
+  "lang": "en",
+  "published": "2026-12-15T16:00:00Z",
+  "source": "Microsoft Security Response Center",
+  "title": "Chromium CVE-2026-147854: Improper input validation in Navigation in Google Chrome",
+  "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147854"
+ },
+ {
+  "cluster": "adf092b553b90ee1",
+  "cves": [
+   "CVE-2026-148061"
+  ],
+  "excerpt": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+  "id": "de175218658ae25f",
+  "kind": "vendor",
+  "lang": "en",
+  "published": "2026-12-15T16:00:00Z",
+  "source": "Microsoft Security Response Center",
+  "title": "Chromium CVE-2026-148061: Improper authorization in Workers in Google Chrome",
+  "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-148061"
+ },
+ {
+  "cluster": "adf092b553b90ee1",
+  "cves": [
+   "CVE-2026-147993"
+  ],
+  "excerpt": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+  "id": "9084471ae0b4e9a5",
+  "kind": "vendor",
+  "lang": "en",
+  "published": "2026-12-15T16:00:00Z",
+  "source": "Microsoft Security Response Center",
+  "title": "Chromium CVE-2026-147993: Missing authorization in Web Authentication (Passkeys & Security Keys) in Google Chrome",
+  "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147993"
+ },
+ {
+  "cluster": "cc0e8ba3fbf777d5",
+  "cves": [
+   "CVE-2026-147921"
+  ],
+  "excerpt": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+  "id": "e96e49df31a318d4",
+  "kind": "vendor",
+  "lang": "en",
+  "published": "2026-12-15T16:00:00Z",
+  "source": "Microsoft Security Response Center",
+  "title": "Chromium CVE-2026-147921: Use after free in Autofill in Google Chrome",
+  "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147921"
+ },
+ {
+  "cluster": "cc0e8ba3fbf777d5",
+  "cves": [
+   "CVE-2026-147855"
+  ],
+  "excerpt": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+  "id": "c47f4fd6e851a06f",
+  "kind": "vendor",
+  "lang": "en",
+  "published": "2026-12-15T16:00:00Z",
+  "source": "Microsoft Security Response Center",
+  "title": "Chromium CVE-2026-147855: Use after free in Ozone in Google Chrome",
+  "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147855"
+ },
+ {
+  "cluster": "adf092b553b90ee1",
+  "cves": [
+   "CVE-2026-147994"
+  ],
+  "excerpt": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+  "id": "20529a95c2c1bd69",
+  "kind": "vendor",
+  "lang": "en",
+  "published": "2026-12-15T16:00:00Z",
+  "source": "Microsoft Security Response Center",
+  "title": "Chromium CVE-2026-147994: Incorrect authorization in Modularization in Google Chrome",
+  "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147994"
+ },
+ {
+  "cluster": "cc0e8ba3fbf777d5",
+  "cves": [
+   "CVE-2026-147995"
+  ],
+  "excerpt": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+  "id": "66646d743351ce8f",
+  "kind": "vendor",
+  "lang": "en",
+  "published": "2026-12-15T16:00:00Z",
+  "source": "Microsoft Security Response Center",
+  "title": "Chromium CVE-2026-147995: Use after free in PDFium in Google Chrome",
+  "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147995"
+ },
+ {
+  "cluster": "926796197b5afb60",
+  "cves": [
+   "CVE-2026-147922"
+  ],
+  "excerpt": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+  "id": "926796197b5afb60",
+  "kind": "vendor",
+  "lang": "en",
+  "published": "2026-12-15T16:00:00Z",
+  "source": "Microsoft Security Response Center",
+  "title": "Chromium CVE-2026-147922: Use of uninitialized variable in ANGLE in Google Chrome",
+  "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147922"
+ },
+ {
+  "cluster": "658cdec62f3ae750",
+  "cves": [
+   "CVE-2026-147856"
+  ],
+  "excerpt": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+  "id": "658cdec62f3ae750",
+  "kind": "vendor",
+  "lang": "en",
+  "published": "2026-12-15T16:00:00Z",
+  "source": "Microsoft Security Response Center",
+  "title": "Chromium CVE-2026-147856: Uninitialized resource in GPU in Google Chrome",
+  "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147856"
+ },
+ {
+  "cluster": "e77b64fd43265927",
+  "cves": [],
+  "excerpt": "In a new analysis with Microsoft's AI for Good Lab, Copilot Fusion used an estimated 41% less energy per attempt than the runner-up on Terminal-Bench 4.1. The post How GitHub Copilot Fusion can save energy on coding agent tasks appeared first on The GitHub Blog .",
+  "id": "e77b64fd43265927",
+  "kind": "analysis",
+  "lang": "en",
+  "published": "2026-12-15T16:00:00Z",
+  "source": "GitHub Security Lab",
+  "title": "How GitHub Copilot Fusion can save energy on coding agent tasks",
+  "url": "https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks"
+ },
+ {
+  "cluster": "652490d0d416bfdd",
+  "cves": [],
+  "excerpt": "The HCP Terraform security incident highlights the risks of cloud environments that trust external CI/CD platforms to issue credentials. Token Security explains why credential rotation alone is insufficient and how organizations can investigate, restrict, and revoke federated…",
+  "id": "652490d0d416bfdd",
+  "kind": "news",
+  "lang": "en",
+  "published": "2026-12-15T15:01:11Z",
+  "source": "BleepingComputer",
+  "title": "Cloud security: Credentials can be rotated, but trust can't",
+  "url": "https://www.bleepingcomputer.com/news/security/cloud-security-credentials-can-be-rotated-but-trust-cant"
+ },
+ {
+  "cluster": "d4fc128c885de35c",
+  "cves": [],
+  "excerpt": "Apple has reintroduced the iCloud Private Relay IP address leak bug with the latest release of iOS. The iPhone maker, on Monday, shipped iOS 27.3 with numerous security fixes, along with an improved Siri AI, a revamped Health app, and new features to Safari, including an…",
+  "id": "d4fc128c885de35c",
+  "kind": "news",
+  "lang": "en",
+  "published": "2026-12-15T14:27:17Z",
+  "source": "The Hacker News",
+  "title": "Apple iOS 27.3 Brings Back iCloud Private Relay Bug Exposing Real IP Addresses",
+  "url": "https://thehackernews.com/2026/12/apple-ios-273-brings-back-icloud.html"
+ },
+ {
+  "cluster": "3d31a0aed545bf8d",
+  "cves": [],
+  "excerpt": "The breach drew attention throughout Australia and in neighboring New Zealand because it threatened something basic: food on supermarket shelves. The post Cyberattack Leaves Shelves Empty and Halts Online Shopping at Australia’s Woolworths Grocery Stores appeared first on…",
+  "id": "3d31a0aed545bf8d",
+  "kind": "news",
+  "lang": "en",
+  "published": "2026-12-15T13:24:51Z",
+  "source": "SecurityWeek",
+  "title": "Cyberattack Leaves Shelves Empty and Halts Online Shopping at Australia’s Woolworths Grocery Stores",
+  "url": "https://www.securityweek.com/cyberattack-leaves-shelves-empty-and-halts-online-shopping-at-australias-woolworths-grocery-stores"
+ },
+ {
+  "cluster": "3535d02d6051eb08",
+  "cves": [],
+  "excerpt": "The Union sanctioned three individuals and a cyber unit within Iran’s IRGC for cyberattacks carried out on EU territory. The post EU Sanctions Iranian Hackers Over Supermarket Refrigerator Attacks appeared first on SecurityWeek .",
+  "id": "3535d02d6051eb08",
+  "kind": "news",
+  "lang": "en",
+  "published": "2026-12-15T13:19:29Z",
+  "source": "SecurityWeek",
+  "title": "EU Sanctions Iranian Hackers Over Supermarket Refrigerator Attacks",
+  "url": "https://www.securityweek.com/eu-sanctions-iranian-hackers-over-supermarket-refrigerator-attacks"
+ },
+ {
+  "cluster": "673968be7ec1487d",
+  "cves": [],
+  "excerpt": "Using an agentic offensive framework, a threat actor hacked the hosting service the company uses for SerDia updates. The post Supply Chain Attack on Engine Manufacturer Impacts Hundreds of Organizations appeared first on SecurityWeek .",
+  "id": "673968be7ec1487d",
+  "kind": "news",
+  "lang": "en",
+  "published": "2026-12-15T12:54:33Z",
+  "source": "SecurityWeek",
+  "title": "Supply Chain Attack on Engine Manufacturer Impacts Hundreds of Organizations",
+  "url": "https://www.securityweek.com/supply-chain-attack-on-engine-manufacturer-impacts-hundreds-of-organizations"
+ },
+ {
+  "cluster": "b1149635f405707a",
+  "cves": [],
+  "excerpt": "By Q4 2026, EvilTokens and Forg365 accounted for 38.8% of tracked phishing detections in ANY.RUN’s data. Loaders also overtook infostealers in the broader 2026 rankings. For SOC teams, both shifts make it more important to establish what happened after the first alert. Did…",
+  "id": "b1149635f405707a",
+  "kind": "news",
+  "lang": "en",
+  "published": "2026-12-15T12:40:00Z",
+  "source": "The Hacker News",
+  "title": "2026 Cyber Threat Trends No SOC Can Afford to Ignore in 2027",
+  "url": "https://thehackernews.com/2026/12/2026-cyber-threat-trends-no-soc-can.html"
+ },
+ {
+  "cluster": "0523098e828357b0",
+  "cves": [
+   "CVE-2026-141110"
+  ],
+  "excerpt": "An agentic threat actor is exploiting a newly patched critical security flaw impacting Citrix NetScaler Service Virtual Machine (SVM), according to Defused Cyber. The vulnerability in question is CVE-2026-141110 (CVSS score: 9.4), which allows an unauthenticated attacker to…",
+  "id": "0523098e828357b0",
+  "kind": "news",
+  "lang": "en",
+  "published": "2026-12-15T12:35:00Z",
+  "source": "The Hacker News",
+  "title": "Suspected AI Agent Exploits Critical Citrix NetScaler Flaw, Steals Configs in Six-Hour Attack",
+  "url": "https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html"
+ },
+ {
+  "cluster": "f856c57d580b5b84",
+  "cves": [],
+  "excerpt": "Most of the flaws impact macOS, including bugs that can lead to remote code execution, root access, and Gatekeeper bypasses. The post Vulnerability Exploited in Chrome Among 347 Fixed by Apple appeared first on SecurityWeek .",
+  "id": "f856c57d580b5b84",
+  "kind": "news",
+  "lang": "en",
+  "published": "2026-12-15T12:28:46Z",
+  "source": "SecurityWeek",
+  "title": "Vulnerability Exploited in Chrome Among 347 Fixed by Apple",
+  "url": "https://www.securityweek.com/vulnerability-exploited-in-chrome-among-347-fixed-by-apple"
+ },
+ {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "vulnerabilidade",
+  "cluster": "81575871d4695b36",
+  "cves": [
+   "CVE-2026-33860",
+   "CVE-2026-103861",
+   "CVE-2026-103862",
+   "CVE-2026-33859",
+   "CVE-2026-33861"
+  ],
+  "excerpt": "View CSAF Summary Polarion before V2512 is affected by multiple vulnerabilities that could allow attackers to extract data, cause denial of service or execute arbitrary code. Siemens has released a new version for Polarion V2506 and recommends to update to the latest version.…",
+  "id": "81575871d4695b36",
+  "kind": "official",
+  "lang": "en",
+  "published": "2026-12-15T12:00:00Z",
+  "source": "CISA — Cybersecurity Advisories",
+  "summary_pt": "A nova versão Polarion V2506 corrige várias vulnerabilidades que permitiam extração de dados, negação de serviço ou execução de código arbitrário.",
+  "title": "Siemens Polarion",
+  "title_pt": "Siemens Polarion",
+  "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-08"
+ },
+ {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "vulnerabilidade",
+  "cluster": "a3776969ea757f35",
+  "cves": [
+   "CVE-2026-2648",
+   "CVE-2026-4455",
+   "CVE-2026-6305",
+   "CVE-2026-6306",
+   "CVE-2026-6361"
+  ],
+  "excerpt": "View CSAF Summary COMOS is affected by multiple heap-based buffer overflows in the third-party component PDFium. An attacker could exploit these vulnerabilities to achieve arbitrary code execution by tricking a user into importing or opening a crafted PDF file. Siemens has…",
+  "id": "a3776969ea757f35",
+  "kind": "official",
+  "lang": "en",
+  "published": "2026-12-15T12:00:00Z",
+  "source": "CISA — Cybersecurity Advisories",
+  "summary_pt": "Várias vulnerabilidades de estouro de buffer em PDFium podem ser exploradas em arquivos PDF manipulados, possibilitando execução arbitrária de código no COMOS.",
+  "title": "Siemens COMOS",
+  "title_pt": "Siemens COMOS",
+  "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-07"
+ },
+ {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "vulnerabilidade",
+  "cluster": "aa5e65d6468daaa0",
+  "cves": [
+   "CVE-2026-81572",
+   "CVE-2026-81573",
+   "CVE-2026-81574",
+   "CVE-2026-81575",
+   "CVE-2026-81576"
+  ],
+  "excerpt": "View CSAF Summary WIBU Systems published information about multiple vulnerabilities and associated fix releases of CodeMeter Runtime, a product provided by WIBU Systems and used in several Siemens industrial products. Siemens has released new versions for several of the affected…",
+  "id": "aa5e65d6468daaa0",
+  "kind": "official",
+  "lang": "en",
+  "published": "2026-12-15T12:00:00Z",
+  "source": "CISA — Cybersecurity Advisories",
+  "summary_pt": "Diversas falhas foram identificadas no CodeMeter Runtime, com a Siemens disponibilizando versões atualizadas para corrigir os problemas.",
+  "title": "Siemens WIBU CodeMeter Runtime",
+  "title_pt": "Siemens WIBU CodeMeter Runtime",
+  "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-17"
+ },
+ {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "vulnerabilidade",
+  "cluster": "01960d9d113fa0fe",
+  "cves": [
+   "CVE-2026-132613"
+  ],
+  "excerpt": "View CSAF Summary Schneider Electric is aware of a vulnerability in its PowerLogic Engineering Suite (PLES) product The PowerLogic Engineering Suite (PLES) product is a configuration software for digital protection, metering and control devices, providing a unified environment…",
+  "id": "01960d9d113fa0fe",
+  "kind": "official",
+  "lang": "en",
+  "published": "2026-12-15T12:00:00Z",
+  "source": "CISA — Cybersecurity Advisories",
+  "summary_pt": "Foi detectada uma vulnerabilidade no PowerLogic Engineering Suite, software de configuração de dispositivos de proteção e medição.",
+  "title": "Schneider Electric PowerLogic Engineering Suite",
+  "title_pt": "Schneider Electric PowerLogic Engineering Suite",
+  "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-05"
+ },
+ {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "vulnerabilidade",
+  "cluster": "88270f0824c67fde",
+  "cves": [
+   "CVE-2026-98432"
+  ],
+  "excerpt": "View CSAF Summary SENTRON 7KT PAC1261 Data Manager is affected by CVE-2026-98432. The vulnerability is a use-after-free in the Linux kernel’s IPv4 TCP connection handling that could allow an unauthenticated remote attacker to cause memory corruption, a denial of service, or…",
+  "id": "88270f0824c67fde",
+  "kind": "official",
+  "lang": "en",
+  "published": "2026-12-15T12:00:00Z",
+  "source": "CISA — Cybersecurity Advisories",
+  "summary_pt": "Uma falha de uso após liberação (use‑after‑free) no kernel Linux pode ser explorada remotamente contra o Data Manager, provocando corrupção de memória ou negação de serviço.",
+  "title": "Siemens SENTRON 7KT PAC1261 Data Manager",
+  "title_pt": "Siemens SENTRON 7KT PAC1261 Data Manager",
+  "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-11"
+ },
+ {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "vulnerabilidade",
+  "cluster": "4cb11ce00bb42993",
+  "cves": [
+   "CVE-2026-123903",
+   "CVE-2026-142119"
+  ],
+  "excerpt": "CISA has added two new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-123903 Broadcom VMware vCenter Server Improper Authentication Vulnerability CVE-2026-142119 ONLYOFFICE Workspace Insufficient…",
+  "id": "4c54a2c7e8508ba1",
+  "kind": "official",
+  "lang": "en",
+  "published": "2026-12-15T12:00:00Z",
+  "source": "CISA — Cybersecurity Advisories",
+  "summary_pt": "A CISA incluiu duas vulnerabilidades já exploradas – uma de autenticação inadequada no VMware vCenter Server da Broadcom e outra de insuficiência no ONLYOFFICE Workspace – em seu catálogo KEV.",
+  "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
+  "title_pt": "CISA adiciona duas vulnerabilidades conhecidas ao catálogo",
+  "url": "https://www.cisa.gov/news-events/alerts/2026/12/15/cisa-adds-two-known-exploited-vulnerabilities-catalog"
+ },
+ {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "vulnerabilidade",
+  "cluster": "8c92ee27ddf085f6",
+  "cves": [
+   "CVE-2026-133110",
+   "CVE-2026-135681",
+   "CVE-2026-136204"
+  ],
+  "excerpt": "View CSAF Summary SIMATIC S7-1500 devices contain multiple vulnerabilities in the integrated web server that could allow remote attackers to retain unauthorized access through active sessions or perform unintended PLC variable writes through cross-site request forgery.…",
+  "id": "8c92ee27ddf085f6",
+  "kind": "official",
+  "lang": "en",
+  "published": "2026-12-15T12:00:00Z",
+  "source": "CISA — Cybersecurity Advisories",
+  "summary_pt": "Vulnerabilidades no servidor web dos PLCs SIMATIC S7‑1500 podem permitir acesso não autorizado a sessões ativas ou alterações indevidas de variáveis via CSRF.",
+  "title": "Siemens SIMATIC S7 PLCs Web Server",
+  "title_pt": "Siemens SIMATIC S7 PLCs Web Server",
+  "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-13"
+ },
+ {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "vulnerabilidade",
+  "cluster": "0e57901bc8fe5af7",
+  "cves": [
+   "CVE-2026-127148"
+  ],
+  "excerpt": "View CSAF Summary Schneider Electric is aware of a critical vulnerability CVE-2026-127148, part of the PLC2Shell research project, affecting the CODESYS Control runtime and affecting multiple Schneider Electric products. Failure to apply mitigations provided below may risk…",
+  "id": "0e57901bc8fe5af7",
+  "kind": "official",
+  "lang": "en",
+  "published": "2026-12-15T12:00:00Z",
+  "source": "CISA — Cybersecurity Advisories",
+  "summary_pt": "Uma vulnerabilidade crítica (CVE‑2026‑127148) no runtime CODESYS Control, vinculada ao projeto PLC2Shell, afeta diversos produtos Schneider Electric, exigindo mitigação imediata.",
+  "title": "Schneider Electric Modicon, PacDrive, EcoStruxure Microgrid, Battery Energy Storage System",
+  "title_pt": "Schneider Electric Modicon, PacDrive, EcoStruxure Microgrid e Sistema de Armazenamento de Energia",
+  "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-04"
+ },
+ {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "vulnerabilidade",
+  "cluster": "7f536318093d9de7",
+  "cves": [
+   "CVE-2026-111497"
+  ],
+  "excerpt": "View CSAF Summary Schneider Electric is aware of a critical vulnerability, commonly referred to as Node2Shell, Brotli2Shell, HTTP2Shell, or Broccoli2Shell, affecting the Google Brotli decompression library. This vulnerability impacts several third-party software components,…",
+  "id": "5fe26e5e9285c84f",
+  "kind": "official",
+  "lang": "en",
+  "published": "2026-12-15T12:00:00Z",
+  "source": "CISA — Cybersecurity Advisories",
+  "summary_pt": "A Schneider Electric alerta para uma vulnerabilidade crítica no decodificador Brotli do Google, conhecida como Node2Shell/Brotli2Shell, que afeta componentes de software de terceiros.",
+  "title": "Schneider Electric Google Brotli Decoder",
+  "title_pt": "Schneider Electric: Decodificador Brotli do Google",
+  "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-03"
+ },
+ {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "vulnerabilidade",
+  "cluster": "fbbeedaaf4bb02f5",
+  "cves": [
+   "CVE-2026-101197",
+   "CVE-2026-101198"
+  ],
+  "excerpt": "View CSAF Summary SCALANCE LPE9403 and LPE9423 with Firmware ≤ V5.0 contain memory corruption vulnerabilities. This could allow an unauthenticated attacker with adjacent network access to cause a denial-of-service condition. Siemens recommends mitigations for products where…",
+  "id": "fbbeedaaf4bb02f5",
+  "kind": "official",
+  "lang": "en",
+  "published": "2026-12-15T12:00:00Z",
+  "source": "CISA — Cybersecurity Advisories",
+  "summary_pt": "Firmware ≤ V5.0 dos dispositivos SCALANCE LPE9403 e LPE9423 da Siemens contém vulnerabilidades de corrupção de memória que podem permitir negação de serviço por atacante não autenticado com acesso à rede adjacente.",
+  "title": "Siemens SCALANCE LPE9403 and LPE9423",
+  "title_pt": "Siemens SCALANCE LPE9403 e LPE9423",
+  "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-10"
+ },
+ {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "vulnerabilidade",
+  "cluster": "65a4b832b6a1c938",
+  "cves": [
+   "CVE-2026-137897"
+  ],
+  "excerpt": "View CSAF Summary debsbom contains an improper checksum verification vulnerability in its download functionality that could allow an attacker to introduce modified source files without detection. Successful exploitation could compromise the integrity of downloaded source…",
+  "id": "65a4b832b6a1c938",
+  "kind": "official",
+  "lang": "en",
+  "published": "2026-12-15T12:00:00Z",
+  "source": "CISA — Cybersecurity Advisories",
+  "summary_pt": "O utilitário debsbom da Siemens apresenta falha de verificação de checksum que pode ser explorada para inserir arquivos de origem modificados sem detecção.",
+  "title": "Siemens debsbom",
+  "title_pt": "Siemens debsbom",
+  "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-18"
+ },
+ {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "vulnerabilidade",
+  "cluster": "98c33e08f7754277",
+  "cves": [
+   "CVE-2026-121004",
+   "CVE-2026-121005"
+  ],
+  "excerpt": "View CSAF Summary Siemens Tecnomatix Plant Simulation contains two file parsing vulnerabilities that could be triggered when the application reads files in the SPP format. If a user is tricked into opening a malicious file, this could cause the application to crash or lead to…",
+  "id": "98c33e08f7754277",
+  "kind": "official",
+  "lang": "en",
+  "published": "2026-12-15T12:00:00Z",
+  "source": "CISA — Cybersecurity Advisories",
+  "summary_pt": "Dois problemas de análise de arquivos no Siemens Tecnomatix Plant Simulation podem ser acionados ao abrir arquivos SPP maliciosos, podendo causar travamento ou execução de código.",
+  "title": "Siemens Tecnomatix Plant Simulation",
+  "title_pt": "Siemens Tecnomatix Plant Simulation",
+  "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-16"
+ },
+ {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "vulnerabilidade",
+  "cluster": "9e63f7f03d483c74",
+  "cves": [
+   "CVE-2026-101194",
+   "CVE-2026-101199"
+  ],
+  "excerpt": "View CSAF Summary Building X Access app contains multiple vulnerabilities related to handling of OAuth authorization. These vulnerabilities could allow attackers to obtain access tokens and potentially gain unauthorized access to affected application functionality and data.…",
+  "id": "9e63f7f03d483c74",
+  "kind": "official",
+  "lang": "en",
+  "published": "2026-12-15T12:00:00Z",
+  "source": "CISA — Cybersecurity Advisories",
+  "summary_pt": "A aplicação Building X Access da Siemens possui vulnerabilidades no tratamento de autorização OAuth que podem permitir a obtenção de tokens de acesso por atacantes.",
+  "title": "Siemens Building X Access for Android/iOS",
+  "title_pt": "Siemens Building X Access para Android/iOS",
+  "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-06"
+ },
+ {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "vulnerabilidade",
+  "cluster": "786db45c3f33c385",
+  "cves": [
+   "CVE-2026-146700"
+  ],
+  "excerpt": "View CSAF Summary Successful exploitation of this vulnerability could allow an unauthenticated remote attacker to modify the device settings. The following versions of Advance Care IP Nurse Call System are affected: IP Nurse Call System (web management interface) vers:all/*…",
+  "id": "786db45c3f33c385",
+  "kind": "official",
+  "lang": "en",
+  "published": "2026-12-15T12:00:00Z",
+  "source": "CISA — Cybersecurity Advisories",
+  "summary_pt": "Vulnerabilidade permite que atacante remoto não autenticado altere as configurações do sistema de chamada IP da Advance Care via interface web.",
+  "title": "Advance Care IP Nurse Call System",
+  "title_pt": "Advance Care IP Nurse Call System",
+  "url": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-349-01"
+ },
+ {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "vulnerabilidade",
+  "cluster": "8c92ee27ddf085f6",
+  "cves": [
+   "CVE-2026-64978",
+   "CVE-2026-64979"
+  ],
+  "excerpt": "View CSAF Summary SIMATIC S7-1500 devices contain two HTTP request smuggling vulnerabilities in the integrated web server that could allow an unauthenticated remote attacker to cause HTTP request desynchronization when the affected devices are deployed behind an intermediate…",
+  "id": "6825fd9bf9c77a4c",
+  "kind": "official",
+  "lang": "en",
+  "published": "2026-12-15T12:00:00Z",
+  "source": "CISA — Cybersecurity Advisories",
+  "summary_pt": "Os PLCs SIMATIC S7-1500 da Siemens apresentam duas vulnerabilidades de smuggling de requisições HTTP que podem ser exploradas por atacante remoto não autenticado.",
+  "title": "Siemens SIMATIC S7 PLCs Web Server",
+  "title_pt": "Siemens SIMATIC S7 PLCs – Servidor Web",
+  "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-14"
+ },
+ {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "vulnerabilidade",
+  "cluster": "98768d50f2230d74",
+  "cves": [
+   "CVE-2026-114938"
+  ],
+  "excerpt": "View CSAF Summary On November 17, 2026, the OpenJDK project released security updates addressing a critical vulnerability in the hardware-accelerated Base64 decoder in the OpenJDK HotSpot JVM, commonly referred to as \"Java4Shell\" (tracked as CVE-2026-114938). The vulnerability…",
+  "id": "bbbd8e791a18819a",
+  "kind": "official",
+  "lang": "en",
+  "published": "2026-12-15T12:00:00Z",
+  "source": "CISA — Cybersecurity Advisories",
+  "summary_pt": "Atualização do OpenJDK corrige vulnerabilidade crítica no decodificador Base64 acelerado por hardware, conhecida como Java4Shell, que afeta a plataforma privada Mendix da Siemens.",
+  "title": "Siemens Private Mendix Platform",
+  "title_pt": "Siemens Private Mendix Platform",
+  "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-09"
+ },
+ {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "vulnerabilidade",
+  "cluster": "8c92ee27ddf085f6",
+  "cves": [
+   "CVE-2026-136161",
+   "CVE-2026-136162"
+  ],
+  "excerpt": "View CSAF Summary SIMATIC S7-1500 devices contain two vulnerabilities in PUT/GET and BRCV SFB that could allow an unauthenticated remote attacker to disclose unintended memory contents or cause a denial-of-service condition, potentially compromising the confidentiality and…",
+  "id": "c42b52eaaadd27d1",
+  "kind": "official",
+  "lang": "en",
+  "published": "2026-12-15T12:00:00Z",
+  "source": "CISA — Cybersecurity Advisories",
+  "summary_pt": "Dispositivos SIMATIC S7-1500 apresentam duas vulnerabilidades em PUT/GET e BRCV SFB que podem permitir a divulgação não autorizada de memória ou causar negação de serviço.",
+  "title": "Siemens SIMATIC S7-1500",
+  "title_pt": "Siemens SIMATIC S7-1500",
+  "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-15"
+ },
+ {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "vulnerabilidade",
+  "cluster": "05f7bb79e195b8f4",
+  "cves": [
+   "CVE-2026-121879"
+  ],
+  "excerpt": "View CSAF Summary SICAM FCM Configurator contains a Directory Path Traversal Vulnerability that allows an attacker to overwrite local files, which can lead to arbitrary code execution. Siemens is preparing fixes and recommends mitigations for products where fixes are not or not…",
+  "id": "05f7bb79e195b8f4",
+  "kind": "official",
+  "lang": "en",
+  "published": "2026-12-15T12:00:00Z",
+  "source": "CISA — Cybersecurity Advisories",
+  "summary_pt": "O SICAM FCM Configurator contém vulnerabilidade de Path Traversal que permite sobrescrever arquivos locais, possibilitando execução arbitrária de código.",
+  "title": "Siemens SICAM FCM Configurator",
+  "title_pt": "Siemens SICAM FCM Configurator",
+  "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-12"
+ },
+ {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "vulnerabilidade",
+  "cluster": "ed1092dd511a2f6c",
+  "cves": [
+   "CVE-2026-140285",
+   "CVE-2026-140286",
+   "CVE-2026-140287",
+   "CVE-2026-140288",
+   "CVE-2026-140296",
+   "CVE-2026-140305",
+   "CVE-2026-140308",
+   "CVE-2026-140309",
+   "CVE-2026-140310",
+   "CVE-2026-140311"
+  ],
+  "excerpt": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to access unauthorized information, obtain credentials, and cause a denial-of-service condition. The following versions of CISA Malcolm are affected: Malcolm <=26.09.0 (CVE-2026-140285,…",
+  "id": "ed1092dd511a2f6c",
+  "kind": "official",
+  "lang": "en",
+  "published": "2026-12-15T12:00:00Z",
+  "source": "CISA — Cybersecurity Advisories",
+  "summary_pt": "Vulnerabilidades no CISA Malcolm (até versão 26.09.0) podem permitir acesso não autorizado a informações, obtenção de credenciais e negação de serviço.",
+  "title": "CISA Malcolm",
+  "title_pt": "CISA Malcolm",
+  "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-01"
+ },
+ {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "vulnerabilidade",
+  "cluster": "a8971dc375bcd8a2",
+  "cves": [
+   "CVE-2026-128787"
+  ],
+  "excerpt": "View CSAF Summary A security bypass vulnerability exists in the Block Password function of GX Works3. Successful exploitation of this vulnerability could allow a local attacker to bypass Block Password authentication by directly opening the control program information stored in…",
+  "id": "a8971dc375bcd8a2",
+  "kind": "official",
+  "lang": "en",
+  "published": "2026-12-15T12:00:00Z",
+  "source": "CISA — Cybersecurity Advisories",
+  "summary_pt": "Existe vulnerabilidade de bypass de segurança na função Block Password do GX Works3, permitindo que atacante local contorne a autenticação e abra programas de controle.",
+  "title": "Mitsubishi Electric GX Works3",
+  "title_pt": "Mitsubishi Electric GX Works3",
+  "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-02"
+ },
+ {
+  "cluster": "5461895d8147efbb",
+  "cves": [],
+  "excerpt": "From Policy to Proof: Inside Legora’s SOC 2 + AIUC-1 Examination The post Webinar Today: Testing and Verifying AI Agents appeared first on SecurityWeek .",
+  "id": "5461895d8147efbb",
+  "kind": "news",
+  "lang": "en",
+  "published": "2026-12-15T12:00:00Z",
+  "source": "SecurityWeek",
+  "title": "Webinar Today: Testing and Verifying AI Agents",
+  "url": "https://www.securityweek.com/webinar-today-testing-and-verifying-ai-agents"
+ },
+ {
+  "cluster": "1ddcb8073b46085e",
+  "cves": [],
+  "excerpt": "Kryptos Logic allegedly continued supplying exploits to Intellexa even after the spyware maker was blacklisted by the US government. The post US Security Firm Accused of Arming Predator Spyware Maker With Zero-Days appeared first on SecurityWeek .",
+  "id": "1ddcb8073b46085e",
+  "kind": "news",
+  "lang": "en",
+  "published": "2026-12-15T11:37:57Z",
+  "source": "SecurityWeek",
+  "title": "US Security Firm Accused of Arming Predator Spyware Maker With Zero-Days",
+  "url": "https://www.securityweek.com/us-security-firm-accused-of-arming-predator-spyware-maker-with-zero-days"
+ },
+ {
+  "cluster": "d82e08fe779924c7",
+  "cves": [],
+  "excerpt": "Investigators arrested a suspect in Romania, seized or disrupted over 300 servers and domains, and seized over $3.2 million. The post Akira Ransomware Disrupted, Bulletproof Hosting Provider Arrested appeared first on SecurityWeek .",
+  "id": "d82e08fe779924c7",
+  "kind": "news",
+  "lang": "en",
+  "published": "2026-12-15T11:29:22Z",
+  "source": "SecurityWeek",
+  "title": "Akira Ransomware Disrupted, Bulletproof Hosting Provider Arrested",
+  "url": "https://www.securityweek.com/akira-ransomware-disrupted-bulletproof-hosting-provider-arrested"
+ },
+ {
+  "cluster": "a4608ad6e7fb6fc0",
+  "cves": [],
+  "excerpt": "Australian retail giant Woolworths reported $180 million in sales losses after a cyberattack forced it to shut down online shopping last week. [...]",
+  "id": "a4608ad6e7fb6fc0",
+  "kind": "news",
+  "lang": "en",
+  "published": "2026-12-15T11:14:19Z",
+  "source": "BleepingComputer",
+  "title": "Woolworths reports $180 million sales loss after cyberattacks",
+  "url": "https://www.bleepingcomputer.com/news/security/woolworths-reports-180-million-sales-loss-after-cyberattacks"
+ },
+ {
+  "cluster": "dd800cac0cab5331",
+  "cves": [],
+  "excerpt": "TL;DR: The cheapest credential incident never happens: Rotation is slow and risky because nobody is sure what breaks. Catching a credential as it is typed or pasted takes seconds and spares everyone the cleanup. Your riskiest new developers sit in finance and marketing: AI…",
+  "id": "dd800cac0cab5331",
+  "kind": "news",
+  "lang": "en",
+  "published": "2026-12-15T11:00:00Z",
+  "source": "The Hacker News",
+  "title": "Citizen Developer Security: Why Every Developer Needs Guardrails as the Credential Layer Expands",
+  "url": "https://thehackernews.com/2026/12/citizen-developer-security-why-every.html"
+ },
+ {
+  "cluster": "c5a660bb08c88a78",
+  "cves": [],
+  "excerpt": "Microsoft warned customers on Monday that systems without a Trusted Platform Module (TPM) 2.0 may experience performance issues and freezes after installing the November 2026 security updates. [...]",
+  "id": "c5a660bb08c88a78",
+  "kind": "news",
+  "lang": "en",
+  "published": "2026-12-15T09:54:27Z",
+  "source": "BleepingComputer",
+  "title": "Microsoft warns of freezes, performance issues on PCs without TPM",
+  "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-of-performance-issues-after-november-windows-updates"
+ },
+ {
+  "cluster": "4cb11ce00bb42993",
+  "cves": [
+   "CVE-2026-142748"
+  ],
+  "excerpt": "Cybersecurity researchers have disclosed details of a self-spreading worm that exploits the newly patched critical Microsoft ASP.NET flaw to breach vulnerable servers. The worm, according to ESET, exploits CVE-2026-142748 (CVSS score: 9.8), also known as NemesIIS, which allows…",
+  "id": "69cb2faea04d6df8",
+  "kind": "news",
+  "lang": "en",
+  "published": "2026-12-15T09:27:30Z",
+  "source": "The Hacker News",
+  "title": "Self-Spreading Worm Exploits Critical ASP.NET RCE Flaw to Infect Microsoft IIS Servers",
+  "url": "https://thehackernews.com/2026/12/self-spreading-worm-exploits-critical.html"
+ },
+ {
+  "cluster": "4cb11ce00bb42993",
+  "cves": [
+   "CVE-2026-142748"
+  ],
+  "excerpt": "New attacks are using self-spreading malware to scan for and exploit Microsoft IIS and ASP.NET systems vulnerable to the critical NemesIIS vulnerability tracked as CVE-2026-142748. [...]",
+  "id": "de37b171dd371e51",
+  "kind": "news",
+  "lang": "en",
+  "published": "2026-12-15T08:55:30Z",
+  "source": "BleepingComputer",
+  "title": "Hackers automate NemesIIS exploitation with self-spreading malware",
+  "url": "https://www.bleepingcomputer.com/news/security/hackers-automate-nemesiis-exploitation-with-self-spreading-malware"
+ },
+ {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
   "category": "patch",
   "cluster": "c0dbc5fe73d050b9",
   "cves": [],
@@ -15,6 +1170,18 @@
   "title": "Microsoft pushes emergency hotpatch for Windows startup issues",
   "title_pt": "Microsoft lança hotpatch de emergência para problemas de inicialização do Windows",
   "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-out-of-band-hotpatch-to-fix-windows-startup-issues"
+ },
+ {
+  "cluster": "00f658beba86e889",
+  "cves": [],
+  "excerpt": "Cybersecurity researchers have discovered a set of 19 malicious add-ons for Mozilla Firefox that's designed to steal banking credentials from Banco do Brasil corporate customers. The add-ons, available on the official add-ons site, pose as diagnostic tools to trick users into…",
+  "id": "00f658beba86e889",
+  "kind": "news",
+  "lang": "en",
+  "published": "2026-12-15T08:46:42Z",
+  "source": "The Hacker News",
+  "title": "19 Malicious Firefox Extensions Target Corporate Banking Passwords, Cookies, and One-Time Codes",
+  "url": "https://thehackernews.com/2026/12/19-malicious-firefox-extensions-target.html"
  },
  {
   "ai_model": "groq/openai/gpt-oss-120b",
@@ -5473,7 +6640,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "dc71fb727f378a4a",
+  "cluster": "a79cbb2d21c2906c",
   "cves": [
    "CVE-2026-87612"
   ],
@@ -5606,7 +6773,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "dc71fb727f378a4a",
+  "cluster": "a79cbb2d21c2906c",
   "cves": [
    "CVE-2024-4058"
   ],
