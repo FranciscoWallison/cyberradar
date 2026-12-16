@@ -1,0 +1,176 @@
+{
+ "title": "Caso da semana 2026-W51: CVE-2026-105519",
+ "description": "A falha identificada como CVE-2026-105519 afeta o Microsoft Internet Information Services (IIS) em diversas versões do Windows 10 e Windows 11. Por meio de uma resolução incorreta de equivalência de caminhos, um atacante não autenticado pode executar código arbitrário remotamente, comprometendo a confidencialidade, integridade e disponibilidade dos sistemas. O incidente demonstra a importância de manter patches atualizados, monitorar logs específicos (como os de autenticação ASP.NET Forms) e reduzir a superfície de ataque de serviços expostos à internet.",
+ "license": "CC BY 4.0 (conteúdo próprio do projeto)",
+ "generated": {
+  "by": "groq/openai/gpt-oss-120b",
+  "promptVersion": "learn-2026-11-a",
+  "at": "2026-12-16T06:06:54Z",
+  "cve": "CVE-2026-105519"
+ },
+ "note": "RASCUNHO gerado por IA. Revise cada item, corrija o que for preciso e mude status para 'published'.",
+ "items": [
+  {
+   "id": "caso-2026-W51-01",
+   "type": "multiple_choice",
+   "prompt": "Qual tipo de vulnerabilidade descreve a CVE-2026-105519?",
+   "explanation": "A descrição oficial indica que a falha está relacionada à resolução incorreta de equivalência de caminhos (CWE‑41). As demais opções referem‑se a outras categorias de vulnerabilidades.",
+   "difficulty": 2,
+   "objectives": [
+    {
+     "exam": "NUCLEO",
+     "code": "Tipo de vulnerabilidade"
+    }
+   ],
+   "related": {
+    "cve": [
+     "CVE-2026-105519"
+    ]
+   },
+   "sources": [
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-105519"
+   ],
+   "origin": "ai_draft_human_reviewed",
+   "status": "in_review",
+   "options": [
+    "Improper resolution of path equivalence",
+    "SQL injection",
+    "Cross‑site scripting",
+    "Buffer overflow"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "caso-2026-W51-02",
+   "type": "multiple_choice",
+   "prompt": "Quais versões do Windows são afetadas pela vulnerabilidade no IIS?",
+   "explanation": "O campo \"affected_products\" lista exatamente essas versões. As outras alternativas não correspondem ao conjunto informado.",
+   "difficulty": 2,
+   "objectives": [
+    {
+     "exam": "NUCLEO",
+     "code": "Produtos afetados"
+    }
+   ],
+   "related": {
+    "cve": [
+     "CVE-2026-105519"
+    ]
+   },
+   "sources": [
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-105519"
+   ],
+   "origin": "ai_draft_human_reviewed",
+   "status": "in_review",
+   "options": [
+    "Windows 10 1607, 1809, 21h2, 22h2 e Windows 11 24h2",
+    "Windows 7 e Windows Server 2012",
+    "Windows 8.1 apenas",
+    "Windows 10 1903 apenas"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "caso-2026-W51-03",
+   "type": "multiple_choice",
+   "prompt": "Qual log deve ser monitorado para detectar tentativas de exploração da CVE-2026-105519?",
+   "explanation": "A recomendação menciona monitorar \"logs de autenticação ASP.NET Forms e tentativas de equivalência de caminho\". As demais opções não são citadas como relevantes para essa vulnerabilidade.",
+   "difficulty": 2,
+   "objectives": [
+    {
+     "exam": "NUCLEO",
+     "code": "Detecção"
+    }
+   ],
+   "related": {
+    "cve": [
+     "CVE-2026-105519"
+    ]
+   },
+   "sources": [
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-105519"
+   ],
+   "origin": "ai_draft_human_reviewed",
+   "status": "in_review",
+   "options": [
+    "Logs de autenticação ASP.NET Forms",
+    "Logs de consultas DNS",
+    "Logs de negação de firewall",
+    "Logs de eventos do sistema"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "caso-2026-W51-04",
+   "type": "flashcard",
+   "prompt": "O que representa o CWE‑41?",
+   "explanation": "CWE‑41 descreve falhas onde o mecanismo de resolução de caminhos trata de forma inadequada caminhos equivalentes, permitindo acesso não autorizado ou execução de código.",
+   "difficulty": 1,
+   "objectives": [
+    {
+     "exam": "NUCLEO",
+     "code": "CWE"
+    }
+   ],
+   "related": {
+    "cve": [
+     "CVE-2026-105519"
+    ]
+   },
+   "sources": [
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-105519"
+   ],
+   "origin": "ai_draft_human_reviewed",
+   "status": "in_review",
+   "answer": "Improper Resolution of Path Equivalence"
+  },
+  {
+   "id": "caso-2026-W51-05",
+   "type": "flashcard",
+   "prompt": "Qual a pontuação base CVSS e a gravidade atribuída à CVE-2026-105519?",
+   "explanation": "O vetor CVSS 3.1 indica baseScore 8.1 e severidade HIGH, refletindo risco elevado de comprometimento remoto.",
+   "difficulty": 1,
+   "objectives": [
+    {
+     "exam": "NUCLEO",
+     "code": "CVSS"
+    }
+   ],
+   "related": {
+    "cve": [
+     "CVE-2026-105519"
+    ]
+   },
+   "sources": [
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-105519"
+   ],
+   "origin": "ai_draft_human_reviewed",
+   "status": "in_review",
+   "answer": "8.1, HIGH"
+  },
+  {
+   "id": "caso-2026-W51-06",
+   "type": "flashcard",
+   "prompt": "Qual a principal medida de mitigação recomendada para sistemas vulneráveis ao IIS?",
+   "explanation": "A recomendação prioritária é instalar o patch fornecido pela Microsoft para corrigir a falha de resolução de caminho.",
+   "difficulty": 1,
+   "objectives": [
+    {
+     "exam": "NUCLEO",
+     "code": "Mitigação"
+    }
+   ],
+   "related": {
+    "cve": [
+     "CVE-2026-105519"
+    ]
+   },
+   "sources": [
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-105519"
+   ],
+   "origin": "ai_draft_human_reviewed",
+   "status": "in_review",
+   "answer": "Aplicar a atualização de segurança oficial da Microsoft"
+  }
+ ]
+}
