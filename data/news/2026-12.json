@@ -3,6 +3,40 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vazamento",
+  "cluster": "6ebcee1a0fc3ec8a",
+  "cves": [],
+  "excerpt": "The U.S. Department of Justice (DOJ) is investigating a data breach after hackers compromised its emergency communications system in an AI-powered cyberattack exploiting the critical NemesIIS vulnerability. [...]",
+  "id": "6ebcee1a0fc3ec8a",
+  "kind": "news",
+  "lang": "en",
+  "published": "2026-12-17T01:34:34Z",
+  "source": "BleepingComputer",
+  "summary_pt": "O DOJ está investigando um vazamento de dados após hackers comprometerem seu sistema de comunicações de emergência, explorando a vulnerabilidade NemesIIS.",
+  "title": "US Justice Department confirms cyberattack amid AI hacking wave",
+  "title_pt": "Departamento de Justiça dos EUA confirma ataque cibernético em meio à onda de hacking com IA",
+  "url": "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave"
+ },
+ {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "vazamento",
+  "cluster": "f9e24827a471ee74",
+  "cves": [],
+  "excerpt": "Luxury Swiss watchmaker OMEGA disclosed that hackers exploited a vulnerability in a third-party component to access customers' personal data. [...]",
+  "id": "f9e24827a471ee74",
+  "kind": "news",
+  "lang": "en",
+  "published": "2026-12-16T22:32:21Z",
+  "source": "BleepingComputer",
+  "summary_pt": "A OMEGA revelou que hackers exploraram uma vulnerabilidade em um componente de terceiros para acessar dados pessoais de seus clientes.",
+  "title": "Luxury watchmaker OMEGA discloses data breach impacting customers",
+  "title_pt": "Marca de relógios de luxo OMEGA divulga vazamento de dados que afeta clientes",
+  "url": "https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers"
+ },
+ {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "vazamento",
   "cluster": "11522edfc52e6435",
   "cves": [],
   "excerpt": "Online booking platform Hostelworld is notifying customers about a data breach in which attackers exploited a vulnerability in its IT systems to access guest booking information. [...]",
@@ -90,7 +124,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "18a8f2f67d7b8ddc",
+  "cluster": "8c9e07c24d82057a",
   "cves": [
    "CVE-2026-131524"
   ],
@@ -213,6 +247,44 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
+  "cluster": "7c84e943338eae41",
+  "cves": [
+   "CVE-2026-134401"
+  ],
+  "excerpt": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+  "id": "d7fa3a168a0673f2",
+  "kind": "vendor",
+  "lang": "en",
+  "published": "2026-12-16T16:00:00Z",
+  "source": "Microsoft Security Response Center",
+  "summary_pt": "O CVE‑2026‑134401, atribuído ao Chromium, trata de validação de entrada inadequada; o Microsoft Edge, baseado em Chromium, incorpora a correção.",
+  "title": "Chromium CVE-2026-134401: Improper input validation",
+  "title_pt": "Chromium CVE-2026-134401: Validação inadequada de entrada",
+  "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134401"
+ },
+ {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "vulnerabilidade",
+  "cluster": "b4c46d8985079a03",
+  "cves": [
+   "CVE-2026-126882"
+  ],
+  "excerpt": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+  "id": "b4c46d8985079a03",
+  "kind": "vendor",
+  "lang": "en",
+  "published": "2026-12-16T16:00:00Z",
+  "source": "Microsoft Security Response Center",
+  "summary_pt": "O CVE‑2026‑126882, atribuído ao Chromium, refere‑se a vazamento de informações; o Edge baseado em Chromium inclui a correção correspondente.",
+  "title": "Chromium CVE-2026-126882: Information leak",
+  "title_pt": "Chromium CVE-2026-126882: Vazamento de informações",
+  "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-126882"
+ },
+ {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "vulnerabilidade",
   "cluster": "8c9e07c24d82057a",
   "cves": [],
   "excerpt": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) is warning that attackers are exploiting two critical vulnerabilities in VMware vCenter Server and ONLYOFFICE Workspace to gain unauthenticated access and execute arbitrary commands. [...]",
@@ -244,6 +316,9 @@
   "url": "https://thehackernews.com/2026/12/new-pendlock-rust-backdoor-runs-only-on.html"
  },
  {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "outro",
   "cluster": "676c4dac6b0e6010",
   "cves": [],
   "excerpt": "As CISA's Known Exploited Vulnerabilities catalog grows, security teams face increasing pressure to quickly determine their actual exposure. RapidFort explains how runtime visibility, continuous vulnerability intelligence, and container hardening can help teams prioritize…",
@@ -252,14 +327,16 @@
   "lang": "en",
   "published": "2026-12-16T15:00:10Z",
   "source": "BleepingComputer",
+  "summary_pt": "Com o crescimento do catálogo de vulnerabilidades conhecidas da CISA, equipes de segurança precisam identificar rapidamente sua exposição real, e a RapidFort oferece visibilidade em tempo de execução e inteligência de vulnerabilidades para priorizar correções.",
   "title": "The Real Challenge Isn’t the Deadline; It’s Knowing Your Exposure",
+  "title_pt": "O verdadeiro desafio não é o prazo; é conhecer sua exposição",
   "url": "https://www.bleepingcomputer.com/news/security/the-real-challenge-isnt-the-deadline-its-knowing-your-exposure"
  },
  {
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "f007d5da2a05e429",
+  "cluster": "8c9e07c24d82057a",
   "cves": [
    "CVE-2026-142383"
   ],
@@ -275,6 +352,9 @@
   "url": "https://www.securityweek.com/recently-patched-fortiweb-vulnerability-comes-under-attack"
  },
  {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "patch",
   "cluster": "7c40aa2f4a11b837",
   "cves": [],
   "excerpt": "Oracle rolled out 305 new security patches, including one for Oracle24Shell, a critical Database flaw lingering for 24 years. The post Oracle Patches 797 Vulnerabilities With December 2026 CSPU appeared first on SecurityWeek .",
@@ -283,10 +363,15 @@
   "lang": "en",
   "published": "2026-12-16T13:05:45Z",
   "source": "SecurityWeek",
+  "summary_pt": "A Oracle lançou 305 patches de segurança, incluindo correção para o Oracle24Shell, uma falha crítica de banco de dados que existia há 24 anos.",
   "title": "Oracle Patches 797 Vulnerabilities With December 2026 CSPU",
+  "title_pt": "Oracle corrige 797 vulnerabilidades com CSPU de dezembro de 2026",
   "url": "https://www.securityweek.com/oracle-patches-797-vulnerabilities-with-december-2026-cspu"
  },
  {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "outro",
   "cluster": "46fa6fa07d65f783",
   "cves": [],
   "excerpt": "Join BleepingComputer and Nord Security for a live webinar exploring how browser-based attacks bypass traditional EDR and SSE defenses, and how organizations can better protect their users, sessions, and credentials. [...]",
@@ -295,10 +380,15 @@
   "lang": "en",
   "published": "2026-12-16T13:01:09Z",
   "source": "BleepingComputer",
+  "summary_pt": "BleepingComputer e Nord Security promovem um webinar ao vivo sobre como ataques via navegador evitam soluções EDR e SSE, e como proteger usuários, sessões e credenciais.",
   "title": "Webinar: How browser-based attacks bypass traditional security defenses",
+  "title_pt": "Webinar: Como ataques baseados em navegador contornam defesas de segurança tradicionais",
   "url": "https://www.bleepingcomputer.com/news/security/webinar-how-browser-based-attacks-bypass-traditional-security-defenses"
  },
  {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "outro",
   "cluster": "a391b485b1caf672",
   "cves": [],
   "excerpt": "The data security company has raised $2.4 billion this year and plans to accelerate its expansion in AI agent security. The post $1 Billion Funding Round Lifts Cyera Valuation to $20 Billion appeared first on SecurityWeek .",
@@ -307,10 +397,15 @@
   "lang": "en",
   "published": "2026-12-16T13:00:23Z",
   "source": "SecurityWeek",
+  "summary_pt": "A Cyera, empresa de segurança de dados, levantou US$ 2,4 bilhões em 2024, elevando sua avaliação para US$ 20 bilhões e pretende acelerar a expansão em segurança de agentes de IA.",
   "title": "$1 Billion Funding Round Lifts Cyera Valuation to $20 Billion",
+  "title_pt": "Rodada de financiamento de US$ 1 bilhão eleva avaliação da Cyera para US$ 20 bilhões",
   "url": "https://www.securityweek.com/1-billion-funding-round-lifts-cyera-valuation-to-20-billion"
  },
  {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "supply-chain",
   "cluster": "25fccf9df3fabbff",
   "cves": [],
   "excerpt": "An attacker used two Redis engineers' GitHub accounts on Monday to push secret-dumping workflows to nine of Redis's code repositories, according to two security firms. Redis confirmed the attack on December 16. Two of those workflows reached for the part of Redis's build system…",
@@ -319,10 +414,15 @@
   "lang": "en",
   "published": "2026-12-16T12:54:08Z",
   "source": "The Hacker News",
+  "summary_pt": "Um atacante comprometeu as contas GitHub de dois engenheiros da Redis e inseriu fluxos de extração de segredos em nove repositórios, visando a cadeia de compilação da empresa.",
   "title": "Two Redis Engineers' GitHub Accounts Hijacked in Attack Targeting Linux Package-Signing Key",
+  "title_pt": "Contas do GitHub de dois engenheiros da Redis são sequestradas em ataque que visa a chave de assinatura de pacotes Linux",
   "url": "https://thehackernews.com/2026/12/two-redis-engineers-github-accounts.html"
  },
  {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "vulnerabilidade",
   "cluster": "5fe4421c6e14349e",
   "cves": [],
   "excerpt": "Attackers exploited NemesIIS on one of Trend Micro’s IIS servers to steal partner portal usernames, passwords and contact details. The post Trend Micro Hacked via NemesIIS Vulnerability appeared first on SecurityWeek .",
@@ -331,10 +431,55 @@
   "lang": "en",
   "published": "2026-12-16T12:30:20Z",
   "source": "SecurityWeek",
+  "summary_pt": "Criminosos exploraram a vulnerabilidade NemesIIS em um servidor IIS da Trend Micro, roubando credenciais e dados de contato do portal de parceiros.",
   "title": "Trend Micro Hacked via NemesIIS Vulnerability",
+  "title_pt": "Trend Micro foi hackeada por meio da vulnerabilidade NemesIIS",
   "url": "https://www.securityweek.com/trend-micro-hacked-via-nemesiis-vulnerability"
  },
  {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "vulnerabilidade",
+  "cluster": "8c9e07c24d82057a",
+  "cves": [
+   "CVE-2022-0342",
+   "CVE-2022-26771",
+   "CVE-2022-32793",
+   "CVE-2023-45648",
+   "CVE-2024-3157",
+   "CVE-2024-25608",
+   "CVE-2024-37152",
+   "CVE-2024-38474",
+   "CVE-2025-4123",
+   "CVE-2025-4388",
+   "CVE-2025-4576",
+   "CVE-2025-29927",
+   "CVE-2025-46337",
+   "CVE-2025-54249",
+   "CVE-2026-58072",
+   "CVE-2026-58073",
+   "CVE-2026-41225",
+   "CVE-2026-86934",
+   "CVE-2026-120017",
+   "CVE-2026-131524",
+   "CVE-2026-142383",
+   "CVE-2026-145705"
+  ],
+  "excerpt": "CISA has added 22 new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2022-0342 Zyxel Multiple Firewalls Improper Authentication Vulnerability CVE-2022-26771 Apple Multiple Products Out-of-Bounds Write…",
+  "id": "5d490b5b0726077f",
+  "kind": "official",
+  "lang": "en",
+  "published": "2026-12-16T12:00:00Z",
+  "source": "CISA — Cybersecurity Advisories",
+  "summary_pt": "CISA incluiu 22 novas vulnerabilidades ao catálogo KEV, com evidências de exploração ativa, incluindo CVEs de Zyxel e Apple.",
+  "title": "CISA Adds 22 Known Exploited Vulnerabilities to Catalog",
+  "title_pt": "CISA adiciona 22 vulnerabilidades conhecidas exploradas ao catálogo",
+  "url": "https://www.cisa.gov/news-events/alerts/2026/12/16/cisa-adds-22-known-exploited-vulnerabilities-catalog"
+ },
+ {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "outro",
   "cluster": "1d7447936065563e",
   "cves": [],
   "excerpt": "For the last twelve months, I’ve worried that I was overestimating how fast this would change. Every time I looked back, I’d underestimated it. I hope I’m not making that mistake again right now. Every single person and company I’ve talked to with frontier access is staring at a…",
@@ -343,10 +488,15 @@
   "lang": "en",
   "published": "2026-12-16T11:46:04Z",
   "source": "The Hacker News",
+  "summary_pt": "O autor reflete sobre a rapidez das mudanças tecnológicas e o impacto nas fronteiras de acesso.",
   "title": "Rebuild the planet",
+  "title_pt": "Reconstruir o planeta",
   "url": "https://thehackernews.com/2026/12/rebuild-planet.html"
  },
  {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "outro",
   "cluster": "fe58e5470bc03202",
   "cves": [],
   "excerpt": "Three major US insurers revealed intrusions this week, with MetLife and Athene reporting data exposure and Allstate blaming AI. The post Cyberattack Wave Hits US Insurers as MetLife, Athene, Allstate Disclose Incidents appeared first on SecurityWeek .",
@@ -355,7 +505,9 @@
   "lang": "en",
   "published": "2026-12-16T11:31:30Z",
   "source": "SecurityWeek",
+  "summary_pt": "MetLife, Athene e Allstate divulgaram incidentes de intrusão, com exposição de dados e, no caso da Allstate, atribuição a ataques impulsionados por IA.",
   "title": "Cyberattack Wave Hits US Insurers as MetLife, Athene, Allstate Disclose Incidents",
+  "title_pt": "Onda de ciberataques atinge seguradoras dos EUA enquanto MetLife, Athene e Allstate divulgam incidentes",
   "url": "https://www.securityweek.com/cyberattack-wave-hits-us-insurers-as-metlife-athene-allstate-come-forward"
  },
  {
@@ -381,7 +533,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "f6332e48a957833f",
+  "cluster": "8c9e07c24d82057a",
   "cves": [
    "CVE-2026-120017"
   ],
@@ -397,6 +549,9 @@
   "url": "https://www.securityweek.com/max-severity-sap-netweaver-vulnerability-exploited-in-attacks"
  },
  {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "politica-regulacao",
   "cluster": "5850cdd72a581f80",
   "cves": [],
   "excerpt": "The cyberattacks across the country hit several states’ unemployment insurance portals. The post Governors of Missouri and Virginia Announce Actions Over Cyberattacks on Unemployment Systems appeared first on SecurityWeek .",
@@ -405,10 +560,15 @@
   "lang": "en",
   "published": "2026-12-16T11:08:31Z",
   "source": "SecurityWeek",
+  "summary_pt": "Ataques cibernéticos afetaram portais de seguro-desemprego em vários estados, levando os governadores do Missouri e da Virgínia a anunciar medidas de resposta.",
   "title": "Governors of Missouri and Virginia Announce Actions Over Cyberattacks on Unemployment Systems",
+  "title_pt": "Governadores do Missouri e da Virgínia anunciam ações contra ciberataques aos sistemas de seguro-desemprego",
   "url": "https://www.securityweek.com/governors-of-missouri-and-virginia-announce-actions-over-cyberattacks-on-unemployment-systems"
  },
  {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "patch",
   "cluster": "c3b7aac3aa796e20",
   "cves": [],
   "excerpt": "Microsoft has resolved a known issue that caused Windows Hello sign-in problems after installing the December 2026 Windows security updates. [...]",
@@ -417,14 +577,16 @@
   "lang": "en",
   "published": "2026-12-16T10:54:04Z",
   "source": "BleepingComputer",
+  "summary_pt": "A Microsoft corrigiu um problema que impedia o login pelo Windows Hello após as atualizações de segurança de dezembro de 2026.",
   "title": "Microsoft fixes Windows Hello issues caused by December updates",
+  "title_pt": "Microsoft corrige problemas do Windows Hello causados por atualizações de dezembro",
   "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-windows-hello-issues-caused-by-december-updates"
  },
  {
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "f6332e48a957833f",
+  "cluster": "8c9e07c24d82057a",
   "cves": [
    "CVE-2026-120017"
   ],
@@ -440,6 +602,9 @@
   "url": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-sap-netweaver.html"
  },
  {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "outro",
   "cluster": "efd3ada1f234a996",
   "cves": [],
   "excerpt": "Allstate Corporation, one of the largest property and casualty insurers in the United States, blamed service disruptions that began in mid-November on \"artificial intelligence-driven cyberattacks.\" [...]",
@@ -448,10 +613,15 @@
   "lang": "en",
   "published": "2026-12-16T09:34:00Z",
   "source": "BleepingComputer",
+  "summary_pt": "A Allstate atribuiu as interrupções de serviço iniciadas em meados de novembro a ciberataques conduzidos por inteligência artificial.",
   "title": "Allstate blames service disruptions on AI-driven cyberattacks",
+  "title_pt": "Allstate culpa interrupções de serviço em ataques cibernéticos impulsionados por IA",
   "url": "https://www.bleepingcomputer.com/news/security/allstate-blames-service-disruptions-on-ai-driven-cyberattacks"
  },
  {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "patch",
   "cluster": "ae296b3534318fac",
   "cves": [],
   "excerpt": "The critical vulnerability allows remote, unauthenticated attackers to execute arbitrary commands. The post CISA Urges Immediate Patching of OnlyOffice Flaw Exploited as Zero-Day appeared first on SecurityWeek .",
@@ -460,10 +630,15 @@
   "lang": "en",
   "published": "2026-12-16T09:30:43Z",
   "source": "SecurityWeek",
+  "summary_pt": "A vulnerabilidade crítica no OnlyOffice permite execução remota de comandos sem autenticação, e a CISA recomenda que as organizações apliquem o patch imediatamente.",
   "title": "CISA Urges Immediate Patching of OnlyOffice Flaw Exploited as Zero-Day",
+  "title_pt": "CISA insta a correção imediata da falha do OnlyOffice explorada como zero‑day",
   "url": "https://www.securityweek.com/cisa-urges-immediate-patching-of-onlyoffice-flaw-exploited-as-zero-day"
  },
  {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "ransomware",
   "cluster": "cb1f02828cd5bd75",
   "cves": [],
   "excerpt": "Ransomware gangs are now actively exploiting a VMware Tools authentication bypass flaw, the US Cybersecurity and Infrastructure Security Agency (CISA) warned on Tuesday. [...]",
@@ -472,10 +647,15 @@
   "lang": "en",
   "published": "2026-12-16T08:29:14Z",
   "source": "BleepingComputer",
+  "summary_pt": "A agência CISA alertou que grupos de ransomware estão aproveitando uma falha de bypass de autenticação no VMware Tools para comprometer sistemas.",
   "title": "CISA: Ransomware gangs now exploiting VMware auth bypass flaw",
+  "title_pt": "CISA: quadrilhas de ransomware agora exploram falha de bypass de autenticação do VMware",
   "url": "https://www.bleepingcomputer.com/news/security/cisa-vmware-auth-bypass-flaw-now-exploited-in-ransomware-attacks"
  },
  {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "vulnerabilidade",
   "cluster": "8c9e07c24d82057a",
   "cves": [],
   "excerpt": "A threat actor cloned public PoC code and started exploiting the bug on November 29, five days after public disclosure. The post Critical VMware vCenter Flaw Exploited in AI-Assisted Attack appeared first on SecurityWeek .",
@@ -484,10 +664,15 @@
   "lang": "en",
   "published": "2026-12-16T08:18:44Z",
   "source": "SecurityWeek",
+  "summary_pt": "Um ator de ameaça copiou código público de prova de conceito e começou a explorar a falha no VMware vCenter poucos dias após sua divulgação, usando IA para automatizar o ataque.",
   "title": "Critical VMware vCenter Flaw Exploited in AI-Assisted Attack",
+  "title_pt": "Falha crítica no VMware vCenter explorada em ataque assistido por IA",
   "url": "https://www.securityweek.com/critical-vmware-vcenter-flaw-exploited-in-ai-assisted-attack"
  },
  {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "vazamento",
   "cluster": "9c67d80e58381750",
   "cves": [],
   "excerpt": "MetLife, one of the world's largest financial services companies, confirmed Tuesday that it was forced to take some of its systems offline after a breach of its US group benefits portals. [...]",
@@ -496,10 +681,15 @@
   "lang": "en",
   "published": "2026-12-16T07:19:18Z",
   "source": "BleepingComputer",
+  "summary_pt": "A MetLife confirmou que teve que desconectar alguns sistemas após a violação dos portais de benefícios de grupos nos EUA, expondo informações de clientes.",
   "title": "Insurance giant MetLife discloses breach of groups benefits portals",
+  "title_pt": "Gigante de seguros MetLife divulga violação de portais de benefícios de grupos",
   "url": "https://www.bleepingcomputer.com/news/security/insurance-giant-metlife-discloses-breach-of-groups-benefits-portals"
  },
  {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "malware",
   "cluster": "a2a123c48734bd40",
   "cves": [],
   "excerpt": "A newly identified Iran-aligned threat group has been observed targeting an Israeli company with military ties using a Rust-based Unified Extensible Firmware Interface (UEFI) wiper called RandReaper with an aim to render systems inoperable. According to ESET, the target of the…",
@@ -508,10 +698,15 @@
   "lang": "en",
   "published": "2026-12-16T07:14:09Z",
   "source": "The Hacker News",
+  "summary_pt": "Um grupo alinhado ao Irã utilizou o destruidor UEFI chamado RandReaper, escrito em Rust, para tornar inoperantes os sistemas de uma empresa israelense de defesa.",
   "title": "New RandReaper UEFI Wiper Targets Israeli Defense-Linked Firm to Destroy Disk Data",
+  "title_pt": "Novo destruidor UEFI RandReaper mira empresa israelense ligada à defesa para apagar dados de disco",
   "url": "https://thehackernews.com/2026/12/new-randreaper-uefi-wiper-targets.html"
  },
  {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "vulnerabilidade",
   "cluster": "c4289faf79d08915",
   "cves": [],
   "excerpt": "A flaw in Oracle Database allows an attacker to run operating-system commands on the server that hosts it, with network access to the database but no account on the database. Oracle fixed the flaw yesterday in its monthly security update, and Xint, the security firm that…",
@@ -520,7 +715,9 @@
   "lang": "en",
   "published": "2026-12-16T06:26:32Z",
   "source": "The Hacker News",
+  "summary_pt": "Uma falha no Oracle Database permite que um atacante, sem conta no banco, execute comandos do sistema operacional no servidor, corrigida na atualização mensal da Oracle.",
   "title": "24-Year-Old Oracle24Shell Database Flaw Lets Attackers Run Server Commands Without a Login",
+  "title_pt": "Falha Oracle24Shell de 24 anos no banco de dados permite que invasores executem comandos no servidor sem login",
   "url": "https://thehackernews.com/2026/12/24-year-old-oracle24shell-database-flaw.html"
  },
  {
@@ -733,6 +930,9 @@
   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141683"
  },
  {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "pesquisa",
   "cluster": "54c34293906ccea5",
   "cves": [],
   "excerpt": "The recent proliferation of easy to use AI-based cyberattack platforms has unleashed a torrent of data breaches and tech outages across corporate America and the U.S. government in recent weeks. Security experts warn these attack platforms help to streamline and speed up…",
@@ -741,10 +941,15 @@
   "lang": "en",
   "published": "2026-12-16T03:00:29Z",
   "source": "Krebs on Security",
+  "summary_pt": "O surgimento de plataformas de ataque baseadas em IA tem facilitado vazamentos de dados e interrupções, acelerando a exploração de vulnerabilidades e aumentando a dívida técnica das organizações.",
   "title": "AI Attack Tools are Making Margin Calls on Tech Debt",
+  "title_pt": "Ferramentas de ataque baseadas em IA aumentam a pressão sobre dívidas técnicas",
   "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt"
  },
  {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "vazamento",
   "cluster": "73a16a05118eaec8",
   "cves": [],
   "excerpt": "Spanish payment processor Redsys disclosed that attackers breached part of its e-commerce payment gateway, reportedly exposing data for 500,000 payment cards. [...]",
@@ -753,7 +958,9 @@
   "lang": "en",
   "published": "2026-12-15T20:53:52Z",
   "source": "BleepingComputer",
+  "summary_pt": "O processador de pagamentos espanhol Redsys sofreu um ataque ao seu gateway de e‑commerce, resultando na exposição de dados de meio milhão de cartões de crédito.",
   "title": "Hackers breach Redsys payment gateway, 500,000 credit cards exposed",
+  "title_pt": "Hackers invadem gateway de pagamentos Redsys e expõem 500 mil cartões de crédito",
   "url": "https://www.bleepingcomputer.com/news/security/hackers-breach-redsys-payment-gateway-500-000-credit-cards-exposed"
  },
  {
@@ -3042,7 +3249,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vazamento",
-  "cluster": "fc92308284c5902f",
+  "cluster": "22d9284f36ddf391",
   "cves": [],
   "excerpt": "With nearly 11 million people affected, the incident ranks among the largest data breaches disclosed in 2026. The post Avant Data Breach Impacts Close to 11 Million People appeared first on SecurityWeek .",
   "id": "bb6442c8551b53fa",
@@ -4818,7 +5025,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vazamento",
-  "cluster": "fc92308284c5902f",
+  "cluster": "22d9284f36ddf391",
   "cves": [],
   "excerpt": "The hackers accessed personal, contact, and employment information, but no banking or credit card details. The post Australia Post Data Breach Impacts 5.3 Million People appeared first on SecurityWeek .",
   "id": "cf66541f06970e0f",
@@ -6525,7 +6732,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vazamento",
-  "cluster": "fc92308284c5902f",
+  "cluster": "22d9284f36ddf391",
   "cves": [],
   "excerpt": "Australia Post has disclosed a data breach after attackers stole the data of 5 million customers and 335,000 current and former employees. [...]",
   "id": "66e45b108d3df6ff",
@@ -7754,7 +7961,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "c73bbbf48813a4cb",
+  "cluster": "8c9e07c24d82057a",
   "cves": [
    "CVE-2026-58072"
   ],
@@ -8250,7 +8457,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vazamento",
-  "cluster": "fc92308284c5902f",
+  "cluster": "22d9284f36ddf391",
   "cves": [],
   "excerpt": "Woolworths Group, the largest supermarket chain in Australia and New Zealand, said today that attackers accessed a customer database containing the personal information of 14 million Australians. [...]",
   "id": "22d9284f36ddf391",
