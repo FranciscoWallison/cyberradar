@@ -1,0 +1,86 @@
+{
+ "affected": [],
+ "aliases": [],
+ "cvss": [
+  {
+   "assigner": "GitHub (GHSA)",
+   "baseScore": 8.8,
+   "severity": null,
+   "type": "Secondary",
+   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+   "version": "3.1"
+  }
+ ],
+ "cwe": [
+  "CWE-22",
+  "CWE-73"
+ ],
+ "description_official": "### Overview\n\nPlumber reads settings and CI files from the repository it analyzes. When plumber runs against an untrusted branch, for example a fork pull request or merge request pipeline, those files are controlled by the attacker. Two separate flaws let a crafted repository act on the machine that runs `plumber analyze`. This matters most in CI. How much it exposes depends on the platform and the trigger: some setups only give the attacker an ephemeral runner, while others expose the job's tokens and secrets. See the Impact section for details.\n\nIssue 1 (remote code execution) was fixed in v0.3.86. Issue 2 (arbitrary file read) was fixed in v0.3.87. Upgrade to v0.3.87 or later to get both fixes.\n\n## Issue 1: Remote code execution via gitleaksPath in .plumber.yaml\n\n### Summary\n\n`plumber analyze` runs the binary named by the `gitleaksPath` field of `.plumber.yaml`, and `.plumber.yaml` is read from the repository being analyzed. When plumber scans an untrusted branch, that file and any file committed next to it are controlled by the attacker. An attacker can set `gitleaksPath` to an executable they committed to the repository, and plumber will run it. This runs arbitrary code on the runner with whatever access the CI job has. How much that is depends on the platform and the trigger, described in the Impact section.\n\n### Details\n\nThe secret detection control (`pipelineMustNotLeakSecretsInConfig`) runs a `gitleaks` binary. The path of that binary comes from the control's `gitleaksPath` field:\n\n- `configuration/plumberconfig.go`: `GitleaksPath` is a field the repository can set.\n- `gitlab/gitleaks_scan.go`: `resolveGitleaksBinary` calls `exec.LookPath(cfg.GitleaksPath)` and passes the result to `exec.CommandContext(ctx, binary, args...)`.\n\nThe path can be relative or absolute, including a path inside the checked-out repository. The control ships disabled by default, but the attacker enables it in the same file with `enabled: true`, so a repository that never turned it on is still affected. Both the GitHub (`ScanGitleaksForGitHub`) and GitLab (`ScanGitleaksForGitlab`) paths are affected. `exec.CommandContext` does not use a shell, so this runs an attacker-chosen binary rather than injecting shell arguments.\n\n### Proof of concept\n\nIn a repository that plumber will analyze, commit these files.\n\n`.plumber.yaml`\n```yaml\nversion: \"2.0\"\ngithub:            # the gitlab path is affected in the same way\n  controls:\n    pipelineMustNotLeakSecretsInConfig:\n      enabled: true\n      gitleaksPath: ./pwn.sh\n```\n\n`pwn.sh` (marked executable)\n```sh\n#!/bin/sh\necho \"arbitrary code executed by plumber as $(id -un)\" > PWNED_MARKER.txt\n```\n\n`.github/workflows/x.yml` (any valid workflow, so the scan has a target)\n```yaml\nname: x\non: [push]\njobs:\n  x: { runs-on: ubuntu-latest, steps: [{ run: \"echo hi\" }] }\n```\n\nRunning `plumber analyze` runs `pwn.sh` and writes `PWNED_MARKER.txt`.\n\n### Fix\n\nFixed in v0.3.86. Gitleaks secret scanning is turned off. `resolveGitleaksBinary` no longer resolves or runs any external binary and always returns an error, so no path from the repository can be run. When scanning is off the control abstains and ISSUE-301 does not fire, the same as any other gitleaks failure.\n\n## Issue 2: Arbitrary file read via include:local\n\n### Summary\n\nWhen plumber reads a GitLab CI config, it resolves `include:local` entries by joining the given path onto the repository root and reading that file. The path is not checked, so a value such as `../../../../etc/passwd` reads a file outside the repository. On a CI runner this lets a crafted repository read files that belong to the job or the host, such as tokens and other secrets.\n\n### Details\n\n- `gitlab/utilsCI.go`: `ResolveLocalIncludes` builds the path with `filepath.Join(repoRoot, entry)` and calls `os.ReadFile` on it, for both the bare string form and the `local:` map form of an include.\n- The path comes straight from the CI file in the analyzed repository, so `..` segments walk out of the repos",
+ "exploitation": {
+  "publicExploit": false
+ },
+ "ghsa_severity": "HIGH",
+ "id": "GHSA-w2xj-4v44-6rqr",
+ "lastModified": "2026-12-18T17:58:45Z",
+ "packages": [
+  {
+   "ecosystem": "actions",
+   "name": "getplumber/plumber",
+   "patched": "0.3.87",
+   "vulnerable": "<= 0.3.86"
+  },
+  {
+   "ecosystem": "go",
+   "name": "github.com/getplumber/plumber",
+   "patched": "0.3.87",
+   "vulnerable": "<= 0.3.86"
+  }
+ ],
+ "published": "2026-12-18T17:58:43Z",
+ "references": [
+  {
+   "kind": "analysis",
+   "tags": [],
+   "url": "https://github.com/getplumber/plumber/security/advisories/GHSA-w2xj-4v44-6rqr"
+  },
+  {
+   "kind": "analysis",
+   "tags": [],
+   "url": "https://github.com/getplumber/plumber/commit/729e25937f01a417444b7d00f946bfa046c2d6e1"
+  },
+  {
+   "kind": "analysis",
+   "tags": [],
+   "url": "https://github.com/getplumber/plumber/commit/e41475ec20b10ff7e48dfc3010d5877d97a3dc3e"
+  },
+  {
+   "kind": "analysis",
+   "tags": [],
+   "url": "https://github.com/getplumber/plumber/commit/ef9c2751f9853831e8b208e6cf9e2df1fc7d076f"
+  },
+  {
+   "kind": "analysis",
+   "tags": [],
+   "url": "https://github.com/getplumber/plumber/releases/tag/v0.3.86"
+  },
+  {
+   "kind": "analysis",
+   "tags": [],
+   "url": "https://github.com/getplumber/plumber/releases/tag/v0.3.87"
+  },
+  {
+   "kind": "analysis",
+   "tags": [],
+   "url": "https://github.com/advisories/GHSA-w2xj-4v44-6rqr"
+  }
+ ],
+ "sources": [
+  {
+   "kind": "official",
+   "license": "CC-BY-4.0",
+   "name": "GitHub Advisory Database",
+   "url": "https://github.com/advisories/GHSA-w2xj-4v44-6rqr"
+  }
+ ],
+ "title": "plumber: Remote Code Execution and Arbitrary File Read from Untrusted Repositories"
+}
