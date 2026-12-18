@@ -2,6 +2,63 @@
  {
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
+  "category": "vulnerabilidade",
+  "cluster": "c2b894121577beff",
+  "cves": [
+   "CVE-2026-138442"
+  ],
+  "excerpt": "ServiceNow has shipped updates to fix three security flaws in the ServiceNow AI Platform, including one critical-rated flaw that could allow arbitrary code execution on an affected instance. Tracked as CVE-2026-138442 (CVSS score: 9.3), the vulnerability is a sandbox escape flaw…",
+  "id": "c2b894121577beff",
+  "kind": "news",
+  "lang": "en",
+  "published": "2026-12-18T05:21:43Z",
+  "source": "The Hacker News",
+  "summary_pt": "A ServiceNow lançou atualizações para corrigir três falhas na sua Plataforma de IA, entre elas uma vulnerabilidade crítica (CVE‑2026‑138442, CVSS 9.3) que permite execução de código arbitrário sem autenticação.",
+  "title": "Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution",
+  "title_pt": "Falha Crítica na Plataforma de IA da ServiceNow Explorada em Ataques Permite Execução de Código Não Autenticado",
+  "url": "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html"
+ },
+ {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "vulnerabilidade",
+  "cluster": "725df4eb37f79e50",
+  "cves": [
+   "CVE-2026-152654"
+  ],
+  "excerpt": "SonicWall has released security fixes to address a critical vulnerability impacting SMA 1000 Series appliances that's believed to have witnessed exploitation attempts in the wild. The vulnerability, tracked as CVE-2026-152654 (CVSS score: 9.8), has been described as a case of…",
+  "id": "725df4eb37f79e50",
+  "kind": "news",
+  "lang": "en",
+  "published": "2026-12-18T05:21:26Z",
+  "source": "The Hacker News",
+  "summary_pt": "A SonicWall divulgou correções para uma vulnerabilidade crítica (CVE‑2026‑152654, CVSS 9.8) nos appliances SMA 1000, que já teria sido alvo de tentativas de exploração.",
+  "title": "SonicWall Warns of Suspected Exploitation Attempts Targeting Critical SMA 1000 Vulnerability",
+  "title_pt": "SonicWall Alerta Sobre Tentativas Suspeitas de Exploração de Vulnerabilidade Crítica no SMA 1000",
+  "url": "https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html"
+ },
+ {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "vulnerabilidade",
+  "cluster": "892bd56fb5533e90",
+  "cves": [
+   "CVE-2026-149556"
+  ],
+  "excerpt": "Broadcom on Thursday released updates to address 13 security vulnerabilities impacting VMware ESX, vCenter, Workstation, Fusion, and Remote Console, including four critical issues that could be exploited to execute arbitrary code on the system. The vulnerabilities are listed…",
+  "id": "892bd56fb5533e90",
+  "kind": "news",
+  "lang": "en",
+  "published": "2026-12-18T05:18:19Z",
+  "source": "The Hacker News",
+  "summary_pt": "A Broadcom lançou atualizações que corrigem 13 vulnerabilidades nos produtos VMware, destacando quatro falhas críticas que podem possibilitar escape de máquinas virtuais e execução arbitrária de código nos hosts.",
+  "title": "Four Critical VMware Flaws Could Enable VM Escape and Arbitrary Code Execution on Hosts",
+  "title_pt": "Quatro Falhas Críticas na VMware Podem Permitir Escape de VM e Execução Arbitrária de Código em Hosts",
+  "url": "https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html"
+ },
+ {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
   "category": "pesquisa",
   "cluster": "9cbec51ba202a55e",
   "cves": [],
