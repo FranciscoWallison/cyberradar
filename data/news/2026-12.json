@@ -2,6 +2,40 @@
  {
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
+  "category": "phishing",
+  "cluster": "492f9b46b46e28d3",
+  "cves": [],
+  "excerpt": "Meta is introducing a new optional feature called Interests to its Muse artificial intelligence (AI) agent that lets it share users' interests and shopping preferences with Facebook and Instagram. \"This will help personalise your experience and show you better content, including…",
+  "id": "492f9b46b46e28d3",
+  "kind": "news",
+  "lang": "en",
+  "published": "2026-12-19T06:57:04Z",
+  "source": "The Hacker News",
+  "summary_pt": "Aplicativos fraudulentos que imitam o Meta Muse foram publicados na App Store e conseguem assumir contas do Facebook mesmo com autenticação de dois fatores ativada.",
+  "title": "Five Fake Meta Muse Apps on Apple's App Store Hijack Facebook Accounts Despite 2FA",
+  "title_pt": "Cinco aplicativos falsos do Meta Muse na App Store da Apple sequestram contas do Facebook apesar da 2FA",
+  "url": "https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html"
+ },
+ {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "vulnerabilidade",
+  "cluster": "712f9ddd456c9f3f",
+  "cves": [],
+  "excerpt": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA), on Friday, added two high-severity security vulnerabilities impacting impacting Acronis Backup plugin for cPanel and WebHost Manager (WHM) to its Known Exploited Vulnerabilities (KEV) catalog, following reports of…",
+  "id": "712f9ddd456c9f3f",
+  "kind": "news",
+  "lang": "en",
+  "published": "2026-12-19T06:49:06Z",
+  "source": "The Hacker News",
+  "summary_pt": "Dois vulnerabilidades críticas no plugin Acronis Backup para cPanel/WHM foram adicionadas ao catálogo KEV da CISA, permitindo exploração em servidores Linux de hospedagem.",
+  "title": "Hackers Exploit Two Acronis Backup Plugin Flaws Threatening Linux Hosting Servers",
+  "title_pt": "Hackers exploram duas falhas no plugin Acronis Backup que ameaçam servidores Linux de hospedagem",
+  "url": "https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html"
+ },
+ {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
   "category": "vazamento",
   "cluster": "fcd8bf9322510167",
   "cves": [],
@@ -577,6 +611,9 @@
   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153222"
  },
  {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "vulnerabilidade",
   "cluster": "cc0e8ba3fbf777d5",
   "cves": [
    "CVE-2026-153223"
@@ -587,10 +624,15 @@
   "lang": "en",
   "published": "2026-12-18T16:00:00Z",
   "source": "Microsoft Security Response Center",
+  "summary_pt": "A vulnerabilidade CVE‑2026‑153223 permite que PDFs sejam processados sem a devida autorização no Google Chrome, podendo ser mitigada nas versões mais recentes do Chromium e no Microsoft Edge baseado em Chromium.",
   "title": "Chromium CVE-2026-153223: Missing authorization in PDF in Google Chrome",
+  "title_pt": "Chromium CVE-2026-153223: Falta de autorização em PDF no Google Chrome",
   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153223"
  },
  {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "vulnerabilidade",
   "cluster": "63fed4f30a54c121",
   "cves": [
    "CVE-2026-153224"
@@ -601,10 +643,15 @@
   "lang": "en",
   "published": "2026-12-18T16:00:00Z",
   "source": "Microsoft Security Response Center",
+  "summary_pt": "O CVE‑2026‑153224 descreve uma condição de corrida no componente Turbolev do Chrome, corrigida nas atualizações do Chromium e refletida no Edge baseado em Chromium.",
   "title": "Chromium CVE-2026-153224: Race condition in Turbolev in Google Chrome",
+  "title_pt": "Chromium CVE-2026-153224: Condição de corrida no Turbolev no Google Chrome",
   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153224"
  },
  {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "vulnerabilidade",
   "cluster": "cc0e8ba3fbf777d5",
   "cves": [
    "CVE-2026-153225"
@@ -615,10 +662,15 @@
   "lang": "en",
   "published": "2026-12-18T16:00:00Z",
   "source": "Microsoft Security Response Center",
+  "summary_pt": "A falha de uso após liberação (use‑after‑free) identificada como CVE‑2026‑153225 afeta o módulo de mídia do Chrome e foi corrigida nas versões recentes do Chromium.",
   "title": "Chromium CVE-2026-153225: Use after free in Media in Google Chrome",
+  "title_pt": "Chromium CVE-2026-153225: Use after free em Media no Google Chrome",
   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153225"
  },
  {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "vulnerabilidade",
   "cluster": "cc0e8ba3fbf777d5",
   "cves": [
    "CVE-2026-153228"
@@ -629,10 +681,15 @@
   "lang": "en",
   "published": "2026-12-18T16:00:00Z",
   "source": "Microsoft Security Response Center",
+  "summary_pt": "O CVE‑2026‑153228 permite um uso após liberação no Safebrowsing do Chrome, sendo tratado nas atualizações do Chromium e propagado ao Edge.",
   "title": "Chromium CVE-2026-153228: Use after free in Safebrowsing in Google Chrome",
+  "title_pt": "Chromium CVE-2026-153228: Use after free em Safebrowsing no Google Chrome",
   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153228"
  },
  {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "vulnerabilidade",
   "cluster": "cc0e8ba3fbf777d5",
   "cves": [
    "CVE-2026-153229"
@@ -643,10 +700,15 @@
   "lang": "en",
   "published": "2026-12-18T16:00:00Z",
   "source": "Microsoft Security Response Center",
+  "summary_pt": "Esta vulnerabilidade (CVE‑2026‑153229) envolve um uso após liberação no componente WebGL do Chrome, já corrigida nas versões recentes do Chromium.",
   "title": "Chromium CVE-2026-153229: Use after free in WebGL in Google Chrome",
+  "title_pt": "Chromium CVE-2026-153229: Use after free em WebGL no Google Chrome",
   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153229"
  },
  {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "vulnerabilidade",
   "cluster": "cc0e8ba3fbf777d5",
   "cves": [
    "CVE-2026-153230"
@@ -657,7 +719,9 @@
   "lang": "en",
   "published": "2026-12-18T16:00:00Z",
   "source": "Microsoft Security Response Center",
+  "summary_pt": "O CVE‑2026‑153230 descreve um uso após liberação no motor Blink do Chrome, resolvido nas atualizações do Chromium e refletido no Edge.",
   "title": "Chromium CVE-2026-153230: Use after free in Blink in Google Chrome",
+  "title_pt": "Chromium CVE-2026-153230: Use after free em Blink no Google Chrome",
   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153230"
  },
  {
