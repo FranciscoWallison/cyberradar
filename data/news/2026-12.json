@@ -2,6 +2,23 @@
  {
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
+  "category": "apt-espionagem",
+  "cluster": "b8008332caaf6ce2",
+  "cves": [],
+  "excerpt": "A hacker has been sentenced to 100 months in prison for working with a Russian state-sponsored attack group to breach and disrupt systems at oil and gas infrastructure facilities in the United States. [...]",
+  "id": "b8008332caaf6ce2",
+  "kind": "news",
+  "lang": "en",
+  "published": "2026-12-20T15:26:44Z",
+  "source": "BleepingComputer",
+  "summary_pt": "Um hacker foi sentenciado a 100 meses de prisão por colaborar com um grupo patrocinado pelo Estado russo, invadindo e interrompendo sistemas de infraestrutura de petróleo e gás nos Estados Unidos.",
+  "title": "Hacker sentenced for Russian-backed attacks on U.S. energy sector",
+  "title_pt": "Hacker condenado por ataques apoiados pela Rússia ao setor de energia dos EUA",
+  "url": "https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector"
+ },
+ {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
   "cluster": "89edf21446b2052b",
   "cves": [],
