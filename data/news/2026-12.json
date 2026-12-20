@@ -2,6 +2,23 @@
  {
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
+  "category": "vulnerabilidade",
+  "cluster": "89edf21446b2052b",
+  "cves": [],
+  "excerpt": "CISA has added all eight defects to its KEV catalog, urging federal civilian agencies to patch them within three days. The post Mitel Details Eight Exploited MiCollab Flaws as CISA Sounds Alarm appeared first on SecurityWeek .",
+  "id": "89edf21446b2052b",
+  "kind": "news",
+  "lang": "en",
+  "published": "2026-12-20T11:00:00Z",
+  "source": "SecurityWeek",
+  "summary_pt": "CISA incluiu as oito vulnerabilidades do MiCollab no catálogo KEV e recomenda que agências civis federais apliquem patches em até três dias.",
+  "title": "Mitel Details Eight Exploited MiCollab Flaws as CISA Sounds Alarm",
+  "title_pt": "Mitel detalha oito falhas exploradas no MiCollab enquanto CISA emite alerta",
+  "url": "https://www.securityweek.com/mitel-details-eight-exploited-micollab-flaws-as-cisa-sounds-alarm"
+ },
+ {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
   "category": "malware",
   "cluster": "50a4a3512d266476",
   "cves": [],
@@ -207,7 +224,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "dbd256ee0b4d3d52",
+  "cluster": "7ba5cdccf5e30270",
   "cves": [
    "CVE-2026-146888"
   ],
@@ -243,7 +260,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "a79cbb2d21c2906c",
+  "cluster": "cf88aa79e1b52269",
   "cves": [
    "CVE-2026-153200"
   ],
@@ -262,7 +279,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "a79cbb2d21c2906c",
+  "cluster": "cf88aa79e1b52269",
   "cves": [
    "CVE-2026-153201"
   ],
@@ -281,7 +298,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "a79cbb2d21c2906c",
+  "cluster": "cf88aa79e1b52269",
   "cves": [
    "CVE-2026-153202"
   ],
@@ -300,7 +317,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "a79cbb2d21c2906c",
+  "cluster": "cf88aa79e1b52269",
   "cves": [
    "CVE-2026-153096"
   ],
@@ -319,7 +336,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "a79cbb2d21c2906c",
+  "cluster": "cf88aa79e1b52269",
   "cves": [
    "CVE-2026-153097"
   ],
@@ -338,7 +355,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "a79cbb2d21c2906c",
+  "cluster": "cf88aa79e1b52269",
   "cves": [
    "CVE-2026-153203"
   ],
@@ -357,7 +374,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "a79cbb2d21c2906c",
+  "cluster": "cf88aa79e1b52269",
   "cves": [
    "CVE-2026-153204"
   ],
@@ -376,7 +393,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "a79cbb2d21c2906c",
+  "cluster": "cf88aa79e1b52269",
   "cves": [
    "CVE-2026-153205"
   ],
@@ -395,7 +412,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "a79cbb2d21c2906c",
+  "cluster": "cf88aa79e1b52269",
   "cves": [
    "CVE-2026-153206"
   ],
@@ -414,7 +431,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "a79cbb2d21c2906c",
+  "cluster": "cf88aa79e1b52269",
   "cves": [
    "CVE-2026-153208"
   ],
@@ -433,7 +450,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "a79cbb2d21c2906c",
+  "cluster": "cf88aa79e1b52269",
   "cves": [
    "CVE-2026-153209"
   ],
@@ -452,7 +469,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "a79cbb2d21c2906c",
+  "cluster": "cf88aa79e1b52269",
   "cves": [
    "CVE-2026-153210"
   ],
@@ -471,7 +488,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "a79cbb2d21c2906c",
+  "cluster": "cf88aa79e1b52269",
   "cves": [
    "CVE-2026-153211"
   ],
@@ -509,7 +526,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "a79cbb2d21c2906c",
+  "cluster": "cf88aa79e1b52269",
   "cves": [
    "CVE-2026-153213"
   ],
@@ -528,7 +545,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "a79cbb2d21c2906c",
+  "cluster": "cf88aa79e1b52269",
   "cves": [
    "CVE-2026-153214"
   ],
@@ -547,7 +564,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "a79cbb2d21c2906c",
+  "cluster": "cf88aa79e1b52269",
   "cves": [
    "CVE-2026-153215"
   ],
@@ -566,7 +583,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "a79cbb2d21c2906c",
+  "cluster": "cf88aa79e1b52269",
   "cves": [
    "CVE-2026-153216"
   ],
@@ -585,7 +602,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "a79cbb2d21c2906c",
+  "cluster": "cf88aa79e1b52269",
   "cves": [
    "CVE-2026-153217"
   ],
@@ -623,7 +640,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "a79cbb2d21c2906c",
+  "cluster": "cf88aa79e1b52269",
   "cves": [
    "CVE-2026-153219"
   ],
@@ -642,7 +659,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "a79cbb2d21c2906c",
+  "cluster": "cf88aa79e1b52269",
   "cves": [
    "CVE-2026-153220"
   ],
@@ -661,7 +678,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "a79cbb2d21c2906c",
+  "cluster": "cf88aa79e1b52269",
   "cves": [
    "CVE-2026-153221"
   ],
@@ -680,7 +697,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "a79cbb2d21c2906c",
+  "cluster": "cf88aa79e1b52269",
   "cves": [
    "CVE-2026-153222"
   ],
@@ -699,7 +716,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "a79cbb2d21c2906c",
+  "cluster": "cf88aa79e1b52269",
   "cves": [
    "CVE-2026-153223"
   ],
@@ -737,7 +754,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "a79cbb2d21c2906c",
+  "cluster": "cf88aa79e1b52269",
   "cves": [
    "CVE-2026-153225"
   ],
@@ -756,7 +773,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "a79cbb2d21c2906c",
+  "cluster": "cf88aa79e1b52269",
   "cves": [
    "CVE-2026-153228"
   ],
@@ -775,7 +792,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "a79cbb2d21c2906c",
+  "cluster": "cf88aa79e1b52269",
   "cves": [
    "CVE-2026-153229"
   ],
@@ -794,7 +811,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "a79cbb2d21c2906c",
+  "cluster": "cf88aa79e1b52269",
   "cves": [
    "CVE-2026-153230"
   ],
@@ -915,7 +932,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "dbd256ee0b4d3d52",
+  "cluster": "7ba5cdccf5e30270",
   "cves": [
    "CVE-2026-146857",
    "CVE-2026-146859",
@@ -1028,7 +1045,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "dbd256ee0b4d3d52",
+  "cluster": "7ba5cdccf5e30270",
   "cves": [
    "CVE-2026-154269"
   ],
@@ -1081,7 +1098,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "dbd256ee0b4d3d52",
+  "cluster": "7ba5cdccf5e30270",
   "cves": [
    "CVE-2026-151754"
   ],
@@ -1117,7 +1134,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "dbd256ee0b4d3d52",
+  "cluster": "7ba5cdccf5e30270",
   "cves": [
    "CVE-2026-133146"
   ],
@@ -1380,7 +1397,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "dbd256ee0b4d3d52",
+  "cluster": "7ba5cdccf5e30270",
   "cves": [
    "CVE-2026-109500"
   ],
@@ -1399,7 +1416,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "dbd256ee0b4d3d52",
+  "cluster": "7ba5cdccf5e30270",
   "cves": [
    "CVE-2026-110054"
   ],
@@ -1418,7 +1435,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "dbd256ee0b4d3d52",
+  "cluster": "7ba5cdccf5e30270",
   "cves": [
    "CVE-2026-112720"
   ],
@@ -1437,7 +1454,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "dbd256ee0b4d3d52",
+  "cluster": "7ba5cdccf5e30270",
   "cves": [
    "CVE-2026-119987"
   ],
@@ -1456,7 +1473,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "dbd256ee0b4d3d52",
+  "cluster": "7ba5cdccf5e30270",
   "cves": [
    "CVE-2026-118732"
   ],
@@ -1475,7 +1492,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "dbd256ee0b4d3d52",
+  "cluster": "7ba5cdccf5e30270",
   "cves": [
    "CVE-2026-109489"
   ],
@@ -1494,7 +1511,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "dbd256ee0b4d3d52",
+  "cluster": "7ba5cdccf5e30270",
   "cves": [
    "CVE-2026-122186"
   ],
@@ -1589,7 +1606,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "dbd256ee0b4d3d52",
+  "cluster": "7ba5cdccf5e30270",
   "cves": [
    "CVE-2026-125148"
   ],
@@ -1608,7 +1625,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "dbd256ee0b4d3d52",
+  "cluster": "7ba5cdccf5e30270",
   "cves": [
    "CVE-2026-139928"
   ],
@@ -1731,7 +1748,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "dbd256ee0b4d3d52",
+  "cluster": "7ba5cdccf5e30270",
   "cves": [],
   "excerpt": "Attackers are now exploiting a maximum-severity SAP NetWeaver vulnerability that lets them bypass authentication and impersonate other users. [...]",
   "id": "e07af92c89139f2d",
@@ -2018,7 +2035,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "dbd256ee0b4d3d52",
+  "cluster": "7ba5cdccf5e30270",
   "cves": [
    "CVE-2026-133146",
    "CVE-2026-151754",
@@ -2120,7 +2137,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "dbd256ee0b4d3d52",
+  "cluster": "7ba5cdccf5e30270",
   "cves": [
    "CVE-2026-145705"
   ],
@@ -2190,7 +2207,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "dbd256ee0b4d3d52",
+  "cluster": "7ba5cdccf5e30270",
   "cves": [
    "CVE-2026-131524"
   ],
@@ -2328,7 +2345,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "dbd256ee0b4d3d52",
+  "cluster": "7ba5cdccf5e30270",
   "cves": [
    "CVE-2026-142383"
   ],
@@ -2468,7 +2485,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "dbd256ee0b4d3d52",
+  "cluster": "7ba5cdccf5e30270",
   "cves": [
    "CVE-2026-131524"
   ],
@@ -2629,7 +2646,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "dbd256ee0b4d3d52",
+  "cluster": "7ba5cdccf5e30270",
   "cves": [],
   "excerpt": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) is warning that attackers are exploiting two critical vulnerabilities in VMware vCenter Server and ONLYOFFICE Workspace to gain unauthenticated access and execute arbitrary commands. [...]",
   "id": "3940484c32f59d8c",
@@ -2680,7 +2697,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "dbd256ee0b4d3d52",
+  "cluster": "7ba5cdccf5e30270",
   "cves": [
    "CVE-2026-142383"
   ],
@@ -2784,7 +2801,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "dbd256ee0b4d3d52",
+  "cluster": "7ba5cdccf5e30270",
   "cves": [
    "CVE-2022-0342",
    "CVE-2022-26771",
@@ -2877,7 +2894,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "dbd256ee0b4d3d52",
+  "cluster": "7ba5cdccf5e30270",
   "cves": [
    "CVE-2026-120017"
   ],
@@ -2930,7 +2947,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "dbd256ee0b4d3d52",
+  "cluster": "7ba5cdccf5e30270",
   "cves": [
    "CVE-2026-120017"
   ],
@@ -3000,7 +3017,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "dbd256ee0b4d3d52",
+  "cluster": "7ba5cdccf5e30270",
   "cves": [],
   "excerpt": "A threat actor cloned public PoC code and started exploiting the bug on November 29, five days after public disclosure. The post Critical VMware vCenter Flaw Exploited in AI-Assisted Attack appeared first on SecurityWeek .",
   "id": "cc99bdc33a0989be",
@@ -3068,7 +3085,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "dbd256ee0b4d3d52",
+  "cluster": "7ba5cdccf5e30270",
   "cves": [
    "CVE-2026-123903"
   ],
@@ -3087,7 +3104,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "a79cbb2d21c2906c",
+  "cluster": "cf88aa79e1b52269",
   "cves": [
    "CVE-2026-148062"
   ],
@@ -3106,7 +3123,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "a79cbb2d21c2906c",
+  "cluster": "cf88aa79e1b52269",
   "cves": [
    "CVE-2026-141875"
   ],
@@ -3125,7 +3142,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "a79cbb2d21c2906c",
+  "cluster": "cf88aa79e1b52269",
   "cves": [
    "CVE-2026-141830"
   ],
@@ -3163,7 +3180,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "a79cbb2d21c2906c",
+  "cluster": "cf88aa79e1b52269",
   "cves": [
    "CVE-2026-141765"
   ],
@@ -3182,7 +3199,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "a79cbb2d21c2906c",
+  "cluster": "cf88aa79e1b52269",
   "cves": [
    "CVE-2026-141752"
   ],
@@ -3201,7 +3218,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "a79cbb2d21c2906c",
+  "cluster": "cf88aa79e1b52269",
   "cves": [
    "CVE-2026-141724"
   ],
@@ -3220,7 +3237,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "a79cbb2d21c2906c",
+  "cluster": "cf88aa79e1b52269",
   "cves": [
    "CVE-2026-141717"
   ],
@@ -3239,7 +3256,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "a79cbb2d21c2906c",
+  "cluster": "cf88aa79e1b52269",
   "cves": [
    "CVE-2026-141685"
   ],
@@ -3258,7 +3275,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "a79cbb2d21c2906c",
+  "cluster": "cf88aa79e1b52269",
   "cves": [
    "CVE-2026-141683"
   ],
@@ -3542,7 +3559,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "a79cbb2d21c2906c",
+  "cluster": "cf88aa79e1b52269",
   "cves": [
    "CVE-2026-147918"
   ],
@@ -3561,7 +3578,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "a79cbb2d21c2906c",
+  "cluster": "cf88aa79e1b52269",
   "cves": [
    "CVE-2026-147990"
   ],
@@ -3580,7 +3597,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "a79cbb2d21c2906c",
+  "cluster": "cf88aa79e1b52269",
   "cves": [
    "CVE-2026-147853"
   ],
@@ -3599,7 +3616,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "a79cbb2d21c2906c",
+  "cluster": "cf88aa79e1b52269",
   "cves": [
    "CVE-2026-148060"
   ],
@@ -3675,7 +3692,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "a79cbb2d21c2906c",
+  "cluster": "cf88aa79e1b52269",
   "cves": [
    "CVE-2026-148061"
   ],
@@ -3694,7 +3711,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "a79cbb2d21c2906c",
+  "cluster": "cf88aa79e1b52269",
   "cves": [
    "CVE-2026-147993"
   ],
@@ -3713,7 +3730,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "a79cbb2d21c2906c",
+  "cluster": "cf88aa79e1b52269",
   "cves": [
    "CVE-2026-147921"
   ],
@@ -3732,7 +3749,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "a79cbb2d21c2906c",
+  "cluster": "cf88aa79e1b52269",
   "cves": [
    "CVE-2026-147855"
   ],
@@ -3751,7 +3768,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "a79cbb2d21c2906c",
+  "cluster": "cf88aa79e1b52269",
   "cves": [
    "CVE-2026-147994"
   ],
@@ -3770,7 +3787,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "a79cbb2d21c2906c",
+  "cluster": "cf88aa79e1b52269",
   "cves": [
    "CVE-2026-147995"
   ],
@@ -4089,7 +4106,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "dbd256ee0b4d3d52",
+  "cluster": "7ba5cdccf5e30270",
   "cves": [
    "CVE-2026-123903",
    "CVE-2026-142119"
@@ -4149,7 +4166,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "7f536318093d9de7",
+  "cluster": "5fe26e5e9285c84f",
   "cves": [
    "CVE-2026-111497"
   ],
@@ -4493,7 +4510,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "malware",
-  "cluster": "dbd256ee0b4d3d52",
+  "cluster": "7ba5cdccf5e30270",
   "cves": [
    "CVE-2026-142748"
   ],
@@ -4512,7 +4529,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "malware",
-  "cluster": "dbd256ee0b4d3d52",
+  "cluster": "7ba5cdccf5e30270",
   "cves": [
    "CVE-2026-142748"
   ],
@@ -4701,7 +4718,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "dbd256ee0b4d3d52",
+  "cluster": "7ba5cdccf5e30270",
   "cves": [
    "CVE-2026-130134"
   ],
@@ -4805,7 +4822,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "dbd256ee0b4d3d52",
+  "cluster": "7ba5cdccf5e30270",
   "cves": [
    "CVE-2026-140097"
   ],
@@ -5045,7 +5062,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "dbd256ee0b4d3d52",
+  "cluster": "7ba5cdccf5e30270",
   "cves": [
    "CVE-2026-142748",
    "CVE-2026-145705"
@@ -5133,7 +5150,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "malware",
-  "cluster": "dbd256ee0b4d3d52",
+  "cluster": "7ba5cdccf5e30270",
   "cves": [
    "CVE-2026-140097"
   ],
@@ -5441,7 +5458,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "malware",
-  "cluster": "dbd256ee0b4d3d52",
+  "cluster": "7ba5cdccf5e30270",
   "cves": [
    "CVE-2026-140097"
   ],
@@ -5460,7 +5477,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "dbd256ee0b4d3d52",
+  "cluster": "7ba5cdccf5e30270",
   "cves": [
    "CVE-2026-122187"
   ],
@@ -5479,7 +5496,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "dbd256ee0b4d3d52",
+  "cluster": "7ba5cdccf5e30270",
   "cves": [
    "CVE-2026-125590"
   ],
@@ -5498,7 +5515,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "dbd256ee0b4d3d52",
+  "cluster": "7ba5cdccf5e30270",
   "cves": [
    "CVE-2026-126522"
   ],
@@ -5585,7 +5602,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "dbd256ee0b4d3d52",
+  "cluster": "7ba5cdccf5e30270",
   "cves": [
    "CVE-2026-145705"
   ],
@@ -5689,7 +5706,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "dbd256ee0b4d3d52",
+  "cluster": "7ba5cdccf5e30270",
   "cves": [
    "CVE-2026-140097"
   ],
@@ -5742,7 +5759,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "dbd256ee0b4d3d52",
+  "cluster": "7ba5cdccf5e30270",
   "cves": [
    "CVE-2026-0342"
   ],
@@ -5948,7 +5965,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "patch",
-  "cluster": "dbd256ee0b4d3d52",
+  "cluster": "7ba5cdccf5e30270",
   "cves": [
    "CVE-2026-105519"
   ],
@@ -6069,7 +6086,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "dbd256ee0b4d3d52",
+  "cluster": "7ba5cdccf5e30270",
   "cves": [
    "CVE-2026-147577"
   ],
@@ -6088,7 +6105,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "dbd256ee0b4d3d52",
+  "cluster": "7ba5cdccf5e30270",
   "cves": [
    "CVE-2026-0342"
   ],
@@ -6158,7 +6175,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "dbd256ee0b4d3d52",
+  "cluster": "7ba5cdccf5e30270",
   "cves": [
    "CVE-2026-147577"
   ],
@@ -6194,7 +6211,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "dbd256ee0b4d3d52",
+  "cluster": "7ba5cdccf5e30270",
   "cves": [
    "CVE-2026-145713"
   ],
@@ -6232,7 +6249,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "dbd256ee0b4d3d52",
+  "cluster": "7ba5cdccf5e30270",
   "cves": [
    "CVE-2026-145711"
   ],
@@ -6251,7 +6268,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "dbd256ee0b4d3d52",
+  "cluster": "7ba5cdccf5e30270",
   "cves": [
    "CVE-2026-139933"
   ],
@@ -6287,7 +6304,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "dbd256ee0b4d3d52",
+  "cluster": "7ba5cdccf5e30270",
   "cves": [
    "CVE-2026-105519"
   ],
@@ -6306,7 +6323,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "dbd256ee0b4d3d52",
+  "cluster": "7ba5cdccf5e30270",
   "cves": [
    "CVE-2026-145693"
   ],
@@ -6325,7 +6342,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "dbd256ee0b4d3d52",
+  "cluster": "7ba5cdccf5e30270",
   "cves": [
    "CVE-2026-118155"
   ],
@@ -6344,7 +6361,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "dbd256ee0b4d3d52",
+  "cluster": "7ba5cdccf5e30270",
   "cves": [
    "CVE-2026-118158"
   ],
@@ -6363,7 +6380,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "dbd256ee0b4d3d52",
+  "cluster": "7ba5cdccf5e30270",
   "cves": [
    "CVE-2026-132569"
   ],
@@ -6382,7 +6399,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "dbd256ee0b4d3d52",
+  "cluster": "7ba5cdccf5e30270",
   "cves": [
    "CVE-2026-132570"
   ],
@@ -6401,7 +6418,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "dbd256ee0b4d3d52",
+  "cluster": "7ba5cdccf5e30270",
   "cves": [
    "CVE-2026-132571"
   ],
@@ -6420,7 +6437,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "dbd256ee0b4d3d52",
+  "cluster": "7ba5cdccf5e30270",
   "cves": [
    "CVE-2026-132572"
   ],
@@ -6439,7 +6456,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "dbd256ee0b4d3d52",
+  "cluster": "7ba5cdccf5e30270",
   "cves": [
    "CVE-2026-132573"
   ],
@@ -6458,7 +6475,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "dbd256ee0b4d3d52",
+  "cluster": "7ba5cdccf5e30270",
   "cves": [
    "CVE-2026-132575"
   ],
@@ -6477,7 +6494,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "dbd256ee0b4d3d52",
+  "cluster": "7ba5cdccf5e30270",
   "cves": [
    "CVE-2026-132576"
   ],
@@ -6496,7 +6513,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "dbd256ee0b4d3d52",
+  "cluster": "7ba5cdccf5e30270",
   "cves": [
    "CVE-2026-132577"
   ],
@@ -6515,7 +6532,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "dbd256ee0b4d3d52",
+  "cluster": "7ba5cdccf5e30270",
   "cves": [
    "CVE-2026-132578"
   ],
@@ -6534,7 +6551,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "dbd256ee0b4d3d52",
+  "cluster": "7ba5cdccf5e30270",
   "cves": [
    "CVE-2026-139917"
   ],
@@ -6553,7 +6570,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "dbd256ee0b4d3d52",
+  "cluster": "7ba5cdccf5e30270",
   "cves": [
    "CVE-2026-139921"
   ],
@@ -6589,7 +6606,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "dbd256ee0b4d3d52",
+  "cluster": "7ba5cdccf5e30270",
   "cves": [
    "CVE-2026-52910"
   ],
@@ -6625,7 +6642,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "dbd256ee0b4d3d52",
+  "cluster": "7ba5cdccf5e30270",
   "cves": [
    "CVE-2026-142748"
   ],
@@ -6712,7 +6729,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "dbd256ee0b4d3d52",
+  "cluster": "7ba5cdccf5e30270",
   "cves": [
    "CVE-2026-0342",
    "CVE-2026-105519",
@@ -6883,7 +6900,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "dbd256ee0b4d3d52",
+  "cluster": "7ba5cdccf5e30270",
   "cves": [
    "CVE-2026-142748"
   ],
@@ -6902,7 +6919,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "patch",
-  "cluster": "dbd256ee0b4d3d52",
+  "cluster": "7ba5cdccf5e30270",
   "cves": [
    "CVE-2026-105519",
    "CVE-2026-142748"
@@ -6922,7 +6939,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "dbd256ee0b4d3d52",
+  "cluster": "7ba5cdccf5e30270",
   "cves": [
    "CVE-2026-147577"
   ],
@@ -7043,7 +7060,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "dbd256ee0b4d3d52",
+  "cluster": "7ba5cdccf5e30270",
   "cves": [],
   "excerpt": "Cisco warned customers to patch an actively exploited AsyncOS zero-day flaw that lets attackers gain root-level command execution on Secure Email Gateways. [...]",
   "id": "4f904abc063b0c0d",
@@ -7094,7 +7111,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "dbd256ee0b4d3d52",
+  "cluster": "7ba5cdccf5e30270",
   "cves": [
    "CVE-2026-131530"
   ],
@@ -7164,7 +7181,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "dbd256ee0b4d3d52",
+  "cluster": "7ba5cdccf5e30270",
   "cves": [
    "CVE-2026-144435"
   ],
@@ -7183,7 +7200,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "dbd256ee0b4d3d52",
+  "cluster": "7ba5cdccf5e30270",
   "cves": [
    "CVE-2026-131530"
   ],
@@ -7338,7 +7355,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "dbd256ee0b4d3d52",
+  "cluster": "7ba5cdccf5e30270",
   "cves": [
    "CVE-2026-142748"
   ],
@@ -7357,7 +7374,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "dbd256ee0b4d3d52",
+  "cluster": "7ba5cdccf5e30270",
   "cves": [
    "CVE-2026-136558"
   ],
@@ -7376,7 +7393,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "dbd256ee0b4d3d52",
+  "cluster": "7ba5cdccf5e30270",
   "cves": [
    "CVE-2026-122215"
   ],
@@ -7395,7 +7412,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "dbd256ee0b4d3d52",
+  "cluster": "7ba5cdccf5e30270",
   "cves": [
    "CVE-2026-145705"
   ],
@@ -7552,7 +7569,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "dbd256ee0b4d3d52",
+  "cluster": "7ba5cdccf5e30270",
   "cves": [
    "CVE-2026-23871",
    "CVE-2026-52910",
@@ -7593,7 +7610,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "dbd256ee0b4d3d52",
+  "cluster": "7ba5cdccf5e30270",
   "cves": [
    "CVE-2026-142748"
   ],
@@ -7646,7 +7663,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "dbd256ee0b4d3d52",
+  "cluster": "7ba5cdccf5e30270",
   "cves": [
    "CVE-2026-142748"
   ],
@@ -7767,7 +7784,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "dbd256ee0b4d3d52",
+  "cluster": "7ba5cdccf5e30270",
   "cves": [
    "CVE-2026-142748"
   ],
@@ -7820,7 +7837,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "patch",
-  "cluster": "dbd256ee0b4d3d52",
+  "cluster": "7ba5cdccf5e30270",
   "cves": [
    "CVE-2026-142748"
   ],
@@ -8145,7 +8162,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "dbd256ee0b4d3d52",
+  "cluster": "7ba5cdccf5e30270",
   "cves": [
    "CVE-2026-125144"
   ],
@@ -8202,7 +8219,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "dbd256ee0b4d3d52",
+  "cluster": "7ba5cdccf5e30270",
   "cves": [
    "CVE-2026-145698"
   ],
@@ -8221,7 +8238,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "dbd256ee0b4d3d52",
+  "cluster": "7ba5cdccf5e30270",
   "cves": [
    "CVE-2026-109458"
   ],
@@ -8259,7 +8276,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "dbd256ee0b4d3d52",
+  "cluster": "7ba5cdccf5e30270",
   "cves": [
    "CVE-2026-128173"
   ],
@@ -8278,7 +8295,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "dbd256ee0b4d3d52",
+  "cluster": "7ba5cdccf5e30270",
   "cves": [
    "CVE-2026-70061"
   ],
@@ -8297,7 +8314,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "dbd256ee0b4d3d52",
+  "cluster": "7ba5cdccf5e30270",
   "cves": [
    "CVE-2026-58648"
   ],
@@ -8316,7 +8333,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "dbd256ee0b4d3d52",
+  "cluster": "7ba5cdccf5e30270",
   "cves": [
    "CVE-2026-85937"
   ],
@@ -8335,7 +8352,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "dbd256ee0b4d3d52",
+  "cluster": "7ba5cdccf5e30270",
   "cves": [
    "CVE-2026-85944"
   ],
@@ -8354,7 +8371,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "dbd256ee0b4d3d52",
+  "cluster": "7ba5cdccf5e30270",
   "cves": [
    "CVE-2026-87703"
   ],
@@ -8373,7 +8390,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "dbd256ee0b4d3d52",
+  "cluster": "7ba5cdccf5e30270",
   "cves": [
    "CVE-2026-125568"
   ],
@@ -8392,7 +8409,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "dbd256ee0b4d3d52",
+  "cluster": "7ba5cdccf5e30270",
   "cves": [
    "CVE-2026-145709"
   ],
@@ -8411,7 +8428,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "dbd256ee0b4d3d52",
+  "cluster": "7ba5cdccf5e30270",
   "cves": [
    "CVE-2026-135333"
   ],
@@ -8430,7 +8447,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "dbd256ee0b4d3d52",
+  "cluster": "7ba5cdccf5e30270",
   "cves": [
    "CVE-2026-144362"
   ],
@@ -8449,7 +8466,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "dbd256ee0b4d3d52",
+  "cluster": "7ba5cdccf5e30270",
   "cves": [
    "CVE-2026-144363"
   ],
@@ -8468,7 +8485,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "dbd256ee0b4d3d52",
+  "cluster": "7ba5cdccf5e30270",
   "cves": [
    "CVE-2026-134145"
   ],
@@ -8506,7 +8523,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "dbd256ee0b4d3d52",
+  "cluster": "7ba5cdccf5e30270",
   "cves": [
    "CVE-2026-134147"
   ],
@@ -8525,7 +8542,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "dbd256ee0b4d3d52",
+  "cluster": "7ba5cdccf5e30270",
   "cves": [
    "CVE-2026-134149"
   ],
@@ -8544,7 +8561,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "dbd256ee0b4d3d52",
+  "cluster": "7ba5cdccf5e30270",
   "cves": [
    "CVE-2026-134150"
   ],
@@ -8658,7 +8675,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "dbd256ee0b4d3d52",
+  "cluster": "7ba5cdccf5e30270",
   "cves": [
    "CVE-2026-134157"
   ],
@@ -8677,7 +8694,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "dbd256ee0b4d3d52",
+  "cluster": "7ba5cdccf5e30270",
   "cves": [
    "CVE-2026-134158"
   ],
@@ -8713,7 +8730,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "dbd256ee0b4d3d52",
+  "cluster": "7ba5cdccf5e30270",
   "cves": [
    "CVE-2026-134160"
   ],
@@ -9276,7 +9293,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "dbd256ee0b4d3d52",
+  "cluster": "7ba5cdccf5e30270",
   "cves": [
    "CVE-2026-145693"
   ],
@@ -9586,7 +9603,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "dbd256ee0b4d3d52",
+  "cluster": "7ba5cdccf5e30270",
   "cves": [
    "CVE-2026-145693"
   ],
@@ -9838,7 +9855,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "dbd256ee0b4d3d52",
+  "cluster": "7ba5cdccf5e30270",
   "cves": [
    "CVE-2026-145693"
   ],
