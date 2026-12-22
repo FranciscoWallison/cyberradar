@@ -1,0 +1,79 @@
+{
+ "affected": [],
+ "aliases": [],
+ "cvss": [
+  {
+   "assigner": "GitHub (GHSA)",
+   "baseScore": 5.3,
+   "severity": null,
+   "type": "Secondary",
+   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:L",
+   "version": "3.1"
+  }
+ ],
+ "cwe": [
+  "CWE-770"
+ ],
+ "description_official": "## Duplicate Advisory\n\nThis advisory has been withdrawn because it is a duplicate of <insert GHSA>. This link is maintained to preserve external references.\n\n## Original Description\nprobe-image-size before 7.5.0 contains an unbounded memory buffering vulnerability in parseExif in lib/parse_stream/webp.js that allows remote attackers to exhaust memory via an attacker-declared EXIF chunk length. Attackers can supply a WebP stream or URL to probe(url) or probe(stream) declaring a huge EXIF length after VP8X, causing unbounded buffering and process memory exhaustion.",
+ "exploitation": {
+  "publicExploit": false
+ },
+ "ghsa_severity": "MEDIUM",
+ "id": "GHSA-9333-r9c6-36p6",
+ "lastModified": "2026-12-21T22:54:58Z",
+ "packages": [
+  {
+   "ecosystem": "npm",
+   "name": "probe-image-size",
+   "patched": null,
+   "vulnerable": "< 7.5.0"
+  }
+ ],
+ "published": "2026-11-21T00:31:26Z",
+ "references": [
+  {
+   "kind": "analysis",
+   "tags": [],
+   "url": "https://github.com/nodeca/probe-image-size/security/advisories/GHSA-5v8x-rm7w-m4c7"
+  },
+  {
+   "kind": "analysis",
+   "tags": [],
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-134166"
+  },
+  {
+   "kind": "analysis",
+   "tags": [],
+   "url": "https://github.com/nodeca/probe-image-size/commit/d91678eaff2aad93f7b05bc5212b75856164ec7a"
+  },
+  {
+   "kind": "analysis",
+   "tags": [],
+   "url": "https://github.com/nodeca/probe-image-size/blob/64565c3c8b4b69655426cdfce250e6a93455c9da/lib/parse_stream/webp.js#L91-L92"
+  },
+  {
+   "kind": "analysis",
+   "tags": [],
+   "url": "https://www.npmjs.com/package/probe-image-size/v/7.5.0"
+  },
+  {
+   "kind": "analysis",
+   "tags": [],
+   "url": "https://www.vulncheck.com/advisories/probe-image-size-before-7.5.0-memory-exhaustion-via-webp-exif-chunk-length"
+  },
+  {
+   "kind": "analysis",
+   "tags": [],
+   "url": "https://github.com/advisories/GHSA-9333-r9c6-36p6"
+  }
+ ],
+ "sources": [
+  {
+   "kind": "official",
+   "license": "CC-BY-4.0",
+   "name": "GitHub Advisory Database",
+   "url": "https://github.com/advisories/GHSA-9333-r9c6-36p6"
+  }
+ ],
+ "title": "Duplicate Advisory: probe-image-size WebP stream parser buffers an attacker-declared EXIF chunk without limit"
+}

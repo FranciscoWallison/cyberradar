@@ -1,0 +1,64 @@
+{
+ "affected": [],
+ "aliases": [],
+ "cvss": [
+  {
+   "assigner": "GitHub (GHSA)",
+   "baseScore": 4.0,
+   "severity": null,
+   "type": "Secondary",
+   "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:C/C:N/I:L/A:N",
+   "version": "3.1"
+  }
+ ],
+ "cwe": [
+  "CWE-20"
+ ],
+ "description_official": "### Duplicate Advisory\nThis advisory has been withdrawn because it is a duplicate of GHSA-3wr7-993q-jrff. This link is maintained to preserve external references.\n\n### Original Description\nCoraza before 3.8.1 extracts multipart upload filenames with Go's mime.ParseMediaType, which silently ignores RFC 5987 filename* parameters whose charset is not utf-8 or us-ascii. Unauthenticated attackers can send a decoy filename with filename*=iso-8859-1''shell.php, or filename* alone, so FILES-based rules never see the real name, letting dangerous uploads reach backends that honor filename*.",
+ "exploitation": {
+  "publicExploit": false
+ },
+ "ghsa_severity": "MEDIUM",
+ "id": "GHSA-7xj5-pmcw-rwmp",
+ "lastModified": "2026-12-22T00:25:20Z",
+ "packages": [
+  {
+   "ecosystem": "go",
+   "name": "github.com/corazawaf/coraza/v3",
+   "patched": null,
+   "vulnerable": "< 3.8.1"
+  }
+ ],
+ "published": "2026-10-21T03:32:26Z",
+ "references": [
+  {
+   "kind": "analysis",
+   "tags": [],
+   "url": "https://github.com/corazawaf/coraza/security/advisories/GHSA-3wr7-993q-jrff"
+  },
+  {
+   "kind": "analysis",
+   "tags": [],
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-114101"
+  },
+  {
+   "kind": "analysis",
+   "tags": [],
+   "url": "https://www.vulncheck.com/advisories/coraza-before-3.8.1-multipart-filename-charset-handling-files-rule-bypass"
+  },
+  {
+   "kind": "analysis",
+   "tags": [],
+   "url": "https://github.com/advisories/GHSA-7xj5-pmcw-rwmp"
+  }
+ ],
+ "sources": [
+  {
+   "kind": "official",
+   "license": "CC-BY-4.0",
+   "name": "GitHub Advisory Database",
+   "url": "https://github.com/advisories/GHSA-7xj5-pmcw-rwmp"
+  }
+ ],
+ "title": "Duplicate Advisory: Coraza: Multipart filename* (RFC 5987) charset restriction lets a decoy filename bypass FILES-based rules"
+}
