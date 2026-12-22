@@ -1,0 +1,64 @@
+{
+ "affected": [],
+ "aliases": [],
+ "cvss": [
+  {
+   "assigner": "GitHub (GHSA)",
+   "baseScore": 10.0,
+   "severity": null,
+   "type": "Secondary",
+   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
+   "version": "3.1"
+  }
+ ],
+ "cwe": [
+  "CWE-94"
+ ],
+ "description_official": "## Duplicate Advisory\n\nThis advisory has been withdrawn because it is a duplicate of GHSA-j89j-5m6r-cr2q. This link is maintained to preserve external references.\n\n## Original Description\nvm2 through 3.12.0 (fixed in 3.12.1) does not correctly handle a nullish `this` receiver in the apply trap of its bridge (lib/bridge.js): when sandboxed code calls a host-provided non-strict (sloppy-mode) function without a receiver — e.g. `fn()`, a detached method, `fn.call()`, `fn.apply(undefined)`, `Reflect.apply(fn, undefined, [])`, or `fn.bind()()` — the undefined receiver is passed straight through to the host call, and V8 substitutes the host realm's global object for `this`. vm2 then wraps and returns that object to the sandbox, giving sandboxed script a live proxy of the host global. This allows a complete sandbox escape: untrusted script can reach `process` and execute arbitrary code/commands on the host (for example via `process.getBuiltinModule('child_process').execSync`). Exploitation requires that the embedding application expose at least one non-strict host function to the sandbox; strict-mode and ES module host functions are not affected.",
+ "exploitation": {
+  "publicExploit": false
+ },
+ "ghsa_severity": "CRITICAL",
+ "id": "GHSA-2mqq-5j76-f3c6",
+ "lastModified": "2026-12-22T18:35:51Z",
+ "packages": [
+  {
+   "ecosystem": "npm",
+   "name": "vm2",
+   "patched": null,
+   "vulnerable": "< 3.12.1"
+  }
+ ],
+ "published": "2026-09-18T15:32:18Z",
+ "references": [
+  {
+   "kind": "analysis",
+   "tags": [],
+   "url": "https://github.com/patriksimek/vm2/security/advisories/GHSA-j89j-5m6r-cr2q"
+  },
+  {
+   "kind": "analysis",
+   "tags": [],
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-93603"
+  },
+  {
+   "kind": "analysis",
+   "tags": [],
+   "url": "https://www.vulncheck.com/advisories/vm2-before-3.12.1-sandbox-escape-rce-via-non-strict-host-function"
+  },
+  {
+   "kind": "analysis",
+   "tags": [],
+   "url": "https://github.com/advisories/GHSA-2mqq-5j76-f3c6"
+  }
+ ],
+ "sources": [
+  {
+   "kind": "official",
+   "license": "CC-BY-4.0",
+   "name": "GitHub Advisory Database",
+   "url": "https://github.com/advisories/GHSA-2mqq-5j76-f3c6"
+  }
+ ],
+ "title": "Duplicate Advisory: vm2 sandbox escape through a nullish receiver on exposed non-strict host functions"
+}

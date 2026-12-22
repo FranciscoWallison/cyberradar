@@ -1,0 +1,79 @@
+{
+ "affected": [],
+ "aliases": [],
+ "cvss": [
+  {
+   "assigner": "GitHub (GHSA)",
+   "baseScore": 5.9,
+   "severity": null,
+   "type": "Secondary",
+   "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H",
+   "version": "3.1"
+  }
+ ],
+ "cwe": [
+  "CWE-1321"
+ ],
+ "description_official": "## Duplicate Advisory\n\nThis advisory has been withdrawn because it is a duplicate of GHSA-6746-99mh-37fc. This link is maintained to preserve external references.\n\n## Original Description\nAxios 1.7.6 before 1.21.0 contains a prototype pollution gadget in the fetch adapter signal cleanup in lib/helpers/composeSignals.js that allows attackers to crash Node.js processes. Attackers who pollute Object.prototype.unsubscribe with a non-callable value trigger an uncaught TypeError during AbortSignal cleanup, terminating the process when no uncaughtException handler exists.",
+ "exploitation": {
+  "publicExploit": false
+ },
+ "ghsa_severity": "HIGH",
+ "id": "GHSA-32c9-gh73-v4mq",
+ "lastModified": "2026-12-22T18:38:03Z",
+ "packages": [
+  {
+   "ecosystem": "npm",
+   "name": "axios",
+   "patched": null,
+   "vulnerable": ">= 1.7.6, < 1.21.0"
+  }
+ ],
+ "published": "2026-11-30T18:32:20Z",
+ "references": [
+  {
+   "kind": "analysis",
+   "tags": [],
+   "url": "https://github.com/axios/axios/security/advisories/GHSA-6746-99mh-37fc"
+  },
+  {
+   "kind": "analysis",
+   "tags": [],
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-139876"
+  },
+  {
+   "kind": "analysis",
+   "tags": [],
+   "url": "https://github.com/axios/axios/commit/2498c233438eb72c9a9ee8540ded19c6ef4224fa"
+  },
+  {
+   "kind": "analysis",
+   "tags": [],
+   "url": "https://github.com/axios/axios/blob/v1.20.0/lib/helpers/composeSignals.js#L36-L46"
+  },
+  {
+   "kind": "analysis",
+   "tags": [],
+   "url": "https://github.com/axios/axios/releases/tag/v1.21.0"
+  },
+  {
+   "kind": "analysis",
+   "tags": [],
+   "url": "https://www.vulncheck.com/advisories/axios-1.7.6-before-1.21.0-denial-of-service-via-prototype-polluted-unsubscribe"
+  },
+  {
+   "kind": "analysis",
+   "tags": [],
+   "url": "https://github.com/advisories/GHSA-32c9-gh73-v4mq"
+  }
+ ],
+ "sources": [
+  {
+   "kind": "official",
+   "license": "CC-BY-4.0",
+   "name": "GitHub Advisory Database",
+   "url": "https://github.com/advisories/GHSA-32c9-gh73-v4mq"
+  }
+ ],
+ "title": "Duplicate Advisory: Prototype-polluted unsubscribe causes an uncaught exception in fetch signal cleanup"
+}

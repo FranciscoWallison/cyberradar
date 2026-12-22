@@ -1,0 +1,94 @@
+{
+ "affected": [],
+ "aliases": [],
+ "cvss": [
+  {
+   "assigner": "GitHub (GHSA)",
+   "baseScore": 5.9,
+   "severity": null,
+   "type": "Secondary",
+   "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H",
+   "version": "3.1"
+  }
+ ],
+ "cwe": [
+  "CWE-407"
+ ],
+ "description_official": "## Duplicate Advisory\n\nThis advisory has been withdrawn because it is a duplicate of GHSA-67xj-gfww-g738. This link is maintained to preserve external references.\n\n## Original Description\npostcss-selector-parser before 6.1.6 and 7.x before 7.1.8 contains a denial of service vulnerability that allows remote attackers to exhaust CPU through quadratic-time selector parsing in src/parser.js. Attackers can supply tens of kilobytes of crafted selectors exploiting splitWord(), space(), parenthesis handling, or cssesc backslash escaping to block the Node.js event loop for seconds.",
+ "exploitation": {
+  "publicExploit": false
+ },
+ "ghsa_severity": "HIGH",
+ "id": "GHSA-73q4-x9m2-5h2r",
+ "lastModified": "2026-12-22T18:42:43Z",
+ "packages": [
+  {
+   "ecosystem": "npm",
+   "name": "postcss-selector-parser",
+   "patched": null,
+   "vulnerable": ">= 4.0.0-rc.0, < 6.1.6"
+  }
+ ],
+ "published": "2026-12-04T03:31:01Z",
+ "references": [
+  {
+   "kind": "analysis",
+   "tags": [],
+   "url": "https://github.com/postcss/postcss-selector-parser/security/advisories/GHSA-67xj-gfww-g738"
+  },
+  {
+   "kind": "analysis",
+   "tags": [],
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144684"
+  },
+  {
+   "kind": "analysis",
+   "tags": [],
+   "url": "https://github.com/postcss/postcss-selector-parser/commit/6e311aa71c1eff5423b79ad662b376755cfa4e65"
+  },
+  {
+   "kind": "analysis",
+   "tags": [],
+   "url": "https://github.com/postcss/postcss-selector-parser/commit/71504d19170efeb57f3693c8dbdb86d8584d6278"
+  },
+  {
+   "kind": "analysis",
+   "tags": [],
+   "url": "https://github.com/postcss/postcss-selector-parser/blob/7.1.7/src/parser.js#L1005"
+  },
+  {
+   "kind": "analysis",
+   "tags": [],
+   "url": "https://github.com/postcss/postcss-selector-parser/blob/7.1.7/src/parser.js#L936"
+  },
+  {
+   "kind": "analysis",
+   "tags": [],
+   "url": "https://github.com/postcss/postcss-selector-parser/releases/tag/6.1.6"
+  },
+  {
+   "kind": "analysis",
+   "tags": [],
+   "url": "https://github.com/postcss/postcss-selector-parser/releases/tag/7.1.8"
+  },
+  {
+   "kind": "analysis",
+   "tags": [],
+   "url": "https://www.vulncheck.com/advisories/postcss-selector-parser-before-6.1.6-and-7.1.8-quadratic-time-parsing-denial-of-service"
+  },
+  {
+   "kind": "analysis",
+   "tags": [],
+   "url": "https://github.com/advisories/GHSA-73q4-x9m2-5h2r"
+  }
+ ],
+ "sources": [
+  {
+   "kind": "official",
+   "license": "CC-BY-4.0",
+   "name": "GitHub Advisory Database",
+   "url": "https://github.com/advisories/GHSA-73q4-x9m2-5h2r"
+  }
+ ],
+ "title": "Duplicate Advisory: Quadratic complexity in selector parsing allows CPU exhaustion"
+}

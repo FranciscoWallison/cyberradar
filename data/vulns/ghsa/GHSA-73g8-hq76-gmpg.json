@@ -1,0 +1,64 @@
+{
+ "affected": [],
+ "aliases": [],
+ "cvss": [
+  {
+   "assigner": "GitHub (GHSA)",
+   "baseScore": 5.4,
+   "severity": null,
+   "type": "Secondary",
+   "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:C/C:L/I:L/A:N",
+   "version": "3.1"
+  }
+ ],
+ "cwe": [
+  "CWE-436"
+ ],
+ "description_official": "## Duplicate Advisory\n\nThis advisory has been withdrawn because it is a duplicate of GHSA-2g6w-c7gx-fxj8. This link is maintained to preserve external references.\n\n## Original Description\nGuzzle from 8.0.0 before 8.5.5 contains a URI reparsing flaw that allows attackers to bypass application host and port checks by supplying malformed hosts accepted by third-party PSR-7 URI implementations. Attackers can use idn_conversion mapping of fullwidth characters to URI delimiters or parse_url host:port ambiguities to redirect requests to excluded internal hosts or ports and read responses.",
+ "exploitation": {
+  "publicExploit": false
+ },
+ "ghsa_severity": "MEDIUM",
+ "id": "GHSA-73g8-hq76-gmpg",
+ "lastModified": "2026-12-22T18:44:47Z",
+ "packages": [
+  {
+   "ecosystem": "composer",
+   "name": "guzzlehttp/guzzle",
+   "patched": null,
+   "vulnerable": ">= 8.0.0, < 8.5.5"
+  }
+ ],
+ "published": "2026-12-11T21:31:41Z",
+ "references": [
+  {
+   "kind": "analysis",
+   "tags": [],
+   "url": "https://github.com/guzzle/guzzle/security/advisories/GHSA-2g6w-c7gx-fxj8"
+  },
+  {
+   "kind": "analysis",
+   "tags": [],
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147643"
+  },
+  {
+   "kind": "analysis",
+   "tags": [],
+   "url": "https://www.vulncheck.com/advisories/guzzle-8.0.0-before-8.5.5-host-check-bypass-via-uri-reparsing"
+  },
+  {
+   "kind": "analysis",
+   "tags": [],
+   "url": "https://github.com/advisories/GHSA-73g8-hq76-gmpg"
+  }
+ ],
+ "sources": [
+  {
+   "kind": "official",
+   "license": "CC-BY-4.0",
+   "name": "GitHub Advisory Database",
+   "url": "https://github.com/advisories/GHSA-73g8-hq76-gmpg"
+  }
+ ],
+ "title": "Duplicate Advisory: Reparsed URI string can bypass host-based checks in guzzlehttp/guzzle"
+}

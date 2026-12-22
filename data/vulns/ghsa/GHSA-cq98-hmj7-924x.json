@@ -1,0 +1,79 @@
+{
+ "affected": [],
+ "aliases": [],
+ "cvss": [
+  {
+   "assigner": "GitHub (GHSA)",
+   "baseScore": 4.7,
+   "severity": null,
+   "type": "Secondary",
+   "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:C/C:L/I:L/A:N",
+   "version": "3.1"
+  }
+ ],
+ "cwe": [
+  "CWE-184"
+ ],
+ "description_official": "## Duplicate Advisory\n\nThis advisory has been withdrawn because it is a duplicate of GHSA-8g6g-w2rq-xcmc. This link is maintained to preserve external references.\n\n## Original Description\nsanitize-html 2.17.7 before 2.18.2 contains a cross-site scripting vulnerability that allows attackers to bypass allowedSchemes by supplying SVG animation attributeName values with multiple colons. Attackers can submit markup like attributeName xlink:href:x with javascript: URLs in values, from, or to attributes, executing script when victims click the animated link.",
+ "exploitation": {
+  "publicExploit": false
+ },
+ "ghsa_severity": "LOW",
+ "id": "GHSA-cq98-hmj7-924x",
+ "lastModified": "2026-12-22T19:47:49Z",
+ "packages": [
+  {
+   "ecosystem": "npm",
+   "name": "sanitize-html",
+   "patched": null,
+   "vulnerable": "< 2.18.2"
+  }
+ ],
+ "published": "2026-12-04T18:32:45Z",
+ "references": [
+  {
+   "kind": "analysis",
+   "tags": [],
+   "url": "https://github.com/apostrophecms/apostrophe/security/advisories/GHSA-8g6g-w2rq-xcmc"
+  },
+  {
+   "kind": "analysis",
+   "tags": [],
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145156"
+  },
+  {
+   "kind": "analysis",
+   "tags": [],
+   "url": "https://github.com/apostrophecms/apostrophe/commit/bd727d101de798d574196173f3cbc4f9aaedb3f7"
+  },
+  {
+   "kind": "analysis",
+   "tags": [],
+   "url": "https://github.com/apostrophecms/apostrophe/blob/sanitize-html%402.18.1/packages/sanitize-html/index.js#L1018-L1043"
+  },
+  {
+   "kind": "analysis",
+   "tags": [],
+   "url": "https://github.com/apostrophecms/apostrophe/blob/sanitize-html%402.18.2/packages/sanitize-html/CHANGELOG.md"
+  },
+  {
+   "kind": "analysis",
+   "tags": [],
+   "url": "https://www.vulncheck.com/advisories/sanitize-html-2.17.7-before-2.18.2-xss-via-smil-attributename-extra-colon-bypass"
+  },
+  {
+   "kind": "analysis",
+   "tags": [],
+   "url": "https://github.com/advisories/GHSA-cq98-hmj7-924x"
+  }
+ ],
+ "sources": [
+  {
+   "kind": "official",
+   "license": "CC-BY-4.0",
+   "name": "GitHub Advisory Database",
+   "url": "https://github.com/advisories/GHSA-cq98-hmj7-924x"
+  }
+ ],
+ "title": "Duplicate Advisory: SMIL attributeName extra-colon bypass (e.g. \"xlink:href:x\") allows javascript: URI injection (XSS); incomplete fix of GHSA-374f-7chj-9948"
+}

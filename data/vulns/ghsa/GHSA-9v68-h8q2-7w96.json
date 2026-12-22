@@ -1,0 +1,94 @@
+{
+ "affected": [],
+ "aliases": [],
+ "cvss": [
+  {
+   "assigner": "GitHub (GHSA)",
+   "baseScore": 7.3,
+   "severity": null,
+   "type": "Secondary",
+   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:L/A:L",
+   "version": "3.1"
+  }
+ ],
+ "cwe": [
+  "CWE-74"
+ ],
+ "description_official": "## Duplicate Advisory\n\nThis advisory has been withdrawn because it is a duplicate of GHSA-mc5p-3gj7-h877. This link is maintained to preserve external references.\n\n## Original Description\nA security flaw has been discovered in toss es-toolkit up to 1.53.0. Affected by this vulnerability is the function template of the file src/compat/string/template.ts. Performing a manipulation results in code injection. Remote exploitation of the attack is possible. The exploit has been released to the public and may be used for attacks. Upgrading to version 1.53.1 addresses this issue. It is advisable to upgrade the affected component.",
+ "exploitation": {
+  "publicExploit": false
+ },
+ "ghsa_severity": "MEDIUM",
+ "id": "GHSA-9v68-h8q2-7w96",
+ "lastModified": "2026-12-22T18:43:12Z",
+ "packages": [
+  {
+   "ecosystem": "npm",
+   "name": "es-toolkit",
+   "patched": null,
+   "vulnerable": ">= 1.26.0, < 1.53.1"
+  }
+ ],
+ "published": "2026-12-04T18:32:39Z",
+ "references": [
+  {
+   "kind": "analysis",
+   "tags": [],
+   "url": "https://github.com/toss/es-toolkit/security/advisories/GHSA-mc5p-3gj7-h877"
+  },
+  {
+   "kind": "analysis",
+   "tags": [],
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144776"
+  },
+  {
+   "kind": "analysis",
+   "tags": [],
+   "url": "https://github.com/toss/es-toolkit"
+  },
+  {
+   "kind": "analysis",
+   "tags": [],
+   "url": "https://github.com/toss/es-toolkit/releases/tag/v1.53.1"
+  },
+  {
+   "kind": "analysis",
+   "tags": [],
+   "url": "https://vuldb.com/cve/CVE-2026-144776"
+  },
+  {
+   "kind": "analysis",
+   "tags": [],
+   "url": "https://vuldb.com/submit/1083877"
+  },
+  {
+   "kind": "analysis",
+   "tags": [],
+   "url": "https://vuldb.com/vuln/449626"
+  },
+  {
+   "kind": "analysis",
+   "tags": [],
+   "url": "https://vuldb.com/vuln/449626/cti"
+  },
+  {
+   "kind": "analysis",
+   "tags": [],
+   "url": "https://www.npmjs.com/package/es-toolkit/v/1.53.1"
+  },
+  {
+   "kind": "analysis",
+   "tags": [],
+   "url": "https://github.com/advisories/GHSA-9v68-h8q2-7w96"
+  }
+ ],
+ "sources": [
+  {
+   "kind": "official",
+   "license": "CC-BY-4.0",
+   "name": "GitHub Advisory Database",
+   "url": "https://github.com/advisories/GHSA-9v68-h8q2-7w96"
+  }
+ ],
+ "title": "Duplicate Advisory: es-toolkit `compat` `template` compiles attacker-controlled options into executable source (three injection sites)"
+}

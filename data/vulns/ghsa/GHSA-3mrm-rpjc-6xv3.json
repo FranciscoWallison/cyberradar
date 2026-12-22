@@ -1,0 +1,64 @@
+{
+ "affected": [],
+ "aliases": [],
+ "cvss": [
+  {
+   "assigner": "GitHub (GHSA)",
+   "baseScore": 7.5,
+   "severity": null,
+   "type": "Secondary",
+   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+   "version": "3.1"
+  }
+ ],
+ "cwe": [
+  "CWE-770"
+ ],
+ "description_official": "## Duplicate Advisory\n\nThis advisory has been withdrawn because it is a duplicate of GHSA-vxwm-8m4v-3m2w. This link is maintained to preserve external references.\n\n## Original Description\npypdf before 7.2.0 contains an uncontrolled resource consumption vulnerability that allows attackers to cause large memory usage through crafted CMap entries in PDF files. Attackers can supply a PDF with oversized cmap entries that are split before being rejected, exhausting memory and causing denial of service.",
+ "exploitation": {
+  "publicExploit": false
+ },
+ "ghsa_severity": "HIGH",
+ "id": "GHSA-3mrm-rpjc-6xv3",
+ "lastModified": "2026-12-22T18:45:25Z",
+ "packages": [
+  {
+   "ecosystem": "pip",
+   "name": "pypdf",
+   "patched": null,
+   "vulnerable": "< 7.2.0"
+  }
+ ],
+ "published": "2026-12-11T21:32:39Z",
+ "references": [
+  {
+   "kind": "analysis",
+   "tags": [],
+   "url": "https://github.com/py-pdf/pypdf/security/advisories/GHSA-vxwm-8m4v-3m2w"
+  },
+  {
+   "kind": "analysis",
+   "tags": [],
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150312"
+  },
+  {
+   "kind": "analysis",
+   "tags": [],
+   "url": "https://www.vulncheck.com/advisories/pypdf-before-7.2.0-excessive-memory-usage-via-cmap-parsing"
+  },
+  {
+   "kind": "analysis",
+   "tags": [],
+   "url": "https://github.com/advisories/GHSA-3mrm-rpjc-6xv3"
+  }
+ ],
+ "sources": [
+  {
+   "kind": "official",
+   "license": "CC-BY-4.0",
+   "name": "GitHub Advisory Database",
+   "url": "https://github.com/advisories/GHSA-3mrm-rpjc-6xv3"
+  }
+ ],
+ "title": "Duplicate Advisory:  pypdf allows excessive memory use through crafted CMap entries"
+}
