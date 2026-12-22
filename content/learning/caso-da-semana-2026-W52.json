@@ -1,0 +1,176 @@
+{
+ "title": "Caso da semana 2026-W52: CVE-2022-0342",
+ "description": "Em 2022 foi descoberta uma vulnerabilidade crítica (CVE-2022-0342) nos firewalls da Zyxel das séries USG, ZyWALL, USG FLEX, ATP, VPN e NSG. A falha está no programa CGI da interface web e permite que um atacante remoto contorne a autenticação, obtendo acesso administrativo total ao dispositivo sem necessidade de credenciais. O incidente demonstra como a falta de controles de autenticação robustos pode expor infraestruturas críticas, e reforça a importância de aplicar patches rapidamente, limitar a exposição da interface de gerenciamento e monitorar fontes como o catálogo KEV da CISA.",
+ "license": "CC BY 4.0 (conteúdo próprio do projeto)",
+ "generated": {
+  "by": "groq/openai/gpt-oss-120b",
+  "promptVersion": "learn-2026-11-a",
+  "at": "2026-12-22T19:38:23Z",
+  "cve": "CVE-2022-0342"
+ },
+ "note": "RASCUNHO gerado por IA. Revise cada item, corrija o que for preciso e mude status para 'published'.",
+ "items": [
+  {
+   "id": "caso-2026-W52-01",
+   "type": "multiple_choice",
+   "prompt": "Qual é a principal causa da vulnerabilidade CVE-2022-0342 nos firewalls Zyxel?",
+   "explanation": "A descrição oficial indica que a vulnerabilidade permite bypass da autenticação na interface CGI, não havendo menção a SQL injection, overflow ou XSS.",
+   "difficulty": 2,
+   "objectives": [
+    {
+     "exam": "NUCLEO",
+     "code": "Causa da vulnerabilidade"
+    }
+   ],
+   "related": {
+    "cve": [
+     "CVE-2022-0342"
+    ]
+   },
+   "sources": [
+    "https://nvd.nist.gov/vuln/detail/CVE-2022-0342"
+   ],
+   "origin": "ai_draft_human_reviewed",
+   "status": "in_review",
+   "options": [
+    "Falha de autenticação no programa CGI",
+    "Injeção de SQL",
+    "Buffer overflow",
+    "Cross-site scripting"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "caso-2026-W52-02",
+   "type": "multiple_choice",
+   "prompt": "Qual classificação de severidade (CVSS) foi atribuída a CVE-2022-0342?",
+   "explanation": "Ambas as pontuações CVSS 3.1 apresentam baseScore 9.8 e severidade \"CRITICAL\", indicando risco máximo.",
+   "difficulty": 2,
+   "objectives": [
+    {
+     "exam": "NUCLEO",
+     "code": "Severidade"
+    }
+   ],
+   "related": {
+    "cve": [
+     "CVE-2022-0342"
+    ]
+   },
+   "sources": [
+    "https://nvd.nist.gov/vuln/detail/CVE-2022-0342"
+   ],
+   "origin": "ai_draft_human_reviewed",
+   "status": "in_review",
+   "options": [
+    "Baixa",
+    "Média",
+    "Alta",
+    "Crítica"
+   ],
+   "answer": 3
+  },
+  {
+   "id": "caso-2026-W52-03",
+   "type": "multiple_choice",
+   "prompt": "Qual das seguintes ações é recomendada para mitigar CVE-2022-0342?",
+   "explanation": "A recomendação oficial é aplicar o patch ou atualizar o firmware para versões corrigidas; as demais opções não abordam a falha específica.",
+   "difficulty": 2,
+   "objectives": [
+    {
+     "exam": "NUCLEO",
+     "code": "Mitigação"
+    }
+   ],
+   "related": {
+    "cve": [
+     "CVE-2022-0342"
+    ]
+   },
+   "sources": [
+    "https://nvd.nist.gov/vuln/detail/CVE-2022-0342"
+   ],
+   "origin": "ai_draft_human_reviewed",
+   "status": "in_review",
+   "options": [
+    "Desativar o firewall",
+    "Aplicar patch/atualizar firmware",
+    "Instalar antivírus",
+    "Alterar senha admin"
+   ],
+   "answer": 1
+  },
+  {
+   "id": "caso-2026-W52-04",
+   "type": "flashcard",
+   "prompt": "O que significa CWE-287?",
+   "explanation": "CWE-287 categoriza vulnerabilidades que permitem bypass ou falhas nos mecanismos de autenticação, como ocorre nesta CVE.",
+   "difficulty": 1,
+   "objectives": [
+    {
+     "exam": "NUCLEO",
+     "code": "CWE"
+    }
+   ],
+   "related": {
+    "cve": [
+     "CVE-2022-0342"
+    ]
+   },
+   "sources": [
+    "https://nvd.nist.gov/vuln/detail/CVE-2022-0342"
+   ],
+   "origin": "ai_draft_human_reviewed",
+   "status": "in_review",
+   "answer": "Falha de autenticação"
+  },
+  {
+   "id": "caso-2026-W52-05",
+   "type": "flashcard",
+   "prompt": "Qual risco principal ao ser explorada a vulnerabilidade CVE-2022-0342?",
+   "explanation": "O bypass da autenticação concede controle total ao atacante, permitindo modificar configurações, interceptar tráfego e desativar proteções.",
+   "difficulty": 1,
+   "objectives": [
+    {
+     "exam": "NUCLEO",
+     "code": "Impacto"
+    }
+   ],
+   "related": {
+    "cve": [
+     "CVE-2022-0342"
+    ]
+   },
+   "sources": [
+    "https://nvd.nist.gov/vuln/detail/CVE-2022-0342"
+   ],
+   "origin": "ai_draft_human_reviewed",
+   "status": "in_review",
+   "answer": "Obtenção de acesso administrativo ao firewall"
+  },
+  {
+   "id": "caso-2026-W52-06",
+   "type": "flashcard",
+   "prompt": "Qual prática ajuda a reduzir a exposição ao risco da CVE-2022-0342?",
+   "explanation": "Reduzir a superfície de ataque ao impedir que a interface web seja acessível externamente diminui a chance de exploração remota.",
+   "difficulty": 1,
+   "objectives": [
+    {
+     "exam": "NUCLEO",
+     "code": "Defesa"
+    }
+   ],
+   "related": {
+    "cve": [
+     "CVE-2022-0342"
+    ]
+   },
+   "sources": [
+    "https://nvd.nist.gov/vuln/detail/CVE-2022-0342"
+   ],
+   "origin": "ai_draft_human_reviewed",
+   "status": "in_review",
+   "answer": "Limitar o acesso da interface de administração à internet"
+  }
+ ]
+}
