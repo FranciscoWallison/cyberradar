@@ -3,6 +3,736 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
+  "cluster": "3c81ec9b2c748e20",
+  "cves": [
+   "CVE-2026-141751"
+  ],
+  "excerpt": "Information published.",
+  "id": "14fdb64c20d13914",
+  "kind": "vendor",
+  "lang": "en",
+  "published": "2026-12-22T16:00:00Z",
+  "source": "Microsoft Security Response Center",
+  "summary_pt": "Foi divulgada uma vulnerabilidade de uso após liberação (use‑after‑free) no recurso Writing Assistance do Google Chrome.",
+  "title": "Chromium CVE-2026-141751: Use after free in Writing Assistance in Google Chrome",
+  "title_pt": "Chromium CVE-2026-141751: Uso após liberação em Writing Assistance no Google Chrome",
+  "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141751"
+ },
+ {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "vulnerabilidade",
+  "cluster": "3c81ec9b2c748e20",
+  "cves": [
+   "CVE-2026-141823"
+  ],
+  "excerpt": "Information published.",
+  "id": "48381a92217b9879",
+  "kind": "vendor",
+  "lang": "en",
+  "published": "2026-12-22T16:00:00Z",
+  "source": "Microsoft Security Response Center",
+  "summary_pt": "Foi divulgada uma vulnerabilidade de uso após liberação (use‑after‑free) no recurso de acessibilidade do Google Chrome.",
+  "title": "Chromium CVE-2026-141823: Use after free in Accessibility in Google Chrome",
+  "title_pt": "Chromium CVE-2026-141823: Uso após liberação em Accessibility no Google Chrome",
+  "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141823"
+ },
+ {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "vulnerabilidade",
+  "cluster": "3c81ec9b2c748e20",
+  "cves": [
+   "CVE-2026-141858"
+  ],
+  "excerpt": "Information published.",
+  "id": "e2b8360be0f09346",
+  "kind": "vendor",
+  "lang": "en",
+  "published": "2026-12-22T16:00:00Z",
+  "source": "Microsoft Security Response Center",
+  "summary_pt": "Foi divulgada uma vulnerabilidade de uso após liberação (use‑after‑free) no módulo WebRTC do Google Chrome.",
+  "title": "Chromium CVE-2026-141858: Use after free in WebRTC in Google Chrome",
+  "title_pt": "Chromium CVE-2026-141858: Uso após liberação em WebRTC no Google Chrome",
+  "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141858"
+ },
+ {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "vulnerabilidade",
+  "cluster": "3c81ec9b2c748e20",
+  "cves": [
+   "CVE-2026-141800"
+  ],
+  "excerpt": "Information published.",
+  "id": "363a40e7b7f1fd6c",
+  "kind": "vendor",
+  "lang": "en",
+  "published": "2026-12-22T16:00:00Z",
+  "source": "Microsoft Security Response Center",
+  "summary_pt": "Foi divulgada uma vulnerabilidade de autorização incorreta no sistema de arquivos (FileSystem) do Google Chrome.",
+  "title": "Chromium CVE-2026-141800: Incorrect authorization in FileSystem in Google Chrome",
+  "title_pt": "Chromium CVE-2026-141800: Autorização incorreta em FileSystem no Google Chrome",
+  "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141800"
+ },
+ {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "vulnerabilidade",
+  "cluster": "3c81ec9b2c748e20",
+  "cves": [
+   "CVE-2026-141908"
+  ],
+  "excerpt": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+  "id": "5e0b9121ff38d958",
+  "kind": "vendor",
+  "lang": "en",
+  "published": "2026-12-22T16:00:00Z",
+  "source": "Microsoft Security Response Center",
+  "summary_pt": "Foi divulgada uma vulnerabilidade de uso após liberação (use‑after‑free) no componente FedCM do Google Chrome; o Microsoft Edge baseado em Chromium também herda a correção.",
+  "title": "Chromium CVE-2026-141908: Use after free in FedCM in Google Chrome",
+  "title_pt": "Chromium CVE-2026-141908: Uso após liberação em FedCM no Google Chrome",
+  "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141908"
+ },
+ {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "vulnerabilidade",
+  "cluster": "3c81ec9b2c748e20",
+  "cves": [
+   "CVE-2026-141842"
+  ],
+  "excerpt": "Information published.",
+  "id": "2be00b300a46ab0c",
+  "kind": "vendor",
+  "lang": "en",
+  "published": "2026-12-22T16:00:00Z",
+  "source": "Microsoft Security Response Center",
+  "summary_pt": "Foi divulgada uma vulnerabilidade de autorização incorreta no sistema de arquivos (FileSystem) do Google Chrome.",
+  "title": "Chromium CVE-2026-141842: Incorrect authorization in FileSystem in Google Chrome",
+  "title_pt": "Chromium CVE-2026-141842: Autorização incorreta em FileSystem no Google Chrome",
+  "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141842"
+ },
+ {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "vulnerabilidade",
+  "cluster": "3c81ec9b2c748e20",
+  "cves": [
+   "CVE-2026-141702"
+  ],
+  "excerpt": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+  "id": "15b8b9671c2c5973",
+  "kind": "vendor",
+  "lang": "en",
+  "published": "2026-12-22T16:00:00Z",
+  "source": "Microsoft Security Response Center",
+  "summary_pt": "Foi divulgada uma vulnerabilidade de uso após liberação (use‑after‑free) no recurso PageInfo do Google Chrome.",
+  "title": "Chromium CVE-2026-141702: Use after free in PageInfo in Google Chrome",
+  "title_pt": "Chromium CVE-2026-141702: Uso após liberação em PageInfo no Google Chrome",
+  "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141702"
+ },
+ {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "vulnerabilidade",
+  "cluster": "a8058394b4e1cbdd",
+  "cves": [
+   "CVE-2026-153237"
+  ],
+  "excerpt": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+  "id": "330834ce492fe246",
+  "kind": "vendor",
+  "lang": "en",
+  "published": "2026-12-22T16:00:00Z",
+  "source": "Microsoft Security Response Center",
+  "summary_pt": "Foi divulgada uma vulnerabilidade de execução concorrente usando recurso compartilhado com sincronização inadequada no motor V8 do Google Chrome.",
+  "title": "Chromium CVE-2026-153237: Concurrent execution using shared resource with improper synchronization in V8 in Google Chrome",
+  "title_pt": "Chromium CVE-2026-153237: Execução concorrente com recurso compartilhado e sincronização inadequada em V8 no Google Chrome",
+  "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153237"
+ },
+ {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "vulnerabilidade",
+  "cluster": "3c81ec9b2c748e20",
+  "cves": [
+   "CVE-2026-153241"
+  ],
+  "excerpt": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+  "id": "028cdf050c8ca357",
+  "kind": "vendor",
+  "lang": "en",
+  "published": "2026-12-22T16:00:00Z",
+  "source": "Microsoft Security Response Center",
+  "summary_pt": "Foi identificada uma vulnerabilidade de estouro de buffer no componente Tint do Google Chrome em dispositivos Android, conforme divulgado pelo Microsoft Security Response Center.",
+  "title": "Chromium CVE-2026-153241: Buffer overflow in Tint in Google Chrome on on Android",
+  "title_pt": "Chromium CVE-2026-153241: estouro de buffer em Tint no Google Chrome para Android",
+  "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153241"
+ },
+ {
+  "cluster": "5e4fc0120ac4976c",
+  "cves": [],
+  "excerpt": "The United States Postal Service (USPS) has confirmed a cybersecurity incident after a data theft extortion group known as The Cabal claimed to have stolen customer, employee, and financial data from the agency. [...]",
+  "id": "5e4fc0120ac4976c",
+  "kind": "news",
+  "lang": "en",
+  "published": "2026-12-22T15:36:47Z",
+  "source": "BleepingComputer",
+  "title": "USPS confirms cyberattack after 'The Cabal' claims data theft",
+  "url": "https://www.bleepingcomputer.com/news/security/usps-confirms-cyberattack-after-the-cabal-claims-data-theft"
+ },
+ {
+  "cluster": "cf179aaae0d46588",
+  "cves": [],
+  "excerpt": "Vulnerability discovery got cheap. Figuring out which bugs matter is pricier than ever. The post Game Over: Continue? appeared first on SecurityWeek .",
+  "id": "cf179aaae0d46588",
+  "kind": "news",
+  "lang": "en",
+  "published": "2026-12-22T14:30:00Z",
+  "source": "SecurityWeek",
+  "title": "Game Over: Continue?",
+  "url": "https://www.securityweek.com/game-over-continue"
+ },
+ {
+  "cluster": "1321f3789d401fa9",
+  "cves": [],
+  "excerpt": "GPT-6.2 Cyber can reverse engineer compiled software and firmware to find vulnerabilities, build exploits, and craft patches. The post OpenAI’s New GPT-6.2 Cyber Finds and Patches Flaws Without Source Code appeared first on SecurityWeek .",
+  "id": "1321f3789d401fa9",
+  "kind": "news",
+  "lang": "en",
+  "published": "2026-12-22T13:47:29Z",
+  "source": "SecurityWeek",
+  "title": "OpenAI’s New GPT-6.2 Cyber Finds and Patches Flaws Without Source Code",
+  "url": "https://www.securityweek.com/openais-new-gpt-6-2-cyber-finds-and-patches-flaws-without-source-code"
+ },
+ {
+  "cluster": "42ea340a526f2a1a",
+  "cves": [],
+  "excerpt": "The wave of cyberattacks most notably wrought havoc at Australia’s biggest supermarket chain, Woolworths, which suspended online shopping and grocery deliveries. The post Australia Says Criminal Groups, Not State Actors, Are Behind a Wave of Cyberattacks appeared first on…",
+  "id": "42ea340a526f2a1a",
+  "kind": "news",
+  "lang": "en",
+  "published": "2026-12-22T13:33:46Z",
+  "source": "SecurityWeek",
+  "title": "Australia Says Criminal Groups, Not State Actors, Are Behind a Wave of Cyberattacks",
+  "url": "https://www.securityweek.com/australia-says-criminal-groups-not-state-actors-are-behind-a-wave-of-cyberattacks"
+ },
+ {
+  "cluster": "ca0ea7108b07230b",
+  "cves": [],
+  "excerpt": "A leaked copy of Nestle’s Entra ID directory contains employee and guest information, including email addresses and names. The post 1 Million Email Addresses Exposed in Nestle Data Breach appeared first on SecurityWeek .",
+  "id": "8cba2b44a643a8e2",
+  "kind": "news",
+  "lang": "en",
+  "published": "2026-12-22T12:26:58Z",
+  "source": "SecurityWeek",
+  "title": "1 Million Email Addresses Exposed in Nestle Data Breach",
+  "url": "https://www.securityweek.com/1-million-email-addresses-exposed-in-nestle-data-breach"
+ },
+ {
+  "cluster": "90537cadefc632c4",
+  "cves": [],
+  "excerpt": "AdvancedMD took its cloud platform offline after detecting unauthorized activity, leaving medical practices without key tools. The post Cyberattack Disrupts Healthcare Platform Used by 65,000 US Practitioners appeared first on SecurityWeek .",
+  "id": "90537cadefc632c4",
+  "kind": "news",
+  "lang": "en",
+  "published": "2026-12-22T12:18:55Z",
+  "source": "SecurityWeek",
+  "title": "Cyberattack Disrupts Healthcare Platform Used by 65,000 US Practitioners",
+  "url": "https://www.securityweek.com/cyberattack-disrupts-healthcare-platform-used-by-65000-us-practitioners"
+ },
+ {
+  "cluster": "cb25be396b6d8456",
+  "cves": [],
+  "excerpt": "The founder of Archetyp Market, the world's largest dark web drug marketplace before its shutdown in June 2025, was sentenced to nine years in prison in Germany on Thursday. [...]",
+  "id": "cb25be396b6d8456",
+  "kind": "news",
+  "lang": "en",
+  "published": "2026-12-22T12:17:34Z",
+  "source": "BleepingComputer",
+  "title": "Archetyp dark web marketplace admin gets nine years in prison",
+  "url": "https://www.bleepingcomputer.com/news/security/archetyp-dark-web-marketplace-admin-gets-nine-years-in-prison"
+ },
+ {
+  "cluster": "333b82c6454640ef",
+  "cves": [],
+  "excerpt": "Anthropic and OpenAI unveiled new artificial intelligence (AI) models with strong cybersecurity capabilities, days after Google released Gemini Titanium, its new frontier cybersecurity model. Anthropic, which unveiled Claude Opus 5.6 and Sonnet 5.6, said both models are major…",
+  "id": "333b82c6454640ef",
+  "kind": "news",
+  "lang": "en",
+  "published": "2026-12-22T12:01:04Z",
+  "source": "The Hacker News",
+  "title": "Anthropic and OpenAI Launch New AI Models With Stronger Offensive Cyber Capabilities",
+  "url": "https://thehackernews.com/2026/12/anthropic-and-openai-launch-new-ai.html"
+ },
+ {
+  "cluster": "02c455e249e08c9a",
+  "cves": [],
+  "excerpt": "Shanghai-based cybersecurity and AI security firm Tophant Technology has detailed the technical architecture and dual-use safeguards behind MopMonk-DS-1.0-Preview—a domain-specific large language model developed by its MopMonk AI research unit for offensive security,…",
+  "id": "02c455e249e08c9a",
+  "kind": "news",
+  "lang": "en",
+  "published": "2026-12-22T12:00:00Z",
+  "source": "The Hacker News",
+  "title": "Tophant's MopMonk Security LLM Lifts DeepSeek Score by 58% on ExploitGym",
+  "url": "https://thehackernews.com/2026/12/tophants-mopmonk-security-llm-lifts.html"
+ },
+ {
+  "cluster": "c4088cbd07545eef",
+  "cves": [],
+  "excerpt": "Adel Zohair El Mainy and Rafael Lenoir allegedly participated in ShinyHunters operations starting in 2020 and established BreachForums v2 in 2023. The post US Charges Two Suspected ShinyHunters Hackers Held in France appeared first on SecurityWeek .",
+  "id": "c4088cbd07545eef",
+  "kind": "news",
+  "lang": "en",
+  "published": "2026-12-22T11:52:33Z",
+  "source": "SecurityWeek",
+  "title": "US Charges Two Suspected ShinyHunters Hackers Held in France",
+  "url": "https://www.securityweek.com/us-charges-two-suspected-shinyhunters-hackers-held-in-france"
+ },
+ {
+  "cluster": "a3135bbcca50f158",
+  "cves": [],
+  "excerpt": "Ivanti suspended all IT Service Management (ITSM) cloud environments on Monday to respond to an AI-powered cyberattack that first affected the Washington (WAZ) data center region. [...]",
+  "id": "a3135bbcca50f158",
+  "kind": "news",
+  "lang": "en",
+  "published": "2026-12-22T11:11:31Z",
+  "source": "BleepingComputer",
+  "title": "Ivanti shuts down ITSM cloud services after AI-driven cyberattack",
+  "url": "https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack"
+ },
+ {
+  "cluster": "c2a0cf0d33fe5498",
+  "cves": [],
+  "excerpt": "Nadella echoed concerns other industry leaders have voiced about the increasingly low barrier to sophisticated cyberattacks. The post Microsoft CEO Satya Nadella Takes Aim at AI Labs’ Pricing for Cyber Defense appeared first on SecurityWeek .",
+  "id": "c2a0cf0d33fe5498",
+  "kind": "news",
+  "lang": "en",
+  "published": "2026-12-22T10:50:26Z",
+  "source": "SecurityWeek",
+  "title": "Microsoft CEO Satya Nadella Takes Aim at AI Labs’ Pricing for Cyber Defense",
+  "url": "https://www.securityweek.com/microsoft-ceo-satya-nadella-takes-aim-at-ai-labs-pricing-for-cyber-defense"
+ },
+ {
+  "cluster": "bda1902c0f0b2042",
+  "cves": [],
+  "excerpt": "Apple has released security updates to fix a high-severity zero-day flaw exploited in \"extremely sophisticated\" targeted attacks against iOS devices. [...]",
+  "id": "bda1902c0f0b2042",
+  "kind": "news",
+  "lang": "en",
+  "published": "2026-12-22T10:05:05Z",
+  "source": "BleepingComputer",
+  "title": "Apple patches MobileBackup zero-day flaw exploited in attacks",
+  "url": "https://www.bleepingcomputer.com/news/security/apple-patches-mobilebackup-zero-day-flaw-exploited-in-attacks"
+ },
+ {
+  "cluster": "ac8d352fa2158e73",
+  "cves": [],
+  "excerpt": "The attacker has used credentials harvested during the attack to target customer environments and succeeded in at least one instance. The post Ivanti Halts ITSM Cloud in Response to AI-Assisted Cyberattack appeared first on SecurityWeek .",
+  "id": "ac8d352fa2158e73",
+  "kind": "news",
+  "lang": "en",
+  "published": "2026-12-22T09:44:41Z",
+  "source": "SecurityWeek",
+  "title": "Ivanti Halts ITSM Cloud in Response to AI-Assisted Cyberattack",
+  "url": "https://www.securityweek.com/ivanti-halts-itsm-cloud-in-response-to-ai-assisted-cyberattack"
+ },
+ {
+  "cluster": "1eb4c931844a3baa",
+  "cves": [],
+  "excerpt": "The US Department of Justice announced charges against two French nationals for their involvement in the ShinyHunters extortion group and for operating the BreachForums cybercrime forum. [...]",
+  "id": "1eb4c931844a3baa",
+  "kind": "news",
+  "lang": "en",
+  "published": "2026-12-22T09:01:11Z",
+  "source": "BleepingComputer",
+  "title": "US charges ShinyHunters members with operating BreachForums hacker forum",
+  "url": "https://www.bleepingcomputer.com/news/security/us-charges-shinyhunters-members-over-breachforums-operation"
+ },
+ {
+  "cluster": "5afb29413c9a6b4e",
+  "cves": [],
+  "excerpt": "OpenWrt released version 25.12.7 this week to fix a critical flaw that lets anyone able to reach a router's web interface run commands as root without logging in, the project said. The flaw is in uhttpd, the web server enabled by default alongside LuCI, the browser interface for…",
+  "id": "5afb29413c9a6b4e",
+  "kind": "news",
+  "lang": "en",
+  "published": "2026-12-22T08:51:20Z",
+  "source": "The Hacker News",
+  "title": "OpenWrt Patches 13-Year-Old Router Web Interface Flaw That Can Give Attackers Root Access",
+  "url": "https://thehackernews.com/2026/12/openwrt-patches-13-year-old-router-web.html"
+ },
+ {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "vulnerabilidade",
+  "cluster": "8863a98ba0098325",
+  "cves": [
+   "CVE-2026-141906"
+  ],
+  "excerpt": "Information published.",
+  "id": "b6d558042ac68416",
+  "kind": "vendor",
+  "lang": "en",
+  "published": "2026-12-22T08:30:02Z",
+  "source": "Microsoft Security Response Center",
+  "summary_pt": "O Chrome apresenta uma falha que permite leitura fora dos limites de memória no módulo FileSystem, segundo informações publicadas.",
+  "title": "Chromium CVE-2026-141906: Out of bounds read in FileSystem in Google Chrome",
+  "title_pt": "Chromium CVE-2026-141906: leitura fora dos limites no FileSystem do Google Chrome",
+  "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141906"
+ },
+ {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "vulnerabilidade",
+  "cluster": "8863a98ba0098325",
+  "cves": [
+   "CVE-2026-141900"
+  ],
+  "excerpt": "Information published.",
+  "id": "e0f2bd279f6e0d30",
+  "kind": "vendor",
+  "lang": "en",
+  "published": "2026-12-22T08:29:53Z",
+  "source": "Microsoft Security Response Center",
+  "summary_pt": "Foi divulgada uma vulnerabilidade que possibilita leitura fora dos limites de memória no componente Network do Chrome.",
+  "title": "Chromium CVE-2026-141900: Out of bounds read in Network in Google Chrome",
+  "title_pt": "Chromium CVE-2026-141900: leitura fora dos limites no módulo Network do Google Chrome",
+  "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141900"
+ },
+ {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "vulnerabilidade",
+  "cluster": "3c81ec9b2c748e20",
+  "cves": [
+   "CVE-2026-141891"
+  ],
+  "excerpt": "Information published.",
+  "id": "d8c217d4fc23e0ef",
+  "kind": "vendor",
+  "lang": "en",
+  "published": "2026-12-22T08:29:46Z",
+  "source": "Microsoft Security Response Center",
+  "summary_pt": "O Chrome tem uma falha que pode vazar informações através do componente Input, conforme publicação.",
+  "title": "Chromium CVE-2026-141891: Information leak in Input in Google Chrome",
+  "title_pt": "Chromium CVE-2026-141891: vazamento de informação no módulo Input do Google Chrome",
+  "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141891"
+ },
+ {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "vulnerabilidade",
+  "cluster": "3c81ec9b2c748e20",
+  "cves": [
+   "CVE-2026-141889"
+  ],
+  "excerpt": "Information published.",
+  "id": "de5f14c80281910f",
+  "kind": "vendor",
+  "lang": "en",
+  "published": "2026-12-22T08:29:39Z",
+  "source": "Microsoft Security Response Center",
+  "summary_pt": "Foi identificada uma vulnerabilidade de uso após liberação no módulo Plugins do Chrome.",
+  "title": "Chromium CVE-2026-141889: Use after free in Plugins in Google Chrome",
+  "title_pt": "Chromium CVE-2026-141889: uso após liberação (use‑after‑free) em Plugins no Google Chrome",
+  "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141889"
+ },
+ {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "vulnerabilidade",
+  "cluster": "3c81ec9b2c748e20",
+  "cves": [
+   "CVE-2026-141884"
+  ],
+  "excerpt": "Information published.",
+  "id": "b810cd096cc34d91",
+  "kind": "vendor",
+  "lang": "en",
+  "published": "2026-12-22T08:29:33Z",
+  "source": "Microsoft Security Response Center",
+  "summary_pt": "O Chrome contém uma falha de use‑after‑free no componente FedCM, segundo o MSRC.",
+  "title": "Chromium CVE-2026-141884: Use after free in FedCM in Google Chrome",
+  "title_pt": "Chromium CVE-2026-141884: uso após liberação em FedCM no Google Chrome",
+  "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141884"
+ },
+ {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "vulnerabilidade",
+  "cluster": "3c81ec9b2c748e20",
+  "cves": [
+   "CVE-2026-141882"
+  ],
+  "excerpt": "Information published.",
+  "id": "e89b5671168816cc",
+  "kind": "vendor",
+  "lang": "en",
+  "published": "2026-12-22T08:29:27Z",
+  "source": "Microsoft Security Response Center",
+  "summary_pt": "Foi divulgada uma vulnerabilidade de uso após liberação no componente Input do Chrome.",
+  "title": "Chromium CVE-2026-141882: Use after free in Input in Google Chrome",
+  "title_pt": "Chromium CVE-2026-141882: uso após liberação no módulo Input do Google Chrome",
+  "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141882"
+ },
+ {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "vulnerabilidade",
+  "cluster": "3c81ec9b2c748e20",
+  "cves": [
+   "CVE-2026-141881"
+  ],
+  "excerpt": "Information published.",
+  "id": "64baacf5834fce9d",
+  "kind": "vendor",
+  "lang": "en",
+  "published": "2026-12-22T08:29:21Z",
+  "source": "Microsoft Security Response Center",
+  "summary_pt": "O Chrome apresenta uma falha de use‑after‑free no módulo Animation, conforme informações publicadas.",
+  "title": "Chromium CVE-2026-141881: Use after free in Animation in Google Chrome",
+  "title_pt": "Chromium CVE-2026-141881: uso após liberação em Animation no Google Chrome",
+  "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141881"
+ },
+ {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "vulnerabilidade",
+  "cluster": "3c81ec9b2c748e20",
+  "cves": [
+   "CVE-2026-141879"
+  ],
+  "excerpt": "Information published.",
+  "id": "894fd7f4d4a5faf9",
+  "kind": "vendor",
+  "lang": "en",
+  "published": "2026-12-22T08:29:16Z",
+  "source": "Microsoft Security Response Center",
+  "summary_pt": "A falha de uso após liberação em GarbageCollection foi divulgada pelo Microsoft Security Response Center.",
+  "title": "Chromium CVE-2026-141879: Use after free in GarbageCollection in Google Chrome",
+  "title_pt": "Chromium CVE-2026-141879: Uso após liberação em GarbageCollection no Google Chrome",
+  "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141879"
+ },
+ {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "vulnerabilidade",
+  "cluster": "3c81ec9b2c748e20",
+  "cves": [
+   "CVE-2026-141872"
+  ],
+  "excerpt": "Information published.",
+  "id": "043216671b206383",
+  "kind": "vendor",
+  "lang": "en",
+  "published": "2026-12-22T08:29:10Z",
+  "source": "Microsoft Security Response Center",
+  "summary_pt": "A vulnerabilidade de estouro de buffer no motor V8 foi publicada pelo Microsoft Security Response Center.",
+  "title": "Chromium CVE-2026-141872: Buffer overflow in V8 in Google Chrome",
+  "title_pt": "Chromium CVE-2026-141872: Estouro de buffer em V8 no Google Chrome",
+  "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141872"
+ },
+ {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "vulnerabilidade",
+  "cluster": "3c81ec9b2c748e20",
+  "cves": [
+   "CVE-2026-141859"
+  ],
+  "excerpt": "Information published.",
+  "id": "465fc4e848b49fd8",
+  "kind": "vendor",
+  "lang": "en",
+  "published": "2026-12-22T08:29:04Z",
+  "source": "Microsoft Security Response Center",
+  "summary_pt": "A falha de uso após liberação em FedCM foi anunciada pelo Microsoft Security Response Center.",
+  "title": "Chromium CVE-2026-141859: Use after free in FedCM in Google Chrome",
+  "title_pt": "Chromium CVE-2026-141859: Uso após liberação em FedCM no Google Chrome",
+  "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141859"
+ },
+ {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "vulnerabilidade",
+  "cluster": "658cdec62f3ae750",
+  "cves": [
+   "CVE-2026-141849"
+  ],
+  "excerpt": "Information published.",
+  "id": "7baa0ee48aacd49a",
+  "kind": "vendor",
+  "lang": "en",
+  "published": "2026-12-22T08:28:58Z",
+  "source": "Microsoft Security Response Center",
+  "summary_pt": "A vulnerabilidade de recurso não inicializado na GPU foi divulgada pelo Microsoft Security Response Center.",
+  "title": "Chromium CVE-2026-141849: Uninitialized resource in GPU in Google Chrome on on Windows",
+  "title_pt": "Chromium CVE-2026-141849: Recurso não inicializado em GPU no Google Chrome para Windows",
+  "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141849"
+ },
+ {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "vulnerabilidade",
+  "cluster": "3c81ec9b2c748e20",
+  "cves": [
+   "CVE-2026-141843"
+  ],
+  "excerpt": "Information published.",
+  "id": "604f5c5df7eec5c7",
+  "kind": "vendor",
+  "lang": "en",
+  "published": "2026-12-22T08:28:52Z",
+  "source": "Microsoft Security Response Center",
+  "summary_pt": "A falha de uso após liberação em PDF foi publicada pelo Microsoft Security Response Center.",
+  "title": "Chromium CVE-2026-141843: Use after free in PDF in Google Chrome",
+  "title_pt": "Chromium CVE-2026-141843: Uso após liberação em PDF no Google Chrome",
+  "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141843"
+ },
+ {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "vulnerabilidade",
+  "cluster": "3c81ec9b2c748e20",
+  "cves": [
+   "CVE-2026-141782"
+  ],
+  "excerpt": "Information published.",
+  "id": "ea167466445b86cf",
+  "kind": "vendor",
+  "lang": "en",
+  "published": "2026-12-22T08:28:46Z",
+  "source": "Microsoft Security Response Center",
+  "summary_pt": "A vulnerabilidade de uso após liberação em Bluetooth foi anunciada pelo Microsoft Security Response Center.",
+  "title": "Chromium CVE-2026-141782: Use after free in Bluetooth in Google Chrome",
+  "title_pt": "Chromium CVE-2026-141782: Uso após liberação em Bluetooth no Google Chrome",
+  "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141782"
+ },
+ {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "vulnerabilidade",
+  "cluster": "3c81ec9b2c748e20",
+  "cves": [
+   "CVE-2026-141774"
+  ],
+  "excerpt": "Information published.",
+  "id": "209c89b089c5006c",
+  "kind": "vendor",
+  "lang": "en",
+  "published": "2026-12-22T08:28:39Z",
+  "source": "Microsoft Security Response Center",
+  "summary_pt": "A falha de uso após liberação em Safebrowsing foi divulgada pelo Microsoft Security Response Center.",
+  "title": "Chromium CVE-2026-141774: Use after free in Safebrowsing in Google Chrome",
+  "title_pt": "Chromium CVE-2026-141774: Uso após liberação em Safebrowsing no Google Chrome",
+  "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141774"
+ },
+ {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "vulnerabilidade",
+  "cluster": "3c81ec9b2c748e20",
+  "cves": [
+   "CVE-2026-141766"
+  ],
+  "excerpt": "Information published.",
+  "id": "00e3c04a7311fd10",
+  "kind": "vendor",
+  "lang": "en",
+  "published": "2026-12-22T08:28:32Z",
+  "source": "Microsoft Security Response Center",
+  "summary_pt": "A vulnerabilidade de uso após liberação em Network foi publicada pelo Microsoft Security Response Center.",
+  "title": "Chromium CVE-2026-141766: Use after free in Network in Google Chrome",
+  "title_pt": "Chromium CVE-2026-141766: Uso após liberação em Network no Google Chrome",
+  "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141766"
+ },
+ {
+  "cluster": "8863a98ba0098325",
+  "cves": [
+   "CVE-2026-141760"
+  ],
+  "excerpt": "Information published.",
+  "id": "1a6b0f8194235360",
+  "kind": "vendor",
+  "lang": "en",
+  "published": "2026-12-22T08:28:25Z",
+  "source": "Microsoft Security Response Center",
+  "title": "Chromium CVE-2026-141760: Out of bounds write in Loader in Google Chrome",
+  "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141760"
+ },
+ {
+  "cluster": "8863a98ba0098325",
+  "cves": [
+   "CVE-2026-141726"
+  ],
+  "excerpt": "Information published.",
+  "id": "3e2d94edef4169bd",
+  "kind": "vendor",
+  "lang": "en",
+  "published": "2026-12-22T08:28:19Z",
+  "source": "Microsoft Security Response Center",
+  "title": "Chromium CVE-2026-141726: Out of bounds read in FileSystem in Google Chrome",
+  "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141726"
+ },
+ {
+  "cluster": "3c81ec9b2c748e20",
+  "cves": [
+   "CVE-2026-141714"
+  ],
+  "excerpt": "Information published.",
+  "id": "281a8ab5d12ed07d",
+  "kind": "vendor",
+  "lang": "en",
+  "published": "2026-12-22T08:28:12Z",
+  "source": "Microsoft Security Response Center",
+  "title": "Chromium CVE-2026-141714: Use after free in FedCM in Google Chrome",
+  "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141714"
+ },
+ {
+  "cluster": "3c81ec9b2c748e20",
+  "cves": [
+   "CVE-2026-141701"
+  ],
+  "excerpt": "Information published.",
+  "id": "540f29a1673ceeec",
+  "kind": "vendor",
+  "lang": "en",
+  "published": "2026-12-22T08:28:06Z",
+  "source": "Microsoft Security Response Center",
+  "title": "Chromium CVE-2026-141701: Use after free in Chromoting in Google Chrome",
+  "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141701"
+ },
+ {
+  "cluster": "3c81ec9b2c748e20",
+  "cves": [
+   "CVE-2026-141687"
+  ],
+  "excerpt": "Information published.",
+  "id": "ea9bad6db95163aa",
+  "kind": "vendor",
+  "lang": "en",
+  "published": "2026-12-22T08:28:00Z",
+  "source": "Microsoft Security Response Center",
+  "title": "Chromium CVE-2026-141687: Use after free in SVG in Google Chrome",
+  "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141687"
+ },
+ {
+  "cluster": "01f3694520c7c083",
+  "cves": [],
+  "excerpt": "The U.S. Department of Justice (DoJ) on Monday unsealed an indictment revealing the identities of two members of the notorious ShinyHunters hacking and extortion group. The indictment, originally returned in December 2025, has charged Adel Zohair El Mainy (aka Yuro and YuroSH),…",
+  "id": "01f3694520c7c083",
+  "kind": "news",
+  "lang": "en",
+  "published": "2026-12-22T07:33:08Z",
+  "source": "The Hacker News",
+  "title": "U.S. Unseals ShinyHunters Indictment Over Alleged Hacks of More Than 60 Companies",
+  "url": "https://thehackernews.com/2026/12/us-unseals-shinyhunters-indictment-over.html"
+ },
+ {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "vulnerabilidade",
   "cluster": "1275d9a358d9f7db",
   "cves": [
    "CVE-2026-145459"
@@ -364,7 +1094,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vazamento",
-  "cluster": "66e45b108d3df6ff",
+  "cluster": "cf66541f06970e0f",
   "cves": [],
   "excerpt": "Hackers accessed personal information and health insurance details from the clinical laboratory’s Quanum Lab Services Manager system. The post Quest Diagnostics Data Breach Impacts 2.45 Million People appeared first on SecurityWeek .",
   "id": "5f75eb27a6e9eab3",
@@ -772,7 +1502,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vazamento",
-  "cluster": "66e45b108d3df6ff",
+  "cluster": "cf66541f06970e0f",
   "cves": [],
   "excerpt": "Clinical laboratory giant Quest Diagnostics has confirmed that a data breach disclosed in October has exposed the personal and medical information of approximately 2.45 million individuals. [...]",
   "id": "fcd8bf9322510167",
@@ -893,7 +1623,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "cf88aa79e1b52269",
+  "cluster": "3c81ec9b2c748e20",
   "cves": [
    "CVE-2026-153200"
   ],
@@ -912,7 +1642,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "cf88aa79e1b52269",
+  "cluster": "3c81ec9b2c748e20",
   "cves": [
    "CVE-2026-153201"
   ],
@@ -931,7 +1661,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "cf88aa79e1b52269",
+  "cluster": "3c81ec9b2c748e20",
   "cves": [
    "CVE-2026-153202"
   ],
@@ -950,7 +1680,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "cf88aa79e1b52269",
+  "cluster": "3c81ec9b2c748e20",
   "cves": [
    "CVE-2026-153096"
   ],
@@ -969,7 +1699,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "cf88aa79e1b52269",
+  "cluster": "3c81ec9b2c748e20",
   "cves": [
    "CVE-2026-153097"
   ],
@@ -988,7 +1718,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "cf88aa79e1b52269",
+  "cluster": "3c81ec9b2c748e20",
   "cves": [
    "CVE-2026-153203"
   ],
@@ -1007,7 +1737,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "cf88aa79e1b52269",
+  "cluster": "3c81ec9b2c748e20",
   "cves": [
    "CVE-2026-153204"
   ],
@@ -1026,7 +1756,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "cf88aa79e1b52269",
+  "cluster": "3c81ec9b2c748e20",
   "cves": [
    "CVE-2026-153205"
   ],
@@ -1045,7 +1775,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "cf88aa79e1b52269",
+  "cluster": "3c81ec9b2c748e20",
   "cves": [
    "CVE-2026-153206"
   ],
@@ -1064,7 +1794,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "cf88aa79e1b52269",
+  "cluster": "3c81ec9b2c748e20",
   "cves": [
    "CVE-2026-153208"
   ],
@@ -1083,7 +1813,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "cf88aa79e1b52269",
+  "cluster": "3c81ec9b2c748e20",
   "cves": [
    "CVE-2026-153209"
   ],
@@ -1102,7 +1832,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "cf88aa79e1b52269",
+  "cluster": "3c81ec9b2c748e20",
   "cves": [
    "CVE-2026-153210"
   ],
@@ -1121,7 +1851,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "cf88aa79e1b52269",
+  "cluster": "3c81ec9b2c748e20",
   "cves": [
    "CVE-2026-153211"
   ],
@@ -1159,7 +1889,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "cf88aa79e1b52269",
+  "cluster": "3c81ec9b2c748e20",
   "cves": [
    "CVE-2026-153213"
   ],
@@ -1178,7 +1908,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "cf88aa79e1b52269",
+  "cluster": "3c81ec9b2c748e20",
   "cves": [
    "CVE-2026-153214"
   ],
@@ -1197,7 +1927,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "cf88aa79e1b52269",
+  "cluster": "3c81ec9b2c748e20",
   "cves": [
    "CVE-2026-153215"
   ],
@@ -1216,7 +1946,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "cf88aa79e1b52269",
+  "cluster": "3c81ec9b2c748e20",
   "cves": [
    "CVE-2026-153216"
   ],
@@ -1235,7 +1965,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "cf88aa79e1b52269",
+  "cluster": "3c81ec9b2c748e20",
   "cves": [
    "CVE-2026-153217"
   ],
@@ -1273,7 +2003,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "cf88aa79e1b52269",
+  "cluster": "3c81ec9b2c748e20",
   "cves": [
    "CVE-2026-153219"
   ],
@@ -1292,7 +2022,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "cf88aa79e1b52269",
+  "cluster": "3c81ec9b2c748e20",
   "cves": [
    "CVE-2026-153220"
   ],
@@ -1311,7 +2041,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "cf88aa79e1b52269",
+  "cluster": "3c81ec9b2c748e20",
   "cves": [
    "CVE-2026-153221"
   ],
@@ -1330,7 +2060,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "cf88aa79e1b52269",
+  "cluster": "3c81ec9b2c748e20",
   "cves": [
    "CVE-2026-153222"
   ],
@@ -1349,7 +2079,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "cf88aa79e1b52269",
+  "cluster": "3c81ec9b2c748e20",
   "cves": [
    "CVE-2026-153223"
   ],
@@ -1387,7 +2117,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "cf88aa79e1b52269",
+  "cluster": "3c81ec9b2c748e20",
   "cves": [
    "CVE-2026-153225"
   ],
@@ -1406,7 +2136,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "cf88aa79e1b52269",
+  "cluster": "3c81ec9b2c748e20",
   "cves": [
    "CVE-2026-153228"
   ],
@@ -1425,7 +2155,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "cf88aa79e1b52269",
+  "cluster": "3c81ec9b2c748e20",
   "cves": [
    "CVE-2026-153229"
   ],
@@ -1444,7 +2174,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "cf88aa79e1b52269",
+  "cluster": "3c81ec9b2c748e20",
   "cves": [
    "CVE-2026-153230"
   ],
@@ -2823,7 +3553,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vazamento",
-  "cluster": "66e45b108d3df6ff",
+  "cluster": "cf66541f06970e0f",
   "cves": [],
   "excerpt": "Abbott has started notifying people affected by the cyberattack on its Cancer Diagnostics business, formerly Exact Sciences. The post Abbott Data Breach Reportedly Impacts 14.5 Million People appeared first on SecurityWeek .",
   "id": "dbf7f4c714a32de1",
@@ -3260,7 +3990,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "b4c46d8985079a03",
+  "cluster": "3c81ec9b2c748e20",
   "cves": [
    "CVE-2026-126882"
   ],
@@ -3737,7 +4467,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "cf88aa79e1b52269",
+  "cluster": "3c81ec9b2c748e20",
   "cves": [
    "CVE-2026-148062"
   ],
@@ -3756,7 +4486,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "cf88aa79e1b52269",
+  "cluster": "3c81ec9b2c748e20",
   "cves": [
    "CVE-2026-141875"
   ],
@@ -3775,7 +4505,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "cf88aa79e1b52269",
+  "cluster": "3c81ec9b2c748e20",
   "cves": [
    "CVE-2026-141830"
   ],
@@ -3813,7 +4543,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "cf88aa79e1b52269",
+  "cluster": "3c81ec9b2c748e20",
   "cves": [
    "CVE-2026-141765"
   ],
@@ -3832,7 +4562,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "cf88aa79e1b52269",
+  "cluster": "3c81ec9b2c748e20",
   "cves": [
    "CVE-2026-141752"
   ],
@@ -3851,7 +4581,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "cf88aa79e1b52269",
+  "cluster": "3c81ec9b2c748e20",
   "cves": [
    "CVE-2026-141724"
   ],
@@ -3870,7 +4600,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "cf88aa79e1b52269",
+  "cluster": "3c81ec9b2c748e20",
   "cves": [
    "CVE-2026-141717"
   ],
@@ -3889,7 +4619,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "cf88aa79e1b52269",
+  "cluster": "3c81ec9b2c748e20",
   "cves": [
    "CVE-2026-141685"
   ],
@@ -3908,7 +4638,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "cf88aa79e1b52269",
+  "cluster": "3c81ec9b2c748e20",
   "cves": [
    "CVE-2026-141683"
   ],
@@ -4192,7 +4922,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "cf88aa79e1b52269",
+  "cluster": "3c81ec9b2c748e20",
   "cves": [
    "CVE-2026-147918"
   ],
@@ -4211,7 +4941,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "cf88aa79e1b52269",
+  "cluster": "3c81ec9b2c748e20",
   "cves": [
    "CVE-2026-147990"
   ],
@@ -4230,7 +4960,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "cf88aa79e1b52269",
+  "cluster": "3c81ec9b2c748e20",
   "cves": [
    "CVE-2026-147853"
   ],
@@ -4249,7 +4979,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "cf88aa79e1b52269",
+  "cluster": "3c81ec9b2c748e20",
   "cves": [
    "CVE-2026-148060"
   ],
@@ -4325,7 +5055,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "cf88aa79e1b52269",
+  "cluster": "3c81ec9b2c748e20",
   "cves": [
    "CVE-2026-148061"
   ],
@@ -4344,7 +5074,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "cf88aa79e1b52269",
+  "cluster": "3c81ec9b2c748e20",
   "cves": [
    "CVE-2026-147993"
   ],
@@ -4363,7 +5093,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "cf88aa79e1b52269",
+  "cluster": "3c81ec9b2c748e20",
   "cves": [
    "CVE-2026-147921"
   ],
@@ -4382,7 +5112,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "cf88aa79e1b52269",
+  "cluster": "3c81ec9b2c748e20",
   "cves": [
    "CVE-2026-147855"
   ],
@@ -4401,7 +5131,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "cf88aa79e1b52269",
+  "cluster": "3c81ec9b2c748e20",
   "cves": [
    "CVE-2026-147994"
   ],
@@ -4420,7 +5150,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "cf88aa79e1b52269",
+  "cluster": "3c81ec9b2c748e20",
   "cves": [
    "CVE-2026-147995"
   ],
@@ -4936,7 +5666,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "98768d50f2230d74",
+  "cluster": "bbbd8e791a18819a",
   "cves": [
    "CVE-2026-114938"
   ],
@@ -6358,7 +7088,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vazamento",
-  "cluster": "66e45b108d3df6ff",
+  "cluster": "cf66541f06970e0f",
   "cves": [],
   "excerpt": "With nearly 11 million people affected, the incident ranks among the largest data breaches disclosed in 2026. The post Avant Data Breach Impacts Close to 11 Million People appeared first on SecurityWeek .",
   "id": "bb6442c8551b53fa",
@@ -8134,7 +8864,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vazamento",
-  "cluster": "66e45b108d3df6ff",
+  "cluster": "cf66541f06970e0f",
   "cves": [],
   "excerpt": "The hackers accessed personal, contact, and employment information, but no banking or credit card details. The post Australia Post Data Breach Impacts 5.3 Million People appeared first on SecurityWeek .",
   "id": "cf66541f06970e0f",
