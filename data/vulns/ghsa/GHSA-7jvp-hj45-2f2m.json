@@ -1,0 +1,61 @@
+{
+ "affected": [],
+ "aliases": [],
+ "cvss": [
+  {
+   "assigner": "GitHub (GHSA)",
+   "baseScore": 7.7,
+   "severity": null,
+   "type": "Secondary",
+   "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:H/VA:N/SC:N/SI:N/SA:N/E:P",
+   "version": "4.0"
+  }
+ ],
+ "cwe": [
+  "CWE-284",
+  "CWE-915"
+ ],
+ "description_official": "<!-- obsidian --><h2 data-heading=\"Description\">Description</h2>\n<p>When a host pushes a CLR object into a Scriban <code>TemplateContext</code> via the standard, documented pattern —</p>\n<pre><code class=\"language-csharp\">var so = new ScriptObject();\nso[\"user\"] = currentUser;   // direct CLR reference\ncontext.PushGlobal(so);\n</code></pre>\n<p>— <code>TypedObjectAccessor</code> exposes every public-getter property for <strong>both reading and writing</strong>, and writes land on the live host object and <strong>persist after <code>Render()</code> returns</strong>. The write path performs no <code>CanWrite</code> and no setter-visibility check, producing two related but distinct weaknesses:</p>\n<p><strong>(A) Mass assignment of public setters — CWE-915 (originally F-002).</strong> Any <code>{ get; set; }</code> property is writable from template code (<code>{{ user.is_admin = true }}</code>, <code>{{ order.total_price = 0 }}</code>). This is \"surprising but technically consistent with the setter being public\" — and crucially, Scriban offers <strong>no way to expose such a property read-only</strong>, because <code>MemberFilter</code> is read/write-symmetric.</p>\n<p><strong>(B) Access-modifier bypass — CWE-284 (originally F-007).</strong> Properties the developer <strong>deliberately</strong> restricted are also writable, because reflection ignores C# accessibility:</p>\n\nDeclaration | Developer intent | Actual behavior\n-- | -- | --\n{ get; set; } | writable | writable (mass assignment — A)\n{ get; private set; } | only the owning class writes | template writes freely\n{ get; internal set; } | only the declaring assembly writes | template writes freely\n{ get; init; } | immutable after construction (C# 9 language guarantee) | template writes freely post-construction\n\n\n<p>The <code>init</code>-only post-construction write — the highest false-positive risk — was explicitly confirmed against the shipped 7.2.1 package.</p>\n<h2 data-heading=\"Affected Versions\">Affected Versions</h2>\n<p>All releases that ship <code>TypedObjectAccessor</code> (<code>&#x3C;= 7.2.1</code>). <code>PrepareMembers</code> has used the getter-only filter since the accessor was introduced, and <code>TrySetValue</code> has never checked the setter. The <code>init</code> bypass applies on .NET 5+; <code>private set</code> / <code>internal set</code> apply on every supported runtime. No patched version exists.</p>\n<h2 data-heading=\"Steps to Reproduce\">Steps to Reproduce</h2>\n<blockquote>\n<p>Copy-paste. Run from the engagement root (the folder containing both <code>scriban/</code> and <code>reports/</code>).</p>\n</blockquote>\n<p><strong>Prereqs:</strong></p>\n<pre><code class=\"language-bash\">test -d scriban || { echo \"scriban source missing\"; exit 1; }\n( command -v dotnet >/dev/null &#x26;&#x26; dotnet --list-sdks | grep -q '^10\\.' ) \\\n  || ( \"$HOME/.dotnet/dotnet\" --list-sdks | grep -q '^10\\.' ) \\\n  || { echo \".NET 10 SDK missing\"; exit 1; }\nexport PATH=\"$HOME/.dotnet:$PATH\"\n</code></pre>\n<p><strong>Run both PoCs (native):</strong></p>\n<pre><code class=\"language-bash\">( cd reports/f002/poc &#x26;&#x26; dotnet run -c Release )   # (A) public-setter mass assignment\n( cd reports/f007/poc &#x26;&#x26; dotnet run -c Release )   # (B) private/internal/init bypass\n</code></pre>\n<p><strong>Docker fallback (no native SDK required):</strong></p>\n<pre><code class=\"language-bash\">docker run --rm -v \"$PWD\":/work -w /work/reports/f007/poc \\\n  mcr.microsoft.com/dotnet/sdk:10.0 bash -lc \"dotnet run -c Release\"\n</code></pre>\n<p><strong>Confirm the published package is affected (not just master):</strong> swap the <code>ProjectReference</code> in <code>reports/f007/poc/poc.csproj</code> for <code>&#x3C;PackageReference Include=\"Scriban\" Version=\"7.2.1\" /></code> and re-run — the four bypasses still succeed.</p>\n<p>Each PoC prints <code>[1]</code> original CLR values, <code>[2]</code> template output (reads originals → writes → reads back), and <code>[3]</code> the <strong>C#-side</strong>",
+ "exploitation": {
+  "publicExploit": false
+ },
+ "ghsa_severity": "HIGH",
+ "id": "GHSA-7jvp-hj45-2f2m",
+ "lastModified": "2026-12-23T16:24:14Z",
+ "packages": [
+  {
+   "ecosystem": "nuget",
+   "name": "Scriban",
+   "patched": "7.2.2",
+   "vulnerable": "<= 7.2.1"
+  },
+  {
+   "ecosystem": "nuget",
+   "name": "Scriban.Signed",
+   "patched": "7.2.2",
+   "vulnerable": "<= 7.2.1"
+  }
+ ],
+ "published": "2026-07-06T17:30:17Z",
+ "references": [
+  {
+   "kind": "analysis",
+   "tags": [],
+   "url": "https://github.com/scriban/scriban/security/advisories/GHSA-7jvp-hj45-2f2m"
+  },
+  {
+   "kind": "analysis",
+   "tags": [],
+   "url": "https://github.com/advisories/GHSA-7jvp-hj45-2f2m"
+  }
+ ],
+ "sources": [
+  {
+   "kind": "official",
+   "license": "CC-BY-4.0",
+   "name": "GitHub Advisory Database",
+   "url": "https://github.com/advisories/GHSA-7jvp-hj45-2f2m"
+  }
+ ],
+ "title": "Scriban: Template Writes to Arbitrary CLR Properties via `TypedObjectAccessor` (Mass Assignment + `private` / `init` / `internal` Setter Bypass)"
+}
