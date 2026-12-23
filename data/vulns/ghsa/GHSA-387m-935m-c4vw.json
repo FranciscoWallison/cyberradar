@@ -18,7 +18,7 @@
  },
  "ghsa_severity": "HIGH",
  "id": "GHSA-387m-935m-c4vw",
- "lastModified": "2026-12-10T08:35:51Z",
+ "lastModified": "2026-12-23T07:44:32Z",
  "packages": [
   {
    "ecosystem": "maven",

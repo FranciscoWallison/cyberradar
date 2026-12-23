@@ -18,7 +18,7 @@
  },
  "ghsa_severity": "MEDIUM",
  "id": "GHSA-q6gh-6v2r-hjv3",
- "lastModified": "2026-12-10T08:36:17Z",
+ "lastModified": "2026-12-23T07:44:30Z",
  "packages": [
   {
    "ecosystem": "maven",
