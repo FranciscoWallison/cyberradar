@@ -1,0 +1,64 @@
+{
+ "affected": [],
+ "aliases": [],
+ "cvss": [
+  {
+   "assigner": "GitHub (GHSA)",
+   "baseScore": 5.9,
+   "severity": null,
+   "type": "Secondary",
+   "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:N/A:N",
+   "version": "3.1"
+  }
+ ],
+ "cwe": [
+  "CWE-918"
+ ],
+ "description_official": "## Duplicate Advisory\n\nThis advisory has been withdrawn because it is a duplicate of GHSA-72p2-79fg-pvph. This link is maintained to preserve external references.\n\n## Original Description\nOpenClaw (npm package 'openclaw') before 2026.8.1 contains a server-side request forgery vulnerability in its trusted-host DNS checks. For fetches that use the trusted-host DNS recheck, a trusted hostname that resolves to an unspecified address (0.0.0.0 or ::) bypasses the SSRF destination validation. An attacker who can influence DNS for an allowed hostname can therefore cause a guarded fetch to reach a service bound only to loopback and disclose its response; the practical impact depends on the reachable service and the data it returns. Fixed in 2026.8.1.",
+ "exploitation": {
+  "publicExploit": false
+ },
+ "ghsa_severity": "HIGH",
+ "id": "GHSA-97x7-r22f-j42v",
+ "lastModified": "2026-12-22T22:44:02Z",
+ "packages": [
+  {
+   "ecosystem": "npm",
+   "name": "openclaw",
+   "patched": null,
+   "vulnerable": "< 2026.8.1"
+  }
+ ],
+ "published": "2026-09-26T03:30:26Z",
+ "references": [
+  {
+   "kind": "analysis",
+   "tags": [],
+   "url": "https://github.com/openclaw/openclaw/security/advisories/GHSA-72p2-79fg-pvph"
+  },
+  {
+   "kind": "analysis",
+   "tags": [],
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-100574"
+  },
+  {
+   "kind": "analysis",
+   "tags": [],
+   "url": "https://www.vulncheck.com/advisories/openclaw-before-2026.8.1-ssrf-via-trusted-host-dns"
+  },
+  {
+   "kind": "analysis",
+   "tags": [],
+   "url": "https://github.com/advisories/GHSA-97x7-r22f-j42v"
+  }
+ ],
+ "sources": [
+  {
+   "kind": "official",
+   "license": "CC-BY-4.0",
+   "name": "GitHub Advisory Database",
+   "url": "https://github.com/advisories/GHSA-97x7-r22f-j42v"
+  }
+ ],
+ "title": "Duplicate Advisory: OpenClaw trusted-host SSRF protection accepts unspecified DNS results"
+}

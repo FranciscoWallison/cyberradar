@@ -1,17 +1,15 @@
 {
  "ai_usage": {
-  "2026-12-22": {
-   "cloudflare": 2,
-   "gemini": 2,
-   "groq": 18,
-   "openrouter": 13
+  "2026-12-23": {
+   "groq": 5,
+   "openrouter": 4
   }
  },
  "cursors": {
-  "epss_day": "2026-12-22",
-  "exploits_day": "2026-12-22",
-  "ghsa": "2026-12-22T21:27:37Z",
-  "nvd": "2026-12-22T21:27:37Z"
+  "epss_day": "2026-12-23",
+  "exploits_day": "2026-12-23",
+  "ghsa": "2026-12-23T02:18:12Z",
+  "nvd": "2026-12-23T02:18:12Z"
  },
  "feed_cache": {
   "https://api.msrc.microsoft.com/update-guide/rss": {
@@ -19,15 +17,15 @@
    "modified": "Tue, 22 Dec 2026 20:52:25 GMT"
   },
   "https://feeds.feedburner.com/TheHackersNews": {
-   "modified": "Tue, 22 Dec 2026 19:55:10 GMT"
+   "modified": "Wed, 23 Dec 2026 02:13:34 GMT"
   },
   "https://github.blog/tag/github-security-lab/feed/": {},
   "https://krebsonsecurity.com/feed/": {
-   "modified": "Tue, 22 Dec 2026 21:27:05 GMT"
+   "modified": "Wed, 23 Dec 2026 02:14:24 GMT"
   },
   "https://www.bleepingcomputer.com/feed/": {
-   "etag": "ea7e0c176c62fa3a7cec4d5fbfd617f3",
-   "modified": "Tue, 22 Dec 2026 21:25:13 GMT"
+   "etag": "9e3b89cddaf58a0e4fce3984318dfa01",
+   "modified": "Wed, 23 Dec 2026 02:12:00 GMT"
   },
   "https://www.cisa.gov/cybersecurity-advisories/all.xml": {},
   "https://www.securityweek.com/feed/": {
@@ -35,10 +33,7 @@
    "modified": "Tue, 22 Dec 2026 16:33:55 GMT"
   }
  },
- "kev_new": [
-  "CVE-2026-138442",
-  "CVE-2026-145459"
- ],
+ "kev_new": [],
  "kev_seen": [
   "CVE-2002-0367",
   "CVE-2004-0210",
@@ -1914,22 +1909,6 @@
     "cloudflare"
    ],
    "cve_analyzed": 0,
-   "finished": "2026-12-06T00:59:44Z",
-   "kev_new": 0,
-   "news_new": 2,
-   "news_translated": 2,
-   "nvd_changed": 81,
-   "pruned": 0,
-   "started": "2026-12-06T00:58:48Z"
-  },
-  {
-   "ai_providers": [
-    "groq",
-    "openrouter",
-    "gemini",
-    "cloudflare"
-   ],
-   "cve_analyzed": 0,
    "finished": "2026-12-06T08:51:38Z",
    "kev_new": 0,
    "news_new": 17,
@@ -2705,63 +2684,79 @@
    "nvd_changed": 1002,
    "pruned": 0,
    "started": "2026-12-22T21:27:37Z"
+  },
+  {
+   "ai_providers": [
+    "groq",
+    "openrouter",
+    "gemini",
+    "cloudflare"
+   ],
+   "cve_analyzed": 6,
+   "finished": "2026-12-23T02:24:35Z",
+   "kev_new": 0,
+   "news_new": 1,
+   "news_translated": 10,
+   "nvd_changed": 263,
+   "pruned": 0,
+   "started": "2026-12-23T02:18:12Z"
   }
  ],
  "sources_status": {
   "BleepingComputer": {
    "failures": 0,
    "last_error": null,
-   "last_ok": "2026-12-22T21:27:43Z"
+   "last_ok": "2026-12-23T02:19:10Z"
   },
   "CISA — Cybersecurity Advisories": {
    "failures": 0,
    "last_error": null,
-   "last_ok": "2026-12-22T21:27:41Z"
+   "last_ok": "2026-12-23T02:19:10Z"
   },
   "EPSS": {
    "failures": 0,
    "last_error": null,
-   "last_ok": "2026-12-22T00:33:39Z"
+   "last_ok": "2026-12-23T02:19:07Z"
   },
   "GitHub Advisory": {
    "failures": 0,
    "last_error": null,
-   "last_ok": "2026-12-22T21:27:39Z"
+   "last_ok": "2026-12-23T02:18:15Z"
   },
   "GitHub Security Lab": {
    "failures": 0,
    "last_error": null,
-   "last_ok": "2026-12-22T21:27:43Z"
+   "last_ok": "2026-12-23T02:19:11Z"
   },
   "Krebs on Security": {
    "failures": 0,
    "last_error": null,
-   "last_ok": "2026-12-22T21:27:43Z"
+   "last_ok": "2026-12-23T02:19:11Z"
   },
   "Microsoft Security Response Center": {
    "failures": 0,
    "last_error": null,
-   "last_ok": "2026-12-22T21:27:43Z"
+   "last_ok": "2026-12-23T02:19:10Z"
   },
   "NVD": {
    "failures": 0,
    "last_error": null,
-   "last_ok": "2026-12-22T21:27:38Z"
+   "last_ok": "2026-12-23T02:18:14Z"
   },
   "Nuclei/Metasploit": {
    "failures": 0,
    "last_error": null,
-   "last_ok": "2026-12-22T00:33:41Z"
+   "last_ok": "2026-12-23T02:19:08Z"
   },
   "SecurityWeek": {
    "failures": 0,
    "last_error": null,
-   "last_ok": "2026-12-22T21:27:43Z"
+   "last_ok": "2026-12-23T02:19:11Z"
   },
   "The Hacker News": {
    "failures": 0,
    "last_error": null,
-   "last_ok": "2026-12-22T21:27:43Z"
+   "last_ok": "2026-12-23T02:19:11Z"
   }
  }
 }

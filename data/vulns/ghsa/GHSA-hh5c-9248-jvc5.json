@@ -1,0 +1,64 @@
+{
+ "affected": [],
+ "aliases": [],
+ "cvss": [
+  {
+   "assigner": "GitHub (GHSA)",
+   "baseScore": 5.4,
+   "severity": null,
+   "type": "Secondary",
+   "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:L/I:L/A:N",
+   "version": "3.1"
+  }
+ ],
+ "cwe": [
+  "CWE-862"
+ ],
+ "description_official": "## Duplicate Advisory\n\nThis advisory has been withdrawn because it is a duplicate of GHSA-q9j5-4xr6-xqqw. This link is maintained to preserve external references.\n\n## Original Description\n\nOpenClaw (npm package `openclaw`) before 2026.7.1 does not enforce the documented owner-only requirement for persistent `/activation` policy changes in group channels. An authorized non-owner channel sender can change whether the agent requires mention-based activation, causing the agent to respond more broadly in the group (exposing its responses to additional group traffic) or suppressing expected activation behavior until an owner restores the intended setting. The issue is fixed in version 2026.7.1.",
+ "exploitation": {
+  "publicExploit": false
+ },
+ "ghsa_severity": "MEDIUM",
+ "id": "GHSA-hh5c-9248-jvc5",
+ "lastModified": "2026-12-22T22:45:32Z",
+ "packages": [
+  {
+   "ecosystem": "npm",
+   "name": "openclaw",
+   "patched": null,
+   "vulnerable": "< 2026.7.1"
+  }
+ ],
+ "published": "2026-09-26T03:30:28Z",
+ "references": [
+  {
+   "kind": "analysis",
+   "tags": [],
+   "url": "https://github.com/openclaw/openclaw/security/advisories/GHSA-q9j5-4xr6-xqqw"
+  },
+  {
+   "kind": "analysis",
+   "tags": [],
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-100593"
+  },
+  {
+   "kind": "analysis",
+   "tags": [],
+   "url": "https://www.vulncheck.com/advisories/openclaw-before-2026.7.1-authentication-bypass-via-activation"
+  },
+  {
+   "kind": "analysis",
+   "tags": [],
+   "url": "https://github.com/advisories/GHSA-hh5c-9248-jvc5"
+  }
+ ],
+ "sources": [
+  {
+   "kind": "official",
+   "license": "CC-BY-4.0",
+   "name": "GitHub Advisory Database",
+   "url": "https://github.com/advisories/GHSA-hh5c-9248-jvc5"
+  }
+ ],
+ "title": "Duplicate Advisory: OpenClaw group activation changes insufficiently restrict privileged policy updates"
+}
