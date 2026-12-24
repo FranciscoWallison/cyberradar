@@ -123,6 +123,25 @@
  {
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
+  "category": "vulnerabilidade",
+  "cluster": "5ad075c10572615b",
+  "cves": [
+   "CVE-2026-126983"
+  ],
+  "excerpt": "Microsoft is aware of [CVE-2026-126983](https://www.cve.org/CVERecord?id=CVE-2026-126983), a nonce reuse weakness in SMB 3.1.1 that impacts many SMB implementations including Windows. An attacker who can intercept a victim's SMB traffic, on a session that negotiated the AES-GMAC…",
+  "id": "5ad075c10572615b",
+  "kind": "vendor",
+  "lang": "en",
+  "published": "2026-12-23T16:00:00Z",
+  "source": "Microsoft Security Response Center",
+  "summary_pt": "A Microsoft confirmou a vulnerabilidade CVE‑2026‑126983, que permite a reutilização de nonce na assinatura AES‑GMAC do SMB 3.1.1, possibilitando que um atacante que intercepte o tráfego SMB comprometa a integridade da sessão.",
+  "title": "ADV260003 SMB AES-GMAC Signing Nonce Reuse (CVE-2026-126983)",
+  "title_pt": "ADV260003 Reutilização de Nonce na Assinatura AES‑GMAC do SMB (CVE‑2026‑126983)",
+  "url": "https://msrc.microsoft.com/update-guide/vulnerability/ADV260003"
+ },
+ {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
   "category": "patch",
   "cluster": "4664bbacdfcd35bb",
   "cves": [],
