@@ -3,6 +3,91 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
+  "cluster": "6db379bbc81eb79d",
+  "cves": [],
+  "excerpt": "Adminer has released version 6.3.4 to close a critical flaw that allowed a visitor without an account to run code on the web server via the login page. The attack goes through the database management tool's PostgreSQL connection code. Its maintainer rates the flaw 9.8 out of 10…",
+  "id": "6db379bbc81eb79d",
+  "kind": "news",
+  "lang": "en",
+  "published": "2026-12-25T15:53:47Z",
+  "source": "The Hacker News",
+  "summary_pt": "Adminer lançou a versão 6.3.4 que corrige uma vulnerabilidade crítica que permitia execução remota de código sem autenticação via a página de login, porém a imagem Docker oficial ainda distribui a versão vulnerável.",
+  "title": "Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version",
+  "title_pt": "Adminer corrige falha crítica de RCE pré-autenticação, mas imagem Docker oficial ainda contém versão vulnerável",
+  "url": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html"
+ },
+ {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "vulnerabilidade",
+  "cluster": "70af9ebc88de0d38",
+  "cves": [],
+  "excerpt": "Google security researchers discovered a backdoor planted a year ago in Debian's Anacron packages that could let threat actors with limited access to a Linux system elevate their privileges to root. [...]",
+  "id": "70af9ebc88de0d38",
+  "kind": "news",
+  "lang": "en",
+  "published": "2026-12-25T15:21:32Z",
+  "source": "BleepingComputer",
+  "summary_pt": "Pesquisadores de segurança do Google identificaram um backdoor inserido há um ano nos pacotes Anacron de distribuições Debian, Ubuntu e Kali, que poderia permitir elevação de privilégios para root a partir de acesso limitado ao sistema.",
+  "title": "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux",
+  "title_pt": "Google descobre backdoor de um ano no Anacron que afeta Debian, Ubuntu e Kali Linux",
+  "url": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux"
+ },
+ {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "vulnerabilidade",
+  "cluster": "d8d54d19e3c4c636",
+  "cves": [],
+  "excerpt": "Other noteworthy stories that might have slipped under the radar: USPS cyber incident, Chinese espionage targets The Intercept, MOTT.ADB botnet targets Android devices. The post In Other News: RSA Quantum Research, Polish Energy Firms Hacked, Unpatched Windows SMB Flaw appeared…",
+  "id": "d8d54d19e3c4c636",
+  "kind": "news",
+  "lang": "en",
+  "published": "2026-12-25T12:33:46Z",
+  "source": "SecurityWeek",
+  "summary_pt": "Entre as notícias destacadas estão a pesquisa quântica da RSA, ataques a empresas de energia da Polônia e uma vulnerabilidade não corrigida no protocolo SMB do Windows.",
+  "title": "In Other News: RSA Quantum Research, Polish Energy Firms Hacked, Unpatched Windows SMB Flaw",
+  "title_pt": "Outras Notícias: Pesquisa Quântica da RSA, Empresas de Energia Polonesas Hackeadas, Falha Não Corrigida no SMB do Windows",
+  "url": "https://www.securityweek.com/in-other-news-rsa-quantum-research-polish-energy-firms-hacked-unpatched-windows-smb-flaw"
+ },
+ {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "apt-espionagem",
+  "cluster": "1a034c3c76a420e8",
+  "cves": [],
+  "excerpt": "Cybersecurity researchers have identified a new generation of a backdoor called BLINDINGCAN that has been put to use by the North Korea-linked Lazarus Group (aka Hidden Cobra), targeting a machine in Japan in November 2026. \"It keeps the command set and response formats of…",
+  "id": "1a034c3c76a420e8",
+  "kind": "news",
+  "lang": "en",
+  "published": "2026-12-25T10:01:01Z",
+  "source": "The Hacker News",
+  "summary_pt": "Analistas de segurança detectaram uma nova geração do backdoor BLINDINGCAN, utilizada pelo grupo Lazarus da Coreia do Norte, que inclui funcionalidades para decifrar senhas armazenadas no Chrome e no Edge.",
+  "title": "Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords",
+  "title_pt": "Lazarus implanta BLINDINGCAN reescrito com ferramentas para descriptografar senhas do Chrome e Edge",
+  "url": "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html"
+ },
+ {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "pesquisa",
+  "cluster": "b53c2986a4bf29d6",
+  "cves": [],
+  "excerpt": "An nginx server that rejected a client's certificate accepted the same client's next request, because the failed first attempt had changed which certificate authorities the server trusted. The result, disclosed this week by security researcher Abhinav Agarwal, is one of three…",
+  "id": "b53c2986a4bf29d6",
+  "kind": "news",
+  "lang": "en",
+  "published": "2026-12-25T09:15:38Z",
+  "source": "The Hacker News",
+  "summary_pt": "Um pesquisador revelou três formas de contornar a verificação de certificados cliente no wolfSSL, todas já corrigidas pelos desenvolvedores, embora nenhuma CVE tenha sido publicada.",
+  "title": "Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs to Track",
+  "title_pt": "Pesquisador encontra 3 contornos de certificado cliente wolfSSL, todos corrigidos sem CVEs para rastrear",
+  "url": "https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html"
+ },
+ {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "vulnerabilidade",
   "cluster": "959925edd58a1037",
   "cves": [
    "CVE-2026-114015"
@@ -56,7 +141,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vazamento",
-  "cluster": "bb6442c8551b53fa",
+  "cluster": "dbf7f4c714a32de1",
   "cves": [],
   "excerpt": "Singapore's NHG Health has disclosed a data breach affecting approximately 1.1 million people, with the country's health minister indicating that threat actors may have used AI tools in the attack. [...]",
   "id": "a6fe285158f80e59",
@@ -330,7 +415,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "747319368ff03fcd",
+  "cluster": "891a414a100159e5",
   "cves": [
    "CVE-2026-156441"
   ],
@@ -625,7 +710,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "747319368ff03fcd",
+  "cluster": "891a414a100159e5",
   "cves": [
    "CVE-2026-125615",
    "CVE-2026-144980",
@@ -1366,7 +1451,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "747319368ff03fcd",
+  "cluster": "891a414a100159e5",
   "cves": [
    "CVE-2026-138442",
    "CVE-2026-145459"
@@ -1902,7 +1987,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "747319368ff03fcd",
+  "cluster": "891a414a100159e5",
   "cves": [
    "CVE-2026-145459"
   ],
@@ -1921,7 +2006,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "747319368ff03fcd",
+  "cluster": "891a414a100159e5",
   "cves": [
    "CVE-2026-145459"
   ],
@@ -2263,7 +2348,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vazamento",
-  "cluster": "bb6442c8551b53fa",
+  "cluster": "dbf7f4c714a32de1",
   "cves": [],
   "excerpt": "Hackers accessed personal information and health insurance details from the clinical laboratory’s Quanum Lab Services Manager system. The post Quest Diagnostics Data Breach Impacts 2.45 Million People appeared first on SecurityWeek .",
   "id": "5f75eb27a6e9eab3",
@@ -2671,7 +2756,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vazamento",
-  "cluster": "bb6442c8551b53fa",
+  "cluster": "dbf7f4c714a32de1",
   "cves": [],
   "excerpt": "Clinical laboratory giant Quest Diagnostics has confirmed that a data breach disclosed in October has exposed the personal and medical information of approximately 2.45 million individuals. [...]",
   "id": "fcd8bf9322510167",
@@ -2756,7 +2841,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "747319368ff03fcd",
+  "cluster": "891a414a100159e5",
   "cves": [
    "CVE-2026-146888"
   ],
@@ -3464,7 +3549,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "747319368ff03fcd",
+  "cluster": "891a414a100159e5",
   "cves": [
    "CVE-2026-146857",
    "CVE-2026-146859",
@@ -3577,7 +3662,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "747319368ff03fcd",
+  "cluster": "891a414a100159e5",
   "cves": [
    "CVE-2026-154269"
   ],
@@ -3630,7 +3715,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "747319368ff03fcd",
+  "cluster": "891a414a100159e5",
   "cves": [
    "CVE-2026-151754"
   ],
@@ -3666,7 +3751,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "747319368ff03fcd",
+  "cluster": "891a414a100159e5",
   "cves": [
    "CVE-2026-133146"
   ],
@@ -3736,7 +3821,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "747319368ff03fcd",
+  "cluster": "891a414a100159e5",
   "cves": [
    "CVE-2026-138442"
   ],
@@ -4157,7 +4242,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "4047ad8cc79ae046",
+  "cluster": "ba7014151950e609",
   "cves": [
    "CVE-2026-139928"
   ],
@@ -4280,7 +4365,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "747319368ff03fcd",
+  "cluster": "891a414a100159e5",
   "cves": [],
   "excerpt": "Attackers are now exploiting a maximum-severity SAP NetWeaver vulnerability that lets them bypass authentication and impersonate other users. [...]",
   "id": "e07af92c89139f2d",
@@ -4567,7 +4652,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "747319368ff03fcd",
+  "cluster": "891a414a100159e5",
   "cves": [
    "CVE-2026-133146",
    "CVE-2026-151754",
@@ -4669,7 +4754,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "747319368ff03fcd",
+  "cluster": "891a414a100159e5",
   "cves": [
    "CVE-2026-145705"
   ],
@@ -4722,7 +4807,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vazamento",
-  "cluster": "bb6442c8551b53fa",
+  "cluster": "dbf7f4c714a32de1",
   "cves": [],
   "excerpt": "Abbott has started notifying people affected by the cyberattack on its Cancer Diagnostics business, formerly Exact Sciences. The post Abbott Data Breach Reportedly Impacts 14.5 Million People appeared first on SecurityWeek .",
   "id": "dbf7f4c714a32de1",
@@ -4739,7 +4824,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "747319368ff03fcd",
+  "cluster": "891a414a100159e5",
   "cves": [
    "CVE-2026-131524"
   ],
@@ -4877,7 +4962,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "747319368ff03fcd",
+  "cluster": "891a414a100159e5",
   "cves": [
    "CVE-2026-142383"
   ],
@@ -5017,7 +5102,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "747319368ff03fcd",
+  "cluster": "891a414a100159e5",
   "cves": [
    "CVE-2026-131524"
   ],
@@ -5178,7 +5263,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "747319368ff03fcd",
+  "cluster": "891a414a100159e5",
   "cves": [],
   "excerpt": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) is warning that attackers are exploiting two critical vulnerabilities in VMware vCenter Server and ONLYOFFICE Workspace to gain unauthenticated access and execute arbitrary commands. [...]",
   "id": "3940484c32f59d8c",
@@ -5229,7 +5314,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "747319368ff03fcd",
+  "cluster": "891a414a100159e5",
   "cves": [
    "CVE-2026-142383"
   ],
@@ -5333,7 +5418,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "747319368ff03fcd",
+  "cluster": "891a414a100159e5",
   "cves": [
    "CVE-2022-0342",
    "CVE-2022-26771",
@@ -5426,7 +5511,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "747319368ff03fcd",
+  "cluster": "891a414a100159e5",
   "cves": [
    "CVE-2026-120017"
   ],
@@ -5479,7 +5564,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "747319368ff03fcd",
+  "cluster": "891a414a100159e5",
   "cves": [
    "CVE-2026-120017"
   ],
@@ -5549,7 +5634,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "747319368ff03fcd",
+  "cluster": "891a414a100159e5",
   "cves": [],
   "excerpt": "A threat actor cloned public PoC code and started exploiting the bug on November 29, five days after public disclosure. The post Critical VMware vCenter Flaw Exploited in AI-Assisted Attack appeared first on SecurityWeek .",
   "id": "cc99bdc33a0989be",
@@ -5617,7 +5702,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "747319368ff03fcd",
+  "cluster": "891a414a100159e5",
   "cves": [
    "CVE-2026-123903"
   ],
@@ -6638,7 +6723,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "747319368ff03fcd",
+  "cluster": "891a414a100159e5",
   "cves": [
    "CVE-2026-123903",
    "CVE-2026-142119"
@@ -7042,7 +7127,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "malware",
-  "cluster": "747319368ff03fcd",
+  "cluster": "891a414a100159e5",
   "cves": [
    "CVE-2026-142748"
   ],
@@ -7061,7 +7146,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "malware",
-  "cluster": "747319368ff03fcd",
+  "cluster": "891a414a100159e5",
   "cves": [
    "CVE-2026-142748"
   ],
@@ -7354,7 +7439,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "747319368ff03fcd",
+  "cluster": "7bb9572f2d6a1cc7",
   "cves": [
    "CVE-2026-140097"
   ],
@@ -7594,7 +7679,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "747319368ff03fcd",
+  "cluster": "891a414a100159e5",
   "cves": [
    "CVE-2026-142748",
    "CVE-2026-145705"
@@ -7682,7 +7767,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "malware",
-  "cluster": "747319368ff03fcd",
+  "cluster": "7bb9572f2d6a1cc7",
   "cves": [
    "CVE-2026-140097"
   ],
