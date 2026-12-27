@@ -7,8 +7,8 @@
  "cursors": {
   "epss_day": "2026-12-27",
   "exploits_day": "2026-12-27",
-  "ghsa": "2026-12-27T19:45:05Z",
-  "nvd": "2026-12-27T19:45:05Z"
+  "ghsa": "2026-12-27T23:51:06Z",
+  "nvd": "2026-12-27T23:51:06Z"
  },
  "feed_cache": {
   "https://api.msrc.microsoft.com/update-guide/rss": {
@@ -16,15 +16,15 @@
    "modified": "Wed, 23 Dec 2026 22:21:26 GMT"
   },
   "https://feeds.feedburner.com/TheHackersNews": {
-   "modified": "Sun, 27 Dec 2026 18:21:44 GMT"
+   "modified": "Sun, 27 Dec 2026 23:40:18 GMT"
   },
   "https://github.blog/tag/github-security-lab/feed/": {},
   "https://krebsonsecurity.com/feed/": {
    "modified": "Sun, 27 Dec 2026 19:42:21 GMT"
   },
   "https://www.bleepingcomputer.com/feed/": {
-   "etag": "8b02e92d6bb18f7e77cafda80ed836c3",
-   "modified": "Sun, 27 Dec 2026 19:41:39 GMT"
+   "etag": "64aeb7954fa95019e8a27ba12dfd0c97",
+   "modified": "Sun, 27 Dec 2026 23:41:45 GMT"
   },
   "https://www.cisa.gov/cybersecurity-advisories/all.xml": {},
   "https://www.securityweek.com/feed/": {
@@ -1911,22 +1911,6 @@
     "gemini",
     "cloudflare"
    ],
-   "cve_analyzed": 2,
-   "finished": "2026-12-16T01:11:16Z",
-   "kev_new": 0,
-   "news_new": 76,
-   "news_translated": 24,
-   "nvd_changed": 2219,
-   "pruned": 0,
-   "started": "2026-12-16T01:09:33Z"
-  },
-  {
-   "ai_providers": [
-    "groq",
-    "openrouter",
-    "gemini",
-    "cloudflare"
-   ],
    "cve_analyzed": 4,
    "finished": "2026-12-16T12:24:53Z",
    "kev_new": 2,
@@ -2703,18 +2687,34 @@
    "nvd_changed": 103,
    "pruned": 0,
    "started": "2026-12-27T19:45:05Z"
+  },
+  {
+   "ai_providers": [
+    "groq",
+    "openrouter",
+    "gemini",
+    "cloudflare"
+   ],
+   "cve_analyzed": 0,
+   "finished": "2026-12-27T23:51:19Z",
+   "kev_new": 0,
+   "news_new": 0,
+   "news_translated": 0,
+   "nvd_changed": 57,
+   "pruned": 0,
+   "started": "2026-12-27T23:51:06Z"
   }
  ],
  "sources_status": {
   "BleepingComputer": {
    "failures": 0,
    "last_error": null,
-   "last_ok": "2026-12-27T19:45:10Z"
+   "last_ok": "2026-12-27T23:51:09Z"
   },
   "CISA — Cybersecurity Advisories": {
    "failures": 0,
    "last_error": null,
-   "last_ok": "2026-12-27T19:45:10Z"
+   "last_ok": "2026-12-27T23:51:09Z"
   },
   "EPSS": {
    "failures": 0,
@@ -2724,27 +2724,27 @@
   "GitHub Advisory": {
    "failures": 0,
    "last_error": null,
-   "last_ok": "2026-12-27T19:45:09Z"
+   "last_ok": "2026-12-27T23:51:07Z"
   },
   "GitHub Security Lab": {
    "failures": 0,
    "last_error": null,
-   "last_ok": "2026-12-27T19:45:11Z"
+   "last_ok": "2026-12-27T23:51:10Z"
   },
   "Krebs on Security": {
    "failures": 0,
    "last_error": null,
-   "last_ok": "2026-12-27T19:45:11Z"
+   "last_ok": "2026-12-27T23:51:10Z"
   },
   "Microsoft Security Response Center": {
    "failures": 0,
    "last_error": null,
-   "last_ok": "2026-12-27T19:45:10Z"
+   "last_ok": "2026-12-27T23:51:09Z"
   },
   "NVD": {
    "failures": 0,
    "last_error": null,
-   "last_ok": "2026-12-27T19:45:08Z"
+   "last_ok": "2026-12-27T23:51:06Z"
   },
   "Nuclei/Metasploit": {
    "failures": 0,
@@ -2754,12 +2754,12 @@
   "SecurityWeek": {
    "failures": 0,
    "last_error": null,
-   "last_ok": "2026-12-27T19:45:11Z"
+   "last_ok": "2026-12-27T23:51:10Z"
   },
   "The Hacker News": {
    "failures": 0,
    "last_error": null,
-   "last_ok": "2026-12-27T19:45:11Z"
+   "last_ok": "2026-12-27T23:51:10Z"
   }
  }
 }
