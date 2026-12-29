@@ -1,0 +1,140 @@
+{
+ "affected": [],
+ "aliases": [],
+ "cvss": [
+  {
+   "assigner": "GitHub (GHSA)",
+   "baseScore": 9.2,
+   "severity": null,
+   "type": "Secondary",
+   "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+   "version": "4.0"
+  }
+ ],
+ "cwe": [
+  "CWE-787"
+ ],
+ "description_official": "### Impact\n\nBrotli4j bundles its own native build of the Brotli C library. Every release up to and including 1.23.0 ships a decoder from Brotli 1.0.9, 1.1.0 or 1.2.0. All of them contain CVE-2026-111497, an out-of-bounds write in the decoder. A crafted compressed stream can corrupt memory in the process that decodes it. Upstream rates this as critical and states it can lead to remote code execution.\n\nAny code path that decompresses untrusted data is exposed: Decoder, DirectDecompress, BrotliInputStream, BrotliDecoderChannel and DecoderJNI. Typical entry points are HTTP servers and clients that handle Content-Encoding: br through Netty or Apache HttpClient, and anything that parses untrusted files containing Brotli streams. The encoder is not affected.\n\nPatching the operating system's libbrotli does not help, because Brotli4j loads the copy bundled in the native-* jars. Java's memory safety does not help either, because the decoder runs in native code through JNI.\n\n### Patches\n\nFixed in Brotli4j 1.24.0, which syncs the vendored sources to Brotli 1.2.1. Upgrade brotli4j and every native-* artifact you ship to 1.24.0 or later. If you import brotli4j-bom, bump the BOM.\n\n### Workarounds\n\nNone within Brotli4j. Until you can upgrade, do not decompress Brotli data from untrusted sources. For HTTP stacks, remove br from the accepted Content-Encoding values.\n\n### References\n\n- https://nvd.nist.gov/vuln/detail/CVE-2026-111497\n- https://github.com/google/brotli/releases/tag/v1.2.1\n- https://github.com/google/brotli/commit/b418fa81\n- https://github.com/hyperxpro/Brotli4j/pull/273",
+ "exploitation": {
+  "publicExploit": false
+ },
+ "ghsa_severity": "CRITICAL",
+ "id": "GHSA-x524-jrqf-vwq6",
+ "lastModified": "2026-12-29T23:20:43Z",
+ "packages": [
+  {
+   "ecosystem": "maven",
+   "name": "com.aayushatharva.brotli4j:brotli4j",
+   "patched": "1.24.0",
+   "vulnerable": "<= 1.23.0"
+  },
+  {
+   "ecosystem": "maven",
+   "name": "com.aayushatharva.brotli4j:all",
+   "patched": "1.24.0",
+   "vulnerable": "<= 1.23.0"
+  },
+  {
+   "ecosystem": "maven",
+   "name": "com.aayushatharva.brotli4j:native-linux-x86_64",
+   "patched": "1.24.0",
+   "vulnerable": "<= 1.23.0"
+  },
+  {
+   "ecosystem": "maven",
+   "name": "com.aayushatharva.brotli4j:native-linux-aarch64",
+   "patched": "1.24.0",
+   "vulnerable": "<= 1.23.0"
+  },
+  {
+   "ecosystem": "maven",
+   "name": "com.aayushatharva.brotli4j:native-linux-armv7",
+   "patched": "1.24.0",
+   "vulnerable": "<= 1.23.0"
+  },
+  {
+   "ecosystem": "maven",
+   "name": "com.aayushatharva.brotli4j:native-linux-ppc64le",
+   "patched": "1.24.0",
+   "vulnerable": "<= 1.23.0"
+  },
+  {
+   "ecosystem": "maven",
+   "name": "com.aayushatharva.brotli4j:native-linux-riscv64",
+   "patched": "1.24.0",
+   "vulnerable": "<= 1.23.0"
+  },
+  {
+   "ecosystem": "maven",
+   "name": "com.aayushatharva.brotli4j:native-linux-s390x",
+   "patched": "1.24.0",
+   "vulnerable": "<= 1.23.0"
+  },
+  {
+   "ecosystem": "maven",
+   "name": "com.aayushatharva.brotli4j:native-osx-x86_64",
+   "patched": "1.24.0",
+   "vulnerable": "<= 1.23.0"
+  },
+  {
+   "ecosystem": "maven",
+   "name": "com.aayushatharva.brotli4j:native-osx-aarch64",
+   "patched": "1.24.0",
+   "vulnerable": "<= 1.23.0"
+  },
+  {
+   "ecosystem": "maven",
+   "name": "com.aayushatharva.brotli4j:native-windows-x86_64",
+   "patched": "1.24.0",
+   "vulnerable": "<= 1.23.0"
+  },
+  {
+   "ecosystem": "maven",
+   "name": "com.aayushatharva.brotli4j:native-windows-aarch64",
+   "patched": "1.24.0",
+   "vulnerable": "<= 1.23.0"
+  }
+ ],
+ "published": "2026-12-29T23:20:38Z",
+ "references": [
+  {
+   "kind": "analysis",
+   "tags": [],
+   "url": "https://github.com/hyperxpro/Brotli4j/security/advisories/GHSA-x524-jrqf-vwq6"
+  },
+  {
+   "kind": "analysis",
+   "tags": [],
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-111497"
+  },
+  {
+   "kind": "analysis",
+   "tags": [],
+   "url": "https://github.com/hyperxpro/Brotli4j/pull/273"
+  },
+  {
+   "kind": "analysis",
+   "tags": [],
+   "url": "https://github.com/google/brotli/commit/b418fa81"
+  },
+  {
+   "kind": "analysis",
+   "tags": [],
+   "url": "https://github.com/google/brotli/releases/tag/v1.2.1"
+  },
+  {
+   "kind": "analysis",
+   "tags": [],
+   "url": "https://github.com/advisories/GHSA-x524-jrqf-vwq6"
+  }
+ ],
+ "sources": [
+  {
+   "kind": "official",
+   "license": "CC-BY-4.0",
+   "name": "GitHub Advisory Database",
+   "url": "https://github.com/advisories/GHSA-x524-jrqf-vwq6"
+  }
+ ],
+ "title": "Brotli4j has out-of-bounds write in bundled Brotli decoder (CVE-2026-111497)"
+}

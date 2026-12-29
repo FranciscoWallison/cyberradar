@@ -1,0 +1,60 @@
+{
+ "affected": [],
+ "aliases": [],
+ "cvss": [],
+ "cwe": [
+  "CWE-787"
+ ],
+ "description_official": "`brotlic-sys` bundles and compiles Google's brotli C library. All releases before 0.2.3 bundle a brotli version affected by CVE-2026-111497, an out-of-bounds write in the decoder's block-switch handling. A crafted brotli stream can corrupt memory, potentially leading to a crash or code execution in applications that decompress untrusted data.\n\nOnly decompression is affected: `BrotliDecoder`, `DecompressorReader`, `DecompressorWriter` and `decompress` in `brotlic`, and the raw decoder functions in `brotlic-sys`. Compression is not affected.\n\n### Patches\n\n`brotlic-sys` 0.2.3 bundles brotli 1.2.1, which contains the upstream fix. `brotlic` 0.8.3 requires `brotlic-sys` 0.2.3 or later.\n\n- `brotlic` 0.6.2 and later: `cargo update -p brotlic-sys`\n- `brotlic` 0.6.0 and 0.6.1: `cargo update -p brotlic` (moves to 0.6.2)\n- `brotlic` 0.3.0 to 0.5.0: upgrade to `brotlic` 0.8.3\n\nRun `cargo tree -i brotlic-sys` to confirm that only 0.2.3 or later is in your dependency tree.\n\n### Workarounds\n\nDon't decompress untrusted brotli data with an affected version.\n\n### Resources\n\n- Release: https://github.com/stefan-zander/brotlic/releases/tag/0.8.3\n- Upstream fix release: https://github.com/google/brotli/releases/tag/v1.2.1\n- Upstream fix commit: https://github.com/google/brotli/commit/0ed4268a4401abcb4472096340477cf4af7d1a2b",
+ "exploitation": {
+  "publicExploit": false
+ },
+ "ghsa_severity": "CRITICAL",
+ "id": "GHSA-764j-84wf-2r33",
+ "lastModified": "2026-12-29T23:28:36Z",
+ "packages": [
+  {
+   "ecosystem": "rust",
+   "name": "brotlic-sys",
+   "patched": "0.2.3",
+   "vulnerable": "< 0.2.3"
+  }
+ ],
+ "published": "2026-12-29T23:28:34Z",
+ "references": [
+  {
+   "kind": "analysis",
+   "tags": [],
+   "url": "https://github.com/stefan-zander/brotlic/security/advisories/GHSA-764j-84wf-2r33"
+  },
+  {
+   "kind": "analysis",
+   "tags": [],
+   "url": "https://github.com/google/brotli/commit/0ed4268a4401abcb4472096340477cf4af7d1a2b"
+  },
+  {
+   "kind": "analysis",
+   "tags": [],
+   "url": "https://github.com/google/brotli/releases/tag/v1.2.1"
+  },
+  {
+   "kind": "analysis",
+   "tags": [],
+   "url": "https://github.com/stefan-zander/brotlic/releases/tag/0.8.3"
+  },
+  {
+   "kind": "analysis",
+   "tags": [],
+   "url": "https://github.com/advisories/GHSA-764j-84wf-2r33"
+  }
+ ],
+ "sources": [
+  {
+   "kind": "official",
+   "license": "CC-BY-4.0",
+   "name": "GitHub Advisory Database",
+   "url": "https://github.com/advisories/GHSA-764j-84wf-2r33"
+  }
+ ],
+ "title": "brotlic-sys has out-of-bounds write in bundled brotli C decoder"
+}

@@ -2,6 +2,59 @@
  {
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
+  "category": "outro",
+  "cluster": "a6403cf264777842",
+  "cves": [],
+  "excerpt": "KrebsOnSecurity celebrates its 17th anniversary today! Congratulations on making it through a rather tumultuous year that ceaselessly tested us on nearly everything we've learned about security. Despite featuring far fewer stories than ever before, somehow this blog attracted a…",
+  "id": "a6403cf264777842",
+  "kind": "news",
+  "lang": "en",
+  "published": "2026-12-29T23:17:21Z",
+  "source": "Krebs on Security",
+  "summary_pt": "KrebsOnSecurity comemora 17 anos de existência, destacando a resiliência do site ao longo de um período turbulento.",
+  "title": "Happy 17th Birthday to KrebsOnSecurity.com",
+  "title_pt": "Feliz 17º Aniversário ao KrebsOnSecurity.com",
+  "url": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com"
+ },
+ {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "patch",
+  "cluster": "bda1902c0f0b2042",
+  "cves": [],
+  "excerpt": "PaperCut has released emergency security updates for its NG and MF print management software, addressing seven flaws, some of them exploited in attacks against internet-exposed servers. [...]",
+  "id": "b4a47073b45a46f0",
+  "kind": "news",
+  "lang": "en",
+  "published": "2026-12-29T20:36:45Z",
+  "source": "BleepingComputer",
+  "summary_pt": "A PaperCut lançou atualizações de segurança emergenciais para seus softwares de gerenciamento de impressão NG e MF, corrigindo sete vulnerabilidades, algumas já exploradas em ataques contra servidores expostos à internet.",
+  "title": "PaperCut patches seven flaws exploited in zero-day attacks",
+  "title_pt": "PaperCut corrige sete falhas exploradas em ataques de zero‑day",
+  "url": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks"
+ },
+ {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "vulnerabilidade",
+  "cluster": "342f77946780c1c8",
+  "cves": [
+   "CVE-2026-81735"
+  ],
+  "excerpt": "A critical vulnerability (CVE-2026-81735) in UI-TARS, ByteDance's open-source AI agent project, is being exploited in attacks to execute commands without authentication. [...]",
+  "id": "50ff8fd4110b2937",
+  "kind": "news",
+  "lang": "en",
+  "published": "2026-12-29T19:17:32Z",
+  "source": "BleepingComputer",
+  "summary_pt": "Uma vulnerabilidade crítica (CVE‑2026‑81735) no projeto de agente de IA de código aberto UI‑TARS, da ByteDance, está sendo usada por atacantes para executar comandos sem autenticação.",
+  "title": "Hackers exploit critical RCE flaw in ByteDance AI agent",
+  "title_pt": "Hackers exploram falha crítica de RCE no agente de IA da ByteDance",
+  "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent"
+ },
+ {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
   "category": "vazamento",
   "cluster": "b90e212675a7f965",
   "cves": [],
@@ -100,6 +153,253 @@
   "title": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
   "title_pt": "Niels Provos fala sobre bcrypt, honeypots, agentes de IA e como imaginar falhas",
   "url": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong"
+ },
+ {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "vulnerabilidade",
+  "cluster": "8eb431ad7377cf75",
+  "cves": [
+   "CVE-2026-122505"
+  ],
+  "excerpt": "Updated an acknowledgement. This is an informational change only.",
+  "id": "e7e40579f72b6c5b",
+  "kind": "vendor",
+  "lang": "en",
+  "published": "2026-12-29T16:00:00Z",
+  "source": "Microsoft Security Response Center",
+  "summary_pt": "Foi divulgada a vulnerabilidade CVE‑2026‑122505 que permite execução remota de código no componente EAP‑TTLS do Windows, conforme comunicado da Microsoft.",
+  "title": "CVE-2026-122505 Windows EAP-TTLS Remote Code Execution Vulnerability",
+  "title_pt": "CVE-2026-122505 vulnerabilidade de execução remota de código no Windows EAP‑TTLS",
+  "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122505"
+ },
+ {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "vulnerabilidade",
+  "cluster": "a6ec89b06be02978",
+  "cves": [
+   "CVE-2026-122560"
+  ],
+  "excerpt": "Updated an acknowledgement. This is an informational change only.",
+  "id": "e6be2ed12664c286",
+  "kind": "vendor",
+  "lang": "en",
+  "published": "2026-12-29T16:00:00Z",
+  "source": "Microsoft Security Response Center",
+  "summary_pt": "A Microsoft informou a vulnerabilidade CVE‑2026‑122560 que possibilita elevação de privilégio no serviço Windows Host Guardian.",
+  "title": "CVE-2026-122560 Windows Host Guardian Service Elevation of Privilege Vulnerability",
+  "title_pt": "CVE-2026-122560 vulnerabilidade de elevação de privilégio no Windows Host Guardian Service",
+  "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122560"
+ },
+ {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "vulnerabilidade",
+  "cluster": "154148f51ba09747",
+  "cves": [
+   "CVE-2026-119856"
+  ],
+  "excerpt": "Updated an acknowledgement. This is an informational change only.",
+  "id": "ec901b3d145ff10d",
+  "kind": "vendor",
+  "lang": "en",
+  "published": "2026-12-29T16:00:00Z",
+  "source": "Microsoft Security Response Center",
+  "summary_pt": "A CVE‑2026‑119856 refere‑se a uma falha de divulgação de informações no subsistema Win32k do Windows, segundo a Microsoft.",
+  "title": "CVE-2026-119856 Win32k Information Disclosure Vulnerability",
+  "title_pt": "CVE-2026-119856 vulnerabilidade de divulgação de informações no Win32k",
+  "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-119856"
+ },
+ {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "vulnerabilidade",
+  "cluster": "a6ec89b06be02978",
+  "cves": [
+   "CVE-2026-119872"
+  ],
+  "excerpt": "Updated an acknowledgement. This is an informational change only.",
+  "id": "cbc5128c25624671",
+  "kind": "vendor",
+  "lang": "en",
+  "published": "2026-12-29T16:00:00Z",
+  "source": "Microsoft Security Response Center",
+  "summary_pt": "A CVE‑2026‑119872 descreve uma vulnerabilidade que permite elevação de privilégio no driver USB do Windows.",
+  "title": "CVE-2026-119872 Windows USB Driver Elevation of Privilege Vulnerability",
+  "title_pt": "CVE-2026-119872 vulnerabilidade de elevação de privilégio no driver USB do Windows",
+  "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-119872"
+ },
+ {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "vulnerabilidade",
+  "cluster": "a6ec89b06be02978",
+  "cves": [
+   "CVE-2026-69898"
+  ],
+  "excerpt": "Updated an acknowledgement. This is an informational change only.",
+  "id": "493bf561f2a688ea",
+  "kind": "vendor",
+  "lang": "en",
+  "published": "2026-12-29T16:00:00Z",
+  "source": "Microsoft Security Response Center",
+  "summary_pt": "A CVE‑2026‑69898 indica uma falha de elevação de privilégio no kernel do Windows.",
+  "title": "CVE-2026-69898 Windows Kernel Elevation of Privilege Vulnerability",
+  "title_pt": "CVE-2026-69898 vulnerabilidade de elevação de privilégio no kernel do Windows",
+  "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69898"
+ },
+ {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "vulnerabilidade",
+  "cluster": "a6ec89b06be02978",
+  "cves": [
+   "CVE-2026-83830"
+  ],
+  "excerpt": "Updated an acknowledgement. This is an informational change only.",
+  "id": "17300161a5d6e521",
+  "kind": "vendor",
+  "lang": "en",
+  "published": "2026-12-29T16:00:00Z",
+  "source": "Microsoft Security Response Center",
+  "summary_pt": "A CVE‑2026‑83830 aponta uma vulnerabilidade de elevação de privilégio no serviço COM+ Event System do Windows.",
+  "title": "CVE-2026-83830 Windows COM+ Event System Service Elevation of Privilege Vulnerability",
+  "title_pt": "CVE-2026-83830 vulnerabilidade de elevação de privilégio no serviço COM+ Event System do Windows",
+  "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-83830"
+ },
+ {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "vulnerabilidade",
+  "cluster": "a6ec89b06be02978",
+  "cves": [
+   "CVE-2026-87709"
+  ],
+  "excerpt": "Updated an acknowledgement. This is an informational change only.",
+  "id": "9d12f5143ae89ac6",
+  "kind": "vendor",
+  "lang": "en",
+  "published": "2026-12-29T16:00:00Z",
+  "source": "Microsoft Security Response Center",
+  "summary_pt": "A Microsoft divulgou uma atualização informativa reconhecendo a vulnerabilidade de manipulação no Windows Host Guardian Service.",
+  "title": "CVE-2026-87709 Windows Host Guardian Service Tampering Vulnerability",
+  "title_pt": "CVE-2026-87709 Vulnerabilidade de Manipulação no Serviço Host Guardian do Windows",
+  "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-87709"
+ },
+ {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "vulnerabilidade",
+  "cluster": "8eb431ad7377cf75",
+  "cves": [
+   "CVE-2026-69386"
+  ],
+  "excerpt": "Updated an acknowledgement. This is an informational change only.",
+  "id": "5ea96f86ab976aa5",
+  "kind": "vendor",
+  "lang": "en",
+  "published": "2026-12-29T16:00:00Z",
+  "source": "Microsoft Security Response Center",
+  "summary_pt": "Foi publicada uma nota informativa sobre a vulnerabilidade de execução remota de código no Windows Media Foundation.",
+  "title": "CVE-2026-69386 Microsoft Windows Media Foundation Remote Code Execution Vulnerability",
+  "title_pt": "CVE-2026-69386 Vulnerabilidade de Execução Remota de Código no Microsoft Windows Media Foundation",
+  "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69386"
+ },
+ {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "vulnerabilidade",
+  "cluster": "a6ec89b06be02978",
+  "cves": [
+   "CVE-2026-69617"
+  ],
+  "excerpt": "Updated an acknowledgement. This is an informational change only.",
+  "id": "4d4d0f48539c0d3d",
+  "kind": "vendor",
+  "lang": "en",
+  "published": "2026-12-29T16:00:00Z",
+  "source": "Microsoft Security Response Center",
+  "summary_pt": "A Microsoft emitiu uma atualização informativa reconhecendo a vulnerabilidade de elevação de privilégios no ReFS.",
+  "title": "CVE-2026-69617 Windows Resilient File System (ReFS) Elevation of Privilege Vulnerability",
+  "title_pt": "CVE-2026-69617 Vulnerabilidade de Elevação de Privilégios no Sistema de Arquivos Resiliente (ReFS) do Windows",
+  "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69617"
+ },
+ {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "vulnerabilidade",
+  "cluster": "25b08f86a5ef7a4b",
+  "cves": [
+   "CVE-2026-69720"
+  ],
+  "excerpt": "Updated an acknowledgement. This is an informational change only.",
+  "id": "25b08f86a5ef7a4b",
+  "kind": "vendor",
+  "lang": "en",
+  "published": "2026-12-29T16:00:00Z",
+  "source": "Microsoft Security Response Center",
+  "summary_pt": "Foi emitida uma nota informativa sobre a vulnerabilidade de elevação de privilégios no módulo de serviço MIDI do Windows.",
+  "title": "CVE-2026-69720 Windows MIDI Service Module Elevation of Privileges Vulnerability",
+  "title_pt": "CVE-2026-69720 Vulnerabilidade de Elevação de Privilégios no Módulo de Serviço MIDI do Windows",
+  "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69720"
+ },
+ {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "vulnerabilidade",
+  "cluster": "ed4c81a3afb29205",
+  "cves": [
+   "CVE-2026-62703"
+  ],
+  "excerpt": "Updated an acknowledgement. This is an informational change only.",
+  "id": "ed4c81a3afb29205",
+  "kind": "vendor",
+  "lang": "en",
+  "published": "2026-12-29T16:00:00Z",
+  "source": "Microsoft Security Response Center",
+  "summary_pt": "A Microsoft atualizou um aviso informativo acerca da vulnerabilidade de divulgação de informação na biblioteca DWM Core.",
+  "title": "CVE-2026-62703 Windows DWM Core Library Information Disclosure Vulnerability",
+  "title_pt": "CVE-2026-62703 Vulnerabilidade de Divulgação de Informação na Biblioteca Central DWM do Windows",
+  "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-62703"
+ },
+ {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "vulnerabilidade",
+  "cluster": "a6ec89b06be02978",
+  "cves": [
+   "CVE-2026-62701"
+  ],
+  "excerpt": "Updated an acknowledgement. This is an informational change only.",
+  "id": "a872d952329da4e9",
+  "kind": "vendor",
+  "lang": "en",
+  "published": "2026-12-29T16:00:00Z",
+  "source": "Microsoft Security Response Center",
+  "summary_pt": "Foi publicada uma atualização informativa reconhecendo a vulnerabilidade de elevação de privilégios no Windows Telephony Service.",
+  "title": "CVE-2026-62701 Windows Telephony Service Elevation of Privilege Vulnerability",
+  "title_pt": "CVE-2026-62701 Vulnerabilidade de Elevação de Privilégios no Serviço de Telefonia do Windows",
+  "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-62701"
+ },
+ {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "vulnerabilidade",
+  "cluster": "8eb431ad7377cf75",
+  "cves": [
+   "CVE-2018-8256"
+  ],
+  "excerpt": "Updated an acknowledgement. This is an informational change only.",
+  "id": "3a62541f8aa093a9",
+  "kind": "vendor",
+  "lang": "en",
+  "published": "2026-12-29T16:00:00Z",
+  "source": "Microsoft Security Response Center",
+  "summary_pt": "A Microsoft divulgou um aviso informativo sobre a vulnerabilidade de execução remota de código no PowerShell.",
+  "title": "CVE-2018-8256 Microsoft PowerShell Remote Code Execution Vulnerability",
+  "title_pt": "CVE-2018-8256 Vulnerabilidade de Execução Remota de Código no Microsoft PowerShell",
+  "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2018-8256"
  },
  {
   "ai_model": "groq/openai/gpt-oss-120b",
@@ -255,6 +555,28 @@
   "title": "CISA Warns of Active Attacks Exploiting SonicWall, Movable Type, and Rocket Software Flaws",
   "title_pt": "CISA alerta sobre ataques ativos que exploram falhas da SonicWall, Movable Type e Rocket Software",
   "url": "https://thehackernews.com/2026/12/cisa-warns-of-active-exploitation-of.html"
+ },
+ {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "vulnerabilidade",
+  "cluster": "f6332e48a957833f",
+  "cves": [
+   "CVE-2020-15175",
+   "CVE-2026-52728",
+   "CVE-2026-149358",
+   "CVE-2026-161211"
+  ],
+  "excerpt": "CISA has added four new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2020-15175 Teclib GLPI Files or Directories Accessible to External Parties Vulnerability CVE-2026-52728 pluginsGLPI GenericObject Improper…",
+  "id": "9a277e787e171c8d",
+  "kind": "official",
+  "lang": "en",
+  "published": "2026-12-29T12:00:00Z",
+  "source": "CISA — Cybersecurity Advisories",
+  "summary_pt": "A CISA incluiu quatro novas vulnerabilidades no seu catálogo KEV, indicando que há evidências de exploração ativa.",
+  "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
+  "title_pt": "CISA adiciona quatro vulnerabilidades conhecidas exploradas ao catálogo",
+  "url": "https://www.cisa.gov/news-events/alerts/2026/12/29/cisa-adds-four-known-exploited-vulnerabilities-catalog"
  },
  {
   "ai_model": "groq/openai/gpt-oss-120b",
@@ -1149,7 +1471,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "3d031d735efeee21",
+  "cluster": "a6ec89b06be02978",
   "cves": [
    "CVE-2026-96016"
   ],
