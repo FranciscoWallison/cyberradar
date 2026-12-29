@@ -1,0 +1,176 @@
+{
+ "title": "Caso da semana 2026-W53: CVE-2026-125615",
+ "description": "Em 2026 foi divulgada a vulnerabilidade CVE-2026-125615 que afeta as plataformas de publicação Movable Type e PowerCMS. Um atacante remoto, sem necessidade de autenticação, pode enviar uma requisição manipulada ao script mt-wizard.cgi e conseguir executar comandos arbitrários no sistema operacional do servidor, comprometendo totalmente a confidencialidade, integridade e disponibilidade dos dados. O incidente demonstra a importância de aplicar patches rapidamente, limitar a superfície de ataque por meio de firewalls e WAFs, e monitorar logs em busca de padrões suspeitos.",
+ "license": "CC BY 4.0 (conteúdo próprio do projeto)",
+ "generated": {
+  "by": "groq/openai/gpt-oss-120b",
+  "promptVersion": "learn-2026-11-a",
+  "at": "2026-12-29T20:28:19Z",
+  "cve": "CVE-2026-125615"
+ },
+ "note": "RASCUNHO gerado por IA. Revise cada item, corrija o que for preciso e mude status para 'published'.",
+ "items": [
+  {
+   "id": "caso-2026-W53-01",
+   "type": "multiple_choice",
+   "prompt": "Qual tipo de vulnerabilidade está descrita na CVE-2026-125615?",
+   "explanation": "A descrição oficial indica que a falha permite injeção de comandos ao sistema operacional, classificada como CWE‑78. As demais opções não correspondem ao comportamento relatado.",
+   "difficulty": 2,
+   "objectives": [
+    {
+     "exam": "NUCLEO",
+     "code": "Tipo de vulnerabilidade"
+    }
+   ],
+   "related": {
+    "cve": [
+     "CVE-2026-125615"
+    ]
+   },
+   "sources": [
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-125615"
+   ],
+   "origin": "ai_draft_human_reviewed",
+   "status": "in_review",
+   "options": [
+    "Injeção de comandos OS (CWE-78)",
+    "Cross‑Site Scripting (XSS)",
+    "Deserialização insegura",
+    "Quebra de autenticação"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "caso-2026-W53-02",
+   "type": "multiple_choice",
+   "prompt": "Qual das seguintes medidas NÃO está listada nas recomendações oficiais para mitigar a vulnerabilidade?",
+   "explanation": "Desativar TLS aumentaria o risco, não sendo uma recomendação. As outras três ações são explicitamente citadas nas recomendações.",
+   "difficulty": 2,
+   "objectives": [
+    {
+     "exam": "NUCLEO",
+     "code": "Mitigação"
+    }
+   ],
+   "related": {
+    "cve": [
+     "CVE-2026-125615"
+    ]
+   },
+   "sources": [
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-125615"
+   ],
+   "origin": "ai_draft_human_reviewed",
+   "status": "in_review",
+   "options": [
+    "Aplicar patches oficiais",
+    "Desativar TLS no servidor web",
+    "Restringir acesso ao endpoint via firewall",
+    "Implementar regras de WAF para bloquear parâmetros suspeitos"
+   ],
+   "answer": 1
+  },
+  {
+   "id": "caso-2026-W53-03",
+   "type": "multiple_choice",
+   "prompt": "Qual impacto potencial a execução arbitrária de comandos pode ter em um servidor comprometido?",
+   "explanation": "Com execução de comandos arbitrários, o atacante pode ler, modificar ou excluir dados e interromper serviços, afetando CIA. As demais opções subestimam o risco.",
+   "difficulty": 2,
+   "objectives": [
+    {
+     "exam": "NUCLEO",
+     "code": "Impacto"
+    }
+   ],
+   "related": {
+    "cve": [
+     "CVE-2026-125615"
+    ]
+   },
+   "sources": [
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-125615"
+   ],
+   "origin": "ai_draft_human_reviewed",
+   "status": "in_review",
+   "options": [
+    "Perda total de confidencialidade, integridade e disponibilidade",
+    "Apenas aumento de latência da aplicação",
+    "Bloqueio temporário de usuários legítimos",
+    "Nenhum impacto, pois o comando é limitado ao script"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "caso-2026-W53-04",
+   "type": "flashcard",
+   "prompt": "Qual CWE está associado à vulnerabilidade CVE-2026-125615?",
+   "explanation": "CWE‑78 corresponde a \"OS Command Injection\", exatamente o que a vulnerabilidade descreve.",
+   "difficulty": 1,
+   "objectives": [
+    {
+     "exam": "NUCLEO",
+     "code": "Classificação CWE"
+    }
+   ],
+   "related": {
+    "cve": [
+     "CVE-2026-125615"
+    ]
+   },
+   "sources": [
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-125615"
+   ],
+   "origin": "ai_draft_human_reviewed",
+   "status": "in_review",
+   "answer": "CWE-78"
+  },
+  {
+   "id": "caso-2026-W53-05",
+   "type": "flashcard",
+   "prompt": "Qual componente específico do Movable Type/PowerCMS é explorado para a injeção de comandos?",
+   "explanation": "A vulnerabilidade ocorre quando o atacante envia uma requisição manipulada ao script mt-wizard.cgi, permitindo a execução de comandos.",
+   "difficulty": 1,
+   "objectives": [
+    {
+     "exam": "NUCLEO",
+     "code": "Ponto de exploração"
+    }
+   ],
+   "related": {
+    "cve": [
+     "CVE-2026-125615"
+    ]
+   },
+   "sources": [
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-125615"
+   ],
+   "origin": "ai_draft_human_reviewed",
+   "status": "in_review",
+   "answer": "mt-wizard.cgi"
+  },
+  {
+   "id": "caso-2026-W53-06",
+   "type": "flashcard",
+   "prompt": "Qual prática de monitoramento ajuda a detectar tentativas de exploração da CVE-2026-125615?",
+   "explanation": "A recomendação inclui monitorar logs de acesso web para identificar padrões anômalos ao endpoint vulnerável.",
+   "difficulty": 1,
+   "objectives": [
+    {
+     "exam": "NUCLEO",
+     "code": "Detecção"
+    }
+   ],
+   "related": {
+    "cve": [
+     "CVE-2026-125615"
+    ]
+   },
+   "sources": [
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-125615"
+   ],
+   "origin": "ai_draft_human_reviewed",
+   "status": "in_review",
+   "answer": "Analisar logs de acesso web em busca de solicitações ao mt-wizard.cgi"
+  }
+ ]
+}
