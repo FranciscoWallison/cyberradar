@@ -2,8 +2,195 @@
  {
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
+  "category": "vazamento",
+  "cluster": "81b408cf79fd5db4",
+  "cves": [],
+  "excerpt": "The Apache Software Foundation (ASF) disclosed a security breach after attackers gained access to internal systems and backups in an early December incident. [...]",
+  "id": "81b408cf79fd5db4",
+  "kind": "news",
+  "lang": "en",
+  "published": "2026-12-30T13:58:29Z",
+  "source": "BleepingComputer",
+  "summary_pt": "A Apache Software Foundation confirmou que invasores obtiveram acesso a sistemas internos e backups, levando a empresa a redefinir todas as credenciais.",
+  "title": "Apache Software Foundation discloses breach, resets credentials",
+  "title_pt": "Apache Software Foundation divulga violação, redefine credenciais",
+  "url": "https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials"
+ },
+ {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "outro",
+  "cluster": "06a675359c55cefd",
+  "cves": [],
+  "excerpt": "Attackers don't always need to steal passwords to compromise corporate accounts. Join BleepingComputer and Nord Security for a live webinar exploring browser-based attacks and the security blind spots they expose. [...]",
+  "id": "06a675359c55cefd",
+  "kind": "news",
+  "lang": "en",
+  "published": "2026-12-30T13:10:18Z",
+  "source": "BleepingComputer",
+  "summary_pt": "Especialistas da BleepingComputer e Nord Security discutirão, em webinar ao vivo, como ataques baseados em navegadores podem comprometer contas corporativas mesmo sem o roubo de senhas.",
+  "title": "Webinar: Why protecting passwords is no longer enough",
+  "title_pt": "Webinar: Por que proteger senhas não é mais suficiente",
+  "url": "https://www.bleepingcomputer.com/news/security/webinar-why-protecting-passwords-is-no-longer-enough"
+ },
+ {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "f6332e48a957833f",
+  "cluster": "1ce9c63233bb0eba",
+  "cves": [],
+  "excerpt": "A 26-year-old local privilege escalation flaw in the GNU C Library (glibc) allows unprivileged local attackers to gain root on default installations of major Linux distributions. [...]",
+  "id": "1ce9c63233bb0eba",
+  "kind": "news",
+  "lang": "en",
+  "published": "2026-12-30T12:51:52Z",
+  "source": "BleepingComputer",
+  "summary_pt": "Uma vulnerabilidade de escalonamento de privilégios local, presente há 26 anos na biblioteca GNU C (glibc), permite que usuários não privilegiados obtenham acesso root em instalações padrão das principais distribuições Linux.",
+  "title": "26-year-old Linux glibc flaw gives hackers root on most distros",
+  "title_pt": "Falha de 26 anos no glibc do Linux dá root a hackers na maioria das distribuições",
+  "url": "https://www.bleepingcomputer.com/news/linux/26-year-old-linux-glibc-flaw-gives-hackers-root-on-most-distros"
+ },
+ {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "malware",
+  "cluster": "ffd98c4b9480cf0b",
+  "cves": [],
+  "excerpt": "Cybersecurity researchers have disclosed a new macOS information stealer named RPG Stealer that masquerades as a Google Chrome updater and can harvest a wide range of data from compromised Macs. According to Jamf Threat Labs, the malware can steal browser passwords,…",
+  "id": "ffd98c4b9480cf0b",
+  "kind": "news",
+  "lang": "en",
+  "published": "2026-12-30T11:42:48Z",
+  "source": "The Hacker News",
+  "summary_pt": "Pesquisadores identificaram o RPG Stealer, um novo malware para macOS que se apresenta como atualização do Google Chrome e consegue roubar senhas de navegadores e sequestrar sessões.",
+  "title": "New macOS RPG Stealer Poses as Chrome Update to Steal Passwords and Hijack Browser Sessions",
+  "title_pt": "Novo stealer macOS RPG se disfarça como atualização do Chrome para roubar senhas e sequestrar sessões do navegador",
+  "url": "https://thehackernews.com/2026/12/new-macos-rpg-stealer-poses-as-chrome.html"
+ },
+ {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "vazamento",
+  "cluster": "17ad2f1bdbf6c18a",
+  "cves": [],
+  "excerpt": "Coinbase, one of the world's largest cryptocurrency exchanges, says that attackers behind a crypto theft incident on Christmas Day didn't steal any customer funds. [...]",
+  "id": "17ad2f1bdbf6c18a",
+  "kind": "news",
+  "lang": "en",
+  "published": "2026-12-30T09:16:32Z",
+  "source": "BleepingComputer",
+  "summary_pt": "A exchange de criptomoedas Coinbase informou que, apesar de um incidente de hacking ocorrido no Natal, nenhum fundo de cliente foi subtraído.",
+  "title": "Coinbase says Christmas Day hack didn't affect customer funds",
+  "title_pt": "Coinbase afirma que ataque no dia de Natal não afetou fundos dos clientes",
+  "url": "https://www.bleepingcomputer.com/news/security/coinbase-says-december-crypto-theft-didnt-affect-customers"
+ },
+ {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "vazamento",
+  "cluster": "dbf7f4c714a32de1",
+  "cves": [],
+  "excerpt": "Contact information, Social Security numbers, and health insurance details were stolen in three separate incidents. The post Oscar Health Data Breaches Impact 8.1 Million People appeared first on SecurityWeek .",
+  "id": "5e6124fca3158a37",
+  "kind": "news",
+  "lang": "en",
+  "published": "2026-12-30T09:06:43Z",
+  "source": "SecurityWeek",
+  "summary_pt": "Três incidentes de vazamento na Oscar Health expuseram informações pessoais, números de Seguro Social e dados de seguros de saúde de aproximadamente 8,1 milhões de indivíduos.",
+  "title": "Oscar Health Data Breaches Impact 8.1 Million People",
+  "title_pt": "Vazamento de dados da Oscar Health afeta 8,1 milhões de pessoas",
+  "url": "https://www.securityweek.com/oscar-health-data-breach-impacts-8-1-million-people"
+ },
+ {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "politica-regulacao",
+  "cluster": "8aff1c05ac3c7598",
+  "cves": [],
+  "excerpt": "Four December cyberattacks, two of them believed to be AI-assisted, disrupted state services and exposed personal information. The post Wyoming Becomes Fourth State to Declare Cyber Emergency in December appeared first on SecurityWeek .",
+  "id": "8aff1c05ac3c7598",
+  "kind": "news",
+  "lang": "en",
+  "published": "2026-12-30T09:03:21Z",
+  "source": "SecurityWeek",
+  "summary_pt": "O estado de Wyoming declarou emergência cibernética após quatro ataques em dezembro, incluindo dois supostamente assistidos por IA, que interromperam serviços públicos e expuseram dados pessoais.",
+  "title": "Wyoming Becomes Fourth State to Declare Cyber Emergency in December",
+  "title_pt": "Wyoming se torna o quarto estado a declarar emergência cibernética em dezembro",
+  "url": "https://www.securityweek.com/wyoming-becomes-fourth-state-to-declare-cyber-emergency-in-december"
+ },
+ {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "vulnerabilidade",
+  "cluster": "342f77946780c1c8",
+  "cves": [],
+  "excerpt": "The max-severity flaw was fixed in UI-TARS source code, but the patch was never pushed to NPM. The post Critical ByteDance AI Agent Vulnerability Exploited in Attacks appeared first on SecurityWeek .",
+  "id": "0a02926d14723ee2",
+  "kind": "news",
+  "lang": "en",
+  "published": "2026-12-30T08:22:42Z",
+  "source": "SecurityWeek",
+  "summary_pt": "Uma falha de alta gravidade no agente de IA da ByteDance, presente no código UI‑TARS, foi explorada em ataques, embora a correção ainda não tenha sido publicada no repositório NPM.",
+  "title": "Critical ByteDance AI Agent Vulnerability Exploited in Attacks",
+  "title_pt": "Vulnerabilidade crítica no agente de IA da ByteDance explorada em ataques",
+  "url": "https://www.securityweek.com/critical-bytedance-ai-agent-vulnerability-exploited-in-attacks"
+ },
+ {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "vulnerabilidade",
+  "cluster": "de7af41a0586752a",
+  "cves": [],
+  "excerpt": "A 12-year-old Linux kernel security flaw (dubbed BunkerBuster) can let remote attackers bypass host-based IPv6 firewall rules and reach internal or restricted network services like SSH, even when the firewall explicitly blocks external access. [...]",
+  "id": "dfe1a84a66537888",
+  "kind": "news",
+  "lang": "en",
+  "published": "2026-12-30T08:14:11Z",
+  "source": "BleepingComputer",
+  "summary_pt": "Uma vulnerabilidade de 12 anos no kernel Linux, chamada BunkerBuster, pode ser explorada para ignorar regras de firewall IPv6 e acessar serviços internos como SSH mesmo quando o acesso externo está bloqueado.",
+  "title": "New BunkerBuster Linux kernel flaw lets attackers bypass firewalls",
+  "title_pt": "Nova falha BunkerBuster no kernel Linux permite que atacantes contornem firewalls",
+  "url": "https://www.bleepingcomputer.com/news/security/new-bunkerbuster-linux-kernel-flaw-lets-attackers-bypass-firewalls"
+ },
+ {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "malware",
+  "cluster": "66b76588d56088e3",
+  "cves": [],
+  "excerpt": "An active campaign has been observed using stolen images of well-known logos to conceal the command-and-control (C2) servers of a data stealer that has infected thousands of iPhones across more than 90 countries and territories in late December 2026. The stealer, dubbed P7, is…",
+  "id": "66b76588d56088e3",
+  "kind": "news",
+  "lang": "en",
+  "published": "2026-12-30T07:57:59Z",
+  "source": "The Hacker News",
+  "summary_pt": "Uma campanha ativa usa imagens de logotipos de marcas roubadas para esconder endereços de comando e controle de um ladrão de dados chamado P7, infectando milhares de iPhones em mais de 90 países.",
+  "title": "Thousands of iPhones Infected With Malware That Reads C2 Addresses Hidden in Brand Logos",
+  "title_pt": "Milhares de iPhones infectados por malware que lê endereços C2 ocultos em logotipos de marcas",
+  "url": "https://thehackernews.com/2026/12/thousands-of-iphones-infected-with.html"
+ },
+ {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "vazamento",
+  "cluster": "dbf7f4c714a32de1",
+  "cves": [],
+  "excerpt": "ezTaxReturn provides online services for preparing and filing federal and state tax returns. The post ezTaxReturn Data Breach Impacts 2.6 Million People appeared first on SecurityWeek .",
+  "id": "9563a1f9067f5582",
+  "kind": "news",
+  "lang": "en",
+  "published": "2026-12-30T07:23:20Z",
+  "source": "SecurityWeek",
+  "summary_pt": "O serviço online ezTaxReturn sofreu um vazamento que expôs informações pessoais de cerca de 2,6 milhões de usuários.",
+  "title": "ezTaxReturn Data Breach Impacts 2.6 Million People",
+  "title_pt": "Vazamento de dados da ezTaxReturn afeta 2,6 milhões de pessoas",
+  "url": "https://www.securityweek.com/eztaxreturn-data-breach-impacts-2-6-million-people"
+ },
+ {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "vulnerabilidade",
+  "cluster": "00298a31d02f46a7",
   "cves": [
    "CVE-2020-15175"
   ],
@@ -596,7 +783,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "f6332e48a957833f",
+  "cluster": "00298a31d02f46a7",
   "cves": [
    "CVE-2020-15175",
    "CVE-2026-52728",
@@ -1700,7 +1887,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "f6332e48a957833f",
+  "cluster": "00298a31d02f46a7",
   "cves": [
    "CVE-2026-139968",
    "CVE-2026-152654",
@@ -2475,7 +2662,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "f6332e48a957833f",
+  "cluster": "00298a31d02f46a7",
   "cves": [
    "CVE-2026-156441"
   ],
@@ -2770,7 +2957,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "f6332e48a957833f",
+  "cluster": "00298a31d02f46a7",
   "cves": [
    "CVE-2026-125615",
    "CVE-2026-144980",
@@ -2894,7 +3081,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "patch",
-  "cluster": "ae296b3534318fac",
+  "cluster": "ba9bff641160d184",
   "cves": [],
   "excerpt": "The sandbox escape could allow remote, unauthenticated attackers to execute arbitrary code on affected instances. The post CISA Calls for Urgent Patching of ServiceNow Flaw Exploited as Zero-Day appeared first on SecurityWeek .",
   "id": "ba9bff641160d184",
@@ -3511,7 +3698,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "f6332e48a957833f",
+  "cluster": "00298a31d02f46a7",
   "cves": [
    "CVE-2026-138442",
    "CVE-2026-145459"
@@ -4047,7 +4234,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "f6332e48a957833f",
+  "cluster": "00298a31d02f46a7",
   "cves": [
    "CVE-2026-145459"
   ],
@@ -4066,7 +4253,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "f6332e48a957833f",
+  "cluster": "00298a31d02f46a7",
   "cves": [
    "CVE-2026-145459"
   ],
@@ -4901,7 +5088,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "f6332e48a957833f",
+  "cluster": "00298a31d02f46a7",
   "cves": [
    "CVE-2026-146888"
   ],
@@ -5609,7 +5796,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "f6332e48a957833f",
+  "cluster": "00298a31d02f46a7",
   "cves": [
    "CVE-2026-146857",
    "CVE-2026-146859",
@@ -5722,7 +5909,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "f6332e48a957833f",
+  "cluster": "00298a31d02f46a7",
   "cves": [
    "CVE-2026-154269"
   ],
@@ -5775,7 +5962,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "f6332e48a957833f",
+  "cluster": "00298a31d02f46a7",
   "cves": [
    "CVE-2026-151754"
   ],
@@ -5811,7 +5998,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "f6332e48a957833f",
+  "cluster": "00298a31d02f46a7",
   "cves": [
    "CVE-2026-133146"
   ],
@@ -5881,7 +6068,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "f6332e48a957833f",
+  "cluster": "00298a31d02f46a7",
   "cves": [
    "CVE-2026-138442"
   ],
@@ -5900,7 +6087,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "f6332e48a957833f",
+  "cluster": "00298a31d02f46a7",
   "cves": [
    "CVE-2026-152654"
   ],
@@ -6425,7 +6612,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "f6332e48a957833f",
+  "cluster": "e07af92c89139f2d",
   "cves": [],
   "excerpt": "Attackers are now exploiting a maximum-severity SAP NetWeaver vulnerability that lets them bypass authentication and impersonate other users. [...]",
   "id": "e07af92c89139f2d",
@@ -6712,7 +6899,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "f6332e48a957833f",
+  "cluster": "00298a31d02f46a7",
   "cves": [
    "CVE-2026-133146",
    "CVE-2026-151754",
@@ -6814,7 +7001,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "f6332e48a957833f",
+  "cluster": "6297f2e702615d4c",
   "cves": [
    "CVE-2026-145705"
   ],
@@ -6884,7 +7071,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "f6332e48a957833f",
+  "cluster": "18a8f2f67d7b8ddc",
   "cves": [
    "CVE-2026-131524"
   ],
@@ -7022,7 +7209,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "f6332e48a957833f",
+  "cluster": "3f6148b68b3bf0a6",
   "cves": [
    "CVE-2026-142383"
   ],
@@ -7162,7 +7349,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "f6332e48a957833f",
+  "cluster": "18a8f2f67d7b8ddc",
   "cves": [
    "CVE-2026-131524"
   ],
@@ -7181,7 +7368,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "c4289faf79d08915",
+  "cluster": "180b05c26334947e",
   "cves": [],
   "excerpt": "A critical pre-authentication remote code execution (RCE) vulnerability hidden for 24 years in Oracle Database's default configuration could allow attackers to execute commands with system privileges. [...]",
   "id": "180b05c26334947e",
@@ -7323,7 +7510,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "cc99bdc33a0989be",
+  "cluster": "3940484c32f59d8c",
   "cves": [],
   "excerpt": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) is warning that attackers are exploiting two critical vulnerabilities in VMware vCenter Server and ONLYOFFICE Workspace to gain unauthenticated access and execute arbitrary commands. [...]",
   "id": "3940484c32f59d8c",
