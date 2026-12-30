@@ -1,0 +1,193 @@
+{
+ "affected": [],
+ "aliases": [],
+ "cvss": [
+  {
+   "assigner": "GitHub (GHSA)",
+   "baseScore": 8.1,
+   "severity": null,
+   "type": "Secondary",
+   "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
+   "version": "3.1"
+  }
+ ],
+ "cwe": [
+  "CWE-787"
+ ],
+ "description_official": "## Executive summary\n\nA buffer overflow vulnerability exists in the Brotli decompression library used by .NET. This vulnerability may allow an unauthenticated attacker to read or corrupt process memory. This could lead to information disclosure, denial of service, or elevation of privilege.\n\nASP.NET Core and HttpClient do not automatically decompress Brotli data in their default configurations. Applications are exposed when they enable Brotli decompression or explicitly use Brotli decompression APIs to process attacker-controlled data, as described below. .NET Framework is not affected.\n\n## Announcement\n\nAnnouncement for this issue can be found at https://github.com/dotnet/announcements/issues/494\n\n## CVSS Details\n\n- **Version:** 3.1\n- **Severity:** High\n- **Score:** 8.1\n- **Vector:** `CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C`\n- **Weakness:** CWE-787 (Out-of-bounds Write)\n\n## Affected Platforms\n\n- **Platforms:** All\n- **Architectures:** All\n\n## Mitigations\n\nASP.NET Core request decompression and HttpClient automatic response decompression are not enabled by default. An application is not exposed merely because an affected .NET package is installed. Exposure requires the application to decompress attacker-controlled Brotli data through one of these paths:\n\n- Enable ASP.NET Core [automatic request decompression](https://learn.microsoft.com/aspnet/core/fundamentals/middleware/request-decompression) with Brotli (`br`) support.\n- Enable HttpClient automatic response decompression by configuring [HttpClientHandler.AutomaticDecompression](https://learn.microsoft.com/dotnet/api/system.net.http.httpclienthandler.automaticdecompression) or [SocketsHttpHandler.AutomaticDecompression](https://learn.microsoft.com/dotnet/api/system.net.http.socketshttphandler.automaticdecompression) to include [DecompressionMethods.Brotli](https://learn.microsoft.com/dotnet/api/system.net.decompressionmethods) or `DecompressionMethods.All`.\n- Explicitly use Brotli decompression APIs in `System.IO.Compression`, such as `BrotliStream` or `BrotliDecoder`.\n\nUntil the update can be deployed, avoid decompressing attacker-controlled Brotli data.\n\nThe following examples show how to disable Brotli decompression if you are already using it.\n\n> **Warning: Do not use these code snippets if you are not already using decompression.** Do not introduce a call to `AddRequestDecompression` if your application does not already call it. Similarly, do not introduce an `AutomaticDecompression` property assignment if your application does not already set that property. Modify only your existing decompression configuration. Enabling automatic decompression can introduce denial-of-service risks even when Brotli is excluded.\n\nIf you are already using Brotli request decompression in ASP.NET Core, exclude it by removing the `br` entry from your existing decompression configuration. This retains the default gzip and deflate providers:\n\n```csharp\nbuilder.Services.AddRequestDecompression(options =>\n{\n    options.DecompressionProviders.Remove(\"br\");\n});\n```\n\nIf your application already enables HttpClient automatic response decompression, disable Brotli by updating the flags on your existing handler so they do not include `DecompressionMethods.Brotli`:\n\n```csharp\nvar handler = new HttpClientHandler\n{\n    AutomaticDecompression = DecompressionMethods.GZip | DecompressionMethods.Deflate\n};\n\nvar httpClient = new HttpClient(handler);\n```\n\nApplications that directly use Brotli decompression APIs must stop passing untrusted Brotli data to those APIs until updated. Ensure that other application code does not continue to decompress the same untrusted Brotli data. These changes can affect normal request and response handling and should be tested before deployment. Installing the security update remains the recommended fix.\n\n## <a name=\"affected-packages\"></a>Affected Packages\n\nThe vulnerability affects .NET applications using an affected Brotli decoder in the runtime or NativeAOT ",
+ "exploitation": {
+  "publicExploit": false
+ },
+ "ghsa_severity": "HIGH",
+ "id": "GHSA-p3jp-9v83-76w9",
+ "lastModified": "2026-12-29T23:38:11Z",
+ "packages": [
+  {
+   "ecosystem": "nuget",
+   "name": "Microsoft.DotNet.ILCompiler",
+   "patched": "8.0.33",
+   "vulnerable": ">= 8.0.0, < 8.0.33"
+  },
+  {
+   "ecosystem": "nuget",
+   "name": "Microsoft.NETCore.App.Runtime.NativeAOT.ios-arm64",
+   "patched": "8.0.33",
+   "vulnerable": ">= 8.0.0, < 8.0.33"
+  },
+  {
+   "ecosystem": "nuget",
+   "name": "Microsoft.NETCore.App.Runtime.NativeAOT.iossimulator-arm64",
+   "patched": "8.0.33",
+   "vulnerable": ">= 8.0.0, < 8.0.33"
+  },
+  {
+   "ecosystem": "nuget",
+   "name": "Microsoft.NETCore.App.Runtime.NativeAOT.iossimulator-x64",
+   "patched": "8.0.33",
+   "vulnerable": ">= 8.0.0, < 8.0.33"
+  },
+  {
+   "ecosystem": "nuget",
+   "name": "Microsoft.NETCore.App.Runtime.NativeAOT.linux-bionic-arm64",
+   "patched": "8.0.33",
+   "vulnerable": ">= 8.0.0, < 8.0.33"
+  },
+  {
+   "ecosystem": "nuget",
+   "name": "Microsoft.NETCore.App.Runtime.NativeAOT.linux-bionic-x64",
+   "patched": "8.0.33",
+   "vulnerable": ">= 8.0.0, < 8.0.33"
+  },
+  {
+   "ecosystem": "nuget",
+   "name": "Microsoft.NETCore.App.Runtime.NativeAOT.maccatalyst-arm64",
+   "patched": "8.0.33",
+   "vulnerable": ">= 8.0.0, < 8.0.33"
+  },
+  {
+   "ecosystem": "nuget",
+   "name": "Microsoft.NETCore.App.Runtime.NativeAOT.maccatalyst-x64",
+   "patched": "8.0.33",
+   "vulnerable": ">= 8.0.0, < 8.0.33"
+  },
+  {
+   "ecosystem": "nuget",
+   "name": "Microsoft.NETCore.App.Runtime.NativeAOT.osx-arm64",
+   "patched": "8.0.33",
+   "vulnerable": ">= 8.0.0, < 8.0.33"
+  },
+  {
+   "ecosystem": "nuget",
+   "name": "Microsoft.NETCore.App.Runtime.NativeAOT.osx-x64",
+   "patched": "8.0.33",
+   "vulnerable": ">= 8.0.0, < 8.0.33"
+  },
+  {
+   "ecosystem": "nuget",
+   "name": "Microsoft.NETCore.App.Runtime.NativeAOT.tvos-arm64",
+   "patched": "8.0.33",
+   "vulnerable": ">= 8.0.0, < 8.0.33"
+  },
+  {
+   "ecosystem": "nuget",
+   "name": "Microsoft.NETCore.App.Runtime.NativeAOT.tvossimulator-arm64",
+   "patched": "8.0.33",
+   "vulnerable": ">= 8.0.0, < 8.0.33"
+  },
+  {
+   "ecosystem": "nuget",
+   "name": "Microsoft.NETCore.App.Runtime.NativeAOT.tvossimulator-x64",
+   "patched": "8.0.33",
+   "vulnerable": ">= 8.0.0, < 8.0.33"
+  },
+  {
+   "ecosystem": "nuget",
+   "name": "Microsoft.NETCore.App.Runtime.Mono.LLVM.linux-arm64",
+   "patched": "8.0.33",
+   "vulnerable": ">= 8.0.0, < 8.0.33"
+  },
+  {
+   "ecosystem": "nuget",
+   "name": "Microsoft.NETCore.App.Runtime.Mono.LLVM.linux-x64",
+   "patched": "8.0.33",
+   "vulnerable": ">= 8.0.0, < 8.0.33"
+  },
+  {
+   "ecosystem": "nuget",
+   "name": "Microsoft.NETCore.App.Runtime.Mono.LLVM.osx-x64",
+   "patched": "8.0.33",
+   "vulnerable": ">= 8.0.0, < 8.0.33"
+  },
+  {
+   "ecosystem": "nuget",
+   "name": "Microsoft.NETCore.App.Runtime.Mono.android-arm",
+   "patched": "8.0.33",
+   "vulnerable": ">= 8.0.0, < 8.0.33"
+  },
+  {
+   "ecosystem": "nuget",
+   "name": "Microsoft.NETCore.App.Runtime.Mono.android-arm64",
+   "patched": "8.0.33",
+   "vulnerable": ">= 8.0.0, < 8.0.33"
+  },
+  {
+   "ecosystem": "nuget",
+   "name": "Microsoft.NETCore.App.Runtime.Mono.android-x64",
+   "patched": "8.0.33",
+   "vulnerable": ">= 8.0.0, < 8.0.33"
+  },
+  {
+   "ecosystem": "nuget",
+   "name": "Microsoft.NETCore.App.Runtime.Mono.android-x86",
+   "patched": "8.0.33",
+   "vulnerable": ">= 8.0.0, < 8.0.33"
+  }
+ ],
+ "published": "2026-11-03T17:33:48Z",
+ "references": [
+  {
+   "kind": "analysis",
+   "tags": [],
+   "url": "https://github.com/dotnet/runtime/security/advisories/GHSA-p3jp-9v83-76w9"
+  },
+  {
+   "kind": "analysis",
+   "tags": [],
+   "url": "https://github.com/dotnet/announcements/issues/494"
+  },
+  {
+   "kind": "analysis",
+   "tags": [],
+   "url": "https://github.com/dotnet/runtime/issues/136446"
+  },
+  {
+   "kind": "analysis",
+   "tags": [],
+   "url": "https://github.com/dotnet/runtime/pull/136471"
+  },
+  {
+   "kind": "analysis",
+   "tags": [],
+   "url": "https://github.com/dotnet/runtime/commit/f3d8b2f230bc7c9899df6eef2d41e2748107cffa"
+  },
+  {
+   "kind": "analysis",
+   "tags": [],
+   "url": "https://nvd.nist.gov/vuln/detail/cve-2026-111497"
+  },
+  {
+   "kind": "analysis",
+   "tags": [],
+   "url": "https://github.com/advisories/GHSA-p3jp-9v83-76w9"
+  }
+ ],
+ "sources": [
+  {
+   "kind": "official",
+   "license": "CC-BY-4.0",
+   "name": "GitHub Advisory Database",
+   "url": "https://github.com/advisories/GHSA-p3jp-9v83-76w9"
+  }
+ ],
+ "title": "Microsoft Security Advisory CVE-2026-111497 - .NET Brotli Decoder Out-of-bounds Write Vulnerability"
+}
