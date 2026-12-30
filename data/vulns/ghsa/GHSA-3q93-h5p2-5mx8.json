@@ -1,0 +1,64 @@
+{
+ "affected": [],
+ "aliases": [],
+ "cvss": [
+  {
+   "assigner": "GitHub (GHSA)",
+   "baseScore": 9.8,
+   "severity": null,
+   "type": "Secondary",
+   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+   "version": "3.1"
+  }
+ ],
+ "cwe": [
+  "CWE-94"
+ ],
+ "description_official": "### Duplicate Advisory\nThis advisory has been withdrawn because it is a duplicate of GHSA-fj2p-qj2f-74v5. This link is maintained to preserve external references.\n\n### Original Description\nGrav 2.0.4 (fixed in 2.0.7) contains a remote code execution vulnerability in Blueprint::dynamicData() (system/src/Grav/Common/Data/Blueprint.php), which passes a Class::method callable string and its arguments directly to call_user_func_array() without any allowlist. Because the form plugin routes page frontmatter through this path, an authenticated account with the admin.pages (or api.pages.write) permission can plant a malicious callable directive in a page. The command then executes as the web-server user whenever anyone — including an unauthenticated visitor — accesses the page.",
+ "exploitation": {
+  "publicExploit": false
+ },
+ "ghsa_severity": "CRITICAL",
+ "id": "GHSA-3q93-h5p2-5mx8",
+ "lastModified": "2026-12-30T19:57:19Z",
+ "packages": [
+  {
+   "ecosystem": "composer",
+   "name": "getgrav/grav",
+   "patched": "2.0.7",
+   "vulnerable": "< 2.0.7"
+  }
+ ],
+ "published": "2026-07-21T12:33:37Z",
+ "references": [
+  {
+   "kind": "analysis",
+   "tags": [],
+   "url": "https://github.com/getgrav/grav/security/advisories/GHSA-fj2p-qj2f-74v5"
+  },
+  {
+   "kind": "analysis",
+   "tags": [],
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-65008"
+  },
+  {
+   "kind": "analysis",
+   "tags": [],
+   "url": "https://www.vulncheck.com/advisories/grav-before-remote-code-execution-via-blueprint-dynamicdata"
+  },
+  {
+   "kind": "analysis",
+   "tags": [],
+   "url": "https://github.com/advisories/GHSA-3q93-h5p2-5mx8"
+  }
+ ],
+ "sources": [
+  {
+   "kind": "official",
+   "license": "CC-BY-4.0",
+   "name": "GitHub Advisory Database",
+   "url": "https://github.com/advisories/GHSA-3q93-h5p2-5mx8"
+  }
+ ],
+ "title": "Duplicate Advisory: Grav: Remote code execution via unrestricted callable in Blueprint::dynamicData()"
+}

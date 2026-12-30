@@ -1,0 +1,74 @@
+{
+ "affected": [],
+ "aliases": [],
+ "cvss": [
+  {
+   "assigner": "GitHub (GHSA)",
+   "baseScore": 7.5,
+   "severity": null,
+   "type": "Secondary",
+   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+   "version": "3.1"
+  }
+ ],
+ "cwe": [
+  "CWE-330"
+ ],
+ "description_official": "### Duplicate Advisory\nThis advisory has been withdrawn because it is a duplicate of GHSA-j2f9-w8wh-9ww4. This link is maintained to preserve external references.\n\n### Original Description\nrandomUUID in Scala.js before 1.10.0 generates predictable values.",
+ "exploitation": {
+  "publicExploit": false
+ },
+ "ghsa_severity": "HIGH",
+ "id": "GHSA-9hg7-4gq8-ppp9",
+ "lastModified": "2026-12-30T19:44:58Z",
+ "packages": [
+  {
+   "ecosystem": "maven",
+   "name": "org.scala-js:scalajs-library_2.13",
+   "patched": "1.10.0",
+   "vulnerable": "< 1.10.0"
+  }
+ ],
+ "published": "2022-04-03T00:00:57Z",
+ "references": [
+  {
+   "kind": "analysis",
+   "tags": [],
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-28355"
+  },
+  {
+   "kind": "analysis",
+   "tags": [],
+   "url": "https://github.com/scala-js/scala-js/issues/4657"
+  },
+  {
+   "kind": "analysis",
+   "tags": [],
+   "url": "https://github.com/scala-js/scala-js/releases"
+  },
+  {
+   "kind": "analysis",
+   "tags": [],
+   "url": "https://github.com/scala-js/scala-js/security/advisories/GHSA-j2f9-w8wh-9ww4"
+  },
+  {
+   "kind": "analysis",
+   "tags": [],
+   "url": "https://www.scala-js.org/news/2022/04/04/announcing-scalajs-1.10.0"
+  },
+  {
+   "kind": "analysis",
+   "tags": [],
+   "url": "https://github.com/advisories/GHSA-9hg7-4gq8-ppp9"
+  }
+ ],
+ "sources": [
+  {
+   "kind": "official",
+   "license": "CC-BY-4.0",
+   "name": "GitHub Advisory Database",
+   "url": "https://github.com/advisories/GHSA-9hg7-4gq8-ppp9"
+  }
+ ],
+ "title": "Duplicate Advisory: java.util.UUID.randomUUID() uses an insecure PRNG"
+}
