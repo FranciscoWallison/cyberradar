@@ -1,0 +1,64 @@
+{
+ "affected": [],
+ "aliases": [],
+ "cvss": [
+  {
+   "assigner": "GitHub (GHSA)",
+   "baseScore": 7.5,
+   "severity": null,
+   "type": "Secondary",
+   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+   "version": "3.1"
+  }
+ ],
+ "cwe": [
+  "CWE-306"
+ ],
+ "description_official": "### Duplicate Advisory\nThis advisory has been withdrawn because it is a duplicate of GHSA-cpqq-22v3-2wfm. This link is maintained to preserve external references.\n\n### Original Description\nSGLang contains a model weight exfiltration vulnerability when no API keys are configured, as SGLang will expose two endpoints that allow a remote attacker to trigger distributed weight broadcasting using NCCL and then triggering data transfer, attackers can exfiltrate all model weights.",
+ "exploitation": {
+  "publicExploit": false
+ },
+ "ghsa_severity": "HIGH",
+ "id": "GHSA-x6x2-r266-cx9p",
+ "lastModified": "2026-12-30T21:38:03Z",
+ "packages": [
+  {
+   "ecosystem": "pip",
+   "name": "sglang",
+   "patched": "1.0.0",
+   "vulnerable": ">= 0.4.0, < 1.0.0"
+  }
+ ],
+ "published": "2026-07-30T21:31:49Z",
+ "references": [
+  {
+   "kind": "analysis",
+   "tags": [],
+   "url": "https://github.com/sgl-project/sglang/security/advisories/GHSA-cpqq-22v3-2wfm"
+  },
+  {
+   "kind": "analysis",
+   "tags": [],
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-15978"
+  },
+  {
+   "kind": "analysis",
+   "tags": [],
+   "url": "https://thoughts.apoorvdayal.com/posts/sglang-disclosures"
+  },
+  {
+   "kind": "analysis",
+   "tags": [],
+   "url": "https://github.com/advisories/GHSA-x6x2-r266-cx9p"
+  }
+ ],
+ "sources": [
+  {
+   "kind": "official",
+   "license": "CC-BY-4.0",
+   "name": "GitHub Advisory Database",
+   "url": "https://github.com/advisories/GHSA-x6x2-r266-cx9p"
+  }
+ ],
+ "title": "Duplicate Advisory: Unauthenticated model weight exfiltration and tampering through distributed weight-transfer endpoints (CVE-2026-15978)"
+}
