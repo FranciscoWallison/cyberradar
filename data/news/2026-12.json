@@ -88,7 +88,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "725df4eb37f79e50",
+  "cluster": "74d895ac5f3515e8",
   "cves": [
    "CVE-2026-160777"
   ],
@@ -141,7 +141,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "725df4eb37f79e50",
+  "cluster": "74d895ac5f3515e8",
   "cves": [
    "CVE-2026-149566"
   ],
@@ -194,7 +194,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "725df4eb37f79e50",
+  "cluster": "74d895ac5f3515e8",
   "cves": [
    "CVE-2026-107101"
   ],
@@ -527,7 +527,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "725df4eb37f79e50",
+  "cluster": "74d895ac5f3515e8",
   "cves": [
    "CVE-2026-13403",
    "CVE-2026-94182",
@@ -689,7 +689,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "725df4eb37f79e50",
+  "cluster": "74d895ac5f3515e8",
   "cves": [
    "CVE-2020-15175"
   ],
@@ -1282,7 +1282,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "725df4eb37f79e50",
+  "cluster": "74d895ac5f3515e8",
   "cves": [
    "CVE-2020-15175",
    "CVE-2026-52728",
@@ -2386,7 +2386,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "725df4eb37f79e50",
+  "cluster": "74d895ac5f3515e8",
   "cves": [
    "CVE-2026-139968",
    "CVE-2026-152654",
@@ -3091,7 +3091,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "725df4eb37f79e50",
+  "cluster": "74d895ac5f3515e8",
   "cves": [
    "CVE-2026-107101"
   ],
@@ -3161,7 +3161,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "725df4eb37f79e50",
+  "cluster": "74d895ac5f3515e8",
   "cves": [
    "CVE-2026-156441"
   ],
@@ -3456,7 +3456,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "725df4eb37f79e50",
+  "cluster": "74d895ac5f3515e8",
   "cves": [
    "CVE-2026-125615",
    "CVE-2026-144980",
@@ -4197,7 +4197,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "725df4eb37f79e50",
+  "cluster": "74d895ac5f3515e8",
   "cves": [
    "CVE-2026-138442",
    "CVE-2026-145459"
@@ -4733,7 +4733,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "725df4eb37f79e50",
+  "cluster": "74d895ac5f3515e8",
   "cves": [
    "CVE-2026-145459"
   ],
@@ -4752,7 +4752,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "725df4eb37f79e50",
+  "cluster": "74d895ac5f3515e8",
   "cves": [
    "CVE-2026-145459"
   ],
@@ -5417,7 +5417,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "5a1980c1988ffc52",
+  "cluster": "bd6002d7340a091a",
   "cves": [],
   "excerpt": "Acronis warns that two high-severity local privilege escalation flaws have been exploited in limited, targeted attacks. The post Fresh Acronis cPanel Backup Plugin Flaws Exploited in Attacks appeared first on SecurityWeek .",
   "id": "bd6002d7340a091a",
@@ -5587,7 +5587,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "725df4eb37f79e50",
+  "cluster": "74d895ac5f3515e8",
   "cves": [
    "CVE-2026-146888"
   ],
@@ -6227,7 +6227,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vazamento",
-  "cluster": "2bd2e75cb227c591",
+  "cluster": "51be87b8bad915dc",
   "cves": [],
   "excerpt": "A threat actor targeted a 1Password developer, stole their GitHub CLI OAuth token, and used it to download data and push malicious code. The post Fake Job Interview Led to 1Password Data Breach appeared first on SecurityWeek .",
   "id": "51be87b8bad915dc",
@@ -6295,7 +6295,7 @@
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
   "category": "vulnerabilidade",
-  "cluster": "725df4eb37f79e50",
+  "cluster": "74d895ac5f3515e8",
   "cves": [
    "CVE-2026-146857",
    "CVE-2026-146859",

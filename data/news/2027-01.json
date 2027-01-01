@@ -1,0 +1,72 @@
+[
+ {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "vazamento",
+  "cluster": "98d3e29258be9eec",
+  "cves": [],
+  "excerpt": "Foxit has disclosed that it has been the target of a coordinated cyber attack targeting its systems, including Foxit Admin Console, following reports of mass malicious sign-ins to FoxIT PDF SSO applications. \"Attackers exploited a cross-tenant authorization vulnerability in…",
+  "id": "98d3e29258be9eec",
+  "kind": "news",
+  "lang": "en",
+  "published": "2027-01-01T07:02:29Z",
+  "source": "The Hacker News",
+  "summary_pt": "A Foxit revelou que seu console de administração foi comprometido por um ataque coordenado que explorou uma vulnerabilidade de autorização entre locatários, e recomenda que usuários do Microsoft Entra revoguem os segredos de aplicativos.",
+  "title": "Foxit Confirms Admin Console Breach, Urges Microsoft Entra Users to Revoke App Secrets",
+  "title_pt": "Foxit confirma violação do console de administração e recomenda que usuários do Microsoft Entra revoguem segredos de aplicativos",
+  "url": "https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html"
+ },
+ {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "vazamento",
+  "cluster": "64e59c38ea92d225",
+  "cves": [],
+  "excerpt": "Business process automation platform Zapier has disclosed a security incident involving customer records and configuration data. The company said an unauthorized third-party used a Zapier team member's account to gain access to Looker, its analytics tool, and abused its existing…",
+  "id": "64e59c38ea92d225",
+  "kind": "news",
+  "lang": "en",
+  "published": "2027-01-01T06:54:38Z",
+  "source": "The Hacker News",
+  "summary_pt": "O Zapier informou que um terceiro não autorizado utilizou a conta de um colaborador para acessar o Looker, expondo registros de clientes e possivelmente comprometendo chaves de API e tokens de acesso.",
+  "title": "Zapier Breach Exposes Customer Records and May Have Compromised API Keys and Access Tokens",
+  "title_pt": "Violação no Zapier expõe registros de clientes e pode ter comprometido chaves de API e tokens de acesso",
+  "url": "https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html"
+ },
+ {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "patch",
+  "cluster": "74d895ac5f3515e8",
+  "cves": [
+   "CVE-2026-160777"
+  ],
+  "excerpt": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) has confirmed that threat actors are actively exploiting a newly patched security flaw in the HaloPSA platform. The agency, on Thursday, added CVE-2026-160777 (CVSS v4 score: 9.3), referred to as Halo2Shell, to its…",
+  "id": "be7ca6734dad1b28",
+  "kind": "news",
+  "lang": "en",
+  "published": "2027-01-01T05:47:13Z",
+  "source": "The Hacker News",
+  "summary_pt": "A CISA avisou que atores maliciosos estão explorando a vulnerabilidade Halo2Shell (CVE‑2026‑160777) no HaloPSA e exigiu que todas as agências federais apliquem o patch até 3 de janeiro.",
+  "title": "CISA Orders Federal Agencies to Patch HaloPSA by January 3 Amid Active Exploitation",
+  "title_pt": "CISA ordena que agências federais apliquem patch no HaloPSA até 3 de janeiro em meio a exploração ativa",
+  "url": "https://thehackernews.com/2027/01/cisa-orders-federal-agencies-to-patch.html"
+ },
+ {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
+  "category": "outro",
+  "cluster": "466411540763a744",
+  "cves": [],
+  "excerpt": "Some of the software showing up in this week's crime reports is stuff you'd happily pay for. Remote support tools, for one. The people using them to break into networks have little reason to build their own. Even an upgrade meant to make digital wallets safer has ended up…",
+  "id": "466411540763a744",
+  "kind": "news",
+  "lang": "en",
+  "published": "2027-01-01T02:03:26Z",
+  "source": "The Hacker News",
+  "summary_pt": "A edição do ThreatsDay traz um panorama de incidentes, destacando o vazamento de dados do FBI, correções históricas no OpenSSH, ransomware controlado por IA e outras 17 notícias relevantes.",
+  "title": "ThreatsDay: FBI Data Breach, Record OpenSSH Fixes, AI-Run Ransomware and 17 More Stories",
+  "title_pt": "ThreatsDay: vazamento de dados do FBI, correções recordes no OpenSSH, ransomware operado por IA e mais 17 histórias",
+  "url": "https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html"
+ }
+]
