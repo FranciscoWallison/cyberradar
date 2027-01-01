@@ -2,6 +2,23 @@
  {
   "ai_model": "groq/openai/gpt-oss-120b",
   "ai_prompt": "news-2026-11-a",
+  "category": "politica-regulacao",
+  "cluster": "6ee9cae2f27ef401",
+  "cves": [],
+  "excerpt": "Virginia Governor Abigail Spanberger declared a state of emergency on Thursday in response to escalating cyber threats and ongoing cyberattacks targeting state agencies, fueled by artificial intelligence. [...]",
+  "id": "6ee9cae2f27ef401",
+  "kind": "news",
+  "lang": "en",
+  "published": "2026-12-31T20:56:54Z",
+  "source": "BleepingComputer",
+  "summary_pt": "A governadora da Virgínia, Abigail Spanberger, decretou estado de emergência após o aumento de ameaças cibernéticas e ataques a agências estaduais, impulsionados por inteligência artificial.",
+  "title": "Virginia declares state of emergency over escalating AI cyberattacks",
+  "title_pt": "Virgínia declara estado de emergência devido ao aumento de ciberataques com IA",
+  "url": "https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks"
+ },
+ {
+  "ai_model": "groq/openai/gpt-oss-120b",
+  "ai_prompt": "news-2026-11-a",
   "category": "apt-espionagem",
   "cluster": "543b938e5a4318a0",
   "cves": [],
